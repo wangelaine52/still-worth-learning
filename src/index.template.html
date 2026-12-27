@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9faf8">
+<meta name="description" content="AI 时代，什么还值得学？比较 {{TOTAL}} 项技能的性价比，按你的使用频率重排。查看 {{NTIPS}} 条建议的成本、收益、适用边界和出处。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AI 时代，什么还值得学？ · Still Worth Learning</title>
+<link rel="icon" href="{{ICON}}">
+<style>
+{{STYLE}}
+</style>
+</head>
+<body id="top">
+<a href="#library" class="skip">跳到完整排行榜</a>
+<header class="mast">
+  <div class="frame mast-inner">
+    <a class="brand" href="#top" data-action="home" aria-label="还值得学吗，返回首页">{{LOGO}}<span>还值得学吗<span>？</span></span></a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#library" data-action="library">性价比排行</a>
+      <a href="#tips" data-action="tips">逐条建议</a>
+      <a href="#sources" data-action="sources">来源索引</a>
+      <a href="#tools">实用工具</a>
+      <button data-action="method">判断方法</button>
+      <button data-action="about">关于</button>
+    </nav>
+    <div class="mast-tools">
+      <button id="bookmarks" class="saved-btn" data-action="saved" aria-pressed="false"><i data-icon="bookmark"></i>我的收藏<span id="saved-n" hidden>0</span></button>
+      <button class="square mobile-menu" data-action="menu" aria-expanded="false" aria-label="展开导航" aria-controls="nav"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="frame hero" aria-labelledby="headline">
+    <div class="hero-copy">
+      <p class="kicker">STILL WORTH LEARNING</p>
+      <h1 id="headline">AI 时代，<br>什么还<span>值得学</span>？</h1>
+      <p class="pitch">比较 {{TOTAL}} 项技能的性价比，前三名各试一步。</p>
+      <div class="presets" id="presets" role="group" aria-label="按使用场景切换排行榜"></div>
+      <div class="hero-actions">
+        <button class="btn primary" data-action="custom-rank"><i data-icon="sliders"></i>按我的情况排</button>
+        <button class="text-link" data-action="criteria">为什么这样排？<i data-icon="right"></i></button>
+      </div>
+    </div>
+    <section id="podium" aria-label="优先学的技能和第一轮练习" aria-live="polite"></section>
+  </section>
+  <section id="library" aria-label="完整榜单和学习指南">
+    <div class="frame">
+      <div class="library-head">
+        <div class="switcher" role="group" aria-label="选择阅读方式">
+          <button data-action="view" data-view="skills" aria-pressed="true">性价比排行榜<b>{{TOTAL}}</b></button>
+          <button data-action="view" data-view="tips" aria-pressed="false">逐条建议<b>{{NTIPS}}</b></button>
+          <button data-action="view" data-view="sources" aria-pressed="false">来源索引<b>{{NREFS}}</b></button>
+        </div>
+        <div class="find">
+          <i data-icon="search"></i>
+          <input type="search" id="query" maxlength="80" placeholder="搜索技能、场景或关键词" aria-label="搜索指南" autocomplete="off">
+          <button data-action="clear" class="square" aria-label="清除搜索" hidden><i data-icon="x"></i></button>
+          <kbd>/</kbd>
+        </div>
+      </div>
+      <div id="saved-panel" hidden>
+        <p id="storage-note">收藏保存在当前浏览器，可以导出学习单。</p>
+        <button data-action="export" class="text-link"><i data-icon="download"></i>导出学习单</button>
+      </div>
+      <div class="filters">
+        <div class="categories" id="categories" aria-label="按分类筛选" role="group"></div>
+        <div class="choose">
+          <label class="select" id="by-band"><select id="filter-band" aria-label="按性价比筛选"><option value="">全部性价比</option></select><i data-icon="down"></i></label>
+          <label class="select" id="by-level"><select id="filter-level" aria-label="按建议深度筛选"><option value="">全部深度</option></select><i data-icon="down"></i></label>
+          <label class="select" id="by-time" hidden><select id="filter-time" aria-label="按首次投入筛选"><option value="">全部用时</option><option value="5">5 分钟内</option><option value="10">10 分钟内</option><option value="15">15 分钟内</option><option value="30">30 分钟内</option></select><i data-icon="down"></i></label>
+          <label class="select" id="by-grade" hidden><select id="filter-grade" aria-label="按证据等级筛选"><option value="">全部依据</option><option value="A">A 直接依据</option><option value="B">B 间接依据</option><option value="C">C 经验判断</option></select><i data-icon="down"></i></label>
+          <label class="select" id="by-type" hidden><select id="filter-type" aria-label="按来源类型筛选"><option value="">全部类型</option></select><i data-icon="down"></i></label>
+        </div>
+      </div>
+      <div class="index-note"><div class="note-group"><button class="board-context" data-action="custom-rank"><span id="board-context"></span><i data-icon="sliders"></i></button><span id="count" aria-live="polite"></span></div>
+        <button id="criteria-link" class="text-link" data-action="criteria">评分规则</button>
+        <button id="method-link" class="text-link" data-action="method" hidden>投入与依据怎么看？</button></div>
+      <div id="cards" class="cards"></div>
+      <div id="no-results" hidden></div>
+      <noscript>互动版需要启用 JavaScript，也可以在项目目录中阅读 README.md 和 articles 下的文章。</noscript>
+      <div class="directory-bottom">
+        <button data-action="random" class="text-link"><i data-icon="dice"></i>随机读一篇</button>
+        <button data-action="method" class="text-link">查看判断方法<i data-icon="right"></i></button>
+      </div>
+    </div>
+  </section>
+  <section class="frame support" id="tools" aria-labelledby="tool-heading">
+    <div>
+      <div class="overline">实用工具</div>
+      <h2 id="tool-heading">选好技能，再算自己的账</h2>
+      <p>用实际的练习、复核和维护时间试算回本周期。想确定要学多深，可以再回答三个问题。</p>
+      <div class="hero-actions">
+        <button class="btn primary" data-action="calc"><i data-icon="calc"></i>算算多久回本</button>
+        <button class="btn secondary" data-action="quiz">测测该学多深<i data-icon="right"></i></button>
+      </div>
+    </div>
+    <section class="feature" aria-label="研究速读">
+      <div class="feature-head">
+        <span>研究速读</span><span class="feature-n" id="feature-n"></span>
+        <div class="feature-arrows">
+          <button class="square" data-action="prev" aria-label="上一项研究"><i data-icon="left"></i></button>
+          <button class="square" data-action="next" aria-label="下一项研究"><i data-icon="right"></i></button>
+        </div>
+      </div>
+      <div id="featured" aria-live="polite"></div>
+    </section>
+  </section>
+</main>
+<footer>
+  <div class="frame footer-inner">
+    <span>还值得学吗？　<span>v0.3</span></span>
+    <button data-action="about">项目与投稿</button>
+    <a href="#top">回到顶部<i data-icon="up"></i></a>
+  </div>
+</footer>
+<template id="artwork"><img src="{{COVER}}" width="1536" height="1024" alt="用放大镜检查机器人交付的答案"></template>
+<dialog id="overlay" aria-labelledby="dialog-title">
+  <div class="dialog-frame">
+    <div class="dialog-head"><div class="dialog-bar">
+      <button id="back-action" data-action="back" class="return"><i data-icon="left"></i><span>返回指南</span></button>
+      <div class="dialog-tools"><button id="dialog-mark" class="square" data-action="mark" hidden></button><button data-action="close" class="square" aria-label="关闭"><i data-icon="x"></i></button></div>
+    </div></div>
+    <div id="dialog-body"></div>
+  </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="content-data">{{DATA}}</script>
+<script>
+'use strict';
+{{GUIDE}}
+{{ICONS}}
+{{FEATURES}}
+{{APP}}
+</script>
+</body>
+</html>
