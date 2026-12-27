@@ -56,7 +56,9 @@ Windows 的 PowerShell 若限制运行 npm.ps1，可运行 `npm.cmd test`。只�
 
 更新仓库时，把修改过的源文件和重新生成的成品一起提交。请保留隐藏的 `.github/` 和 `.nojekyll`。发布前核对内容、引用和授权范围。
 
-如果要提供在线阅读地址，在仓库的 Settings → Pages 中选择 Deploy from a branch，再选择存放成品的分支以及 `/(root)` 目录，保存。实际网址以 GitHub 显示的部署结果为准。之后可以把网址加入 `src/readme.template.md` 再生成一次。网址添加 `#skill/python` 可直接打开对应条目，`#skill/python/2` 跳到第二条建议，`#skill/sql/kit` 直接打开可执行的 SQL 对照样例，`#skill/excel/case` 跳到回本算例。`#library`、`#tips`、`#sources` 和 `#tools` 分别进入完整榜单、建议、来源和实用工具。文件方式打开时，复制的本地路径只在本机相同位置有效。
+[在线版](https://wangelaine52.github.io/still-worth-learning/) 通过 GitHub Pages 从 `main` 分支的根目录发布。更新时先在本地生成并测试 `index.html`，再将源文件和成品一起推送。在 [Actions](https://github.com/wangelaine52/still-worth-learning/actions) 中确认对应提交部署成功，再打开在线网址检查。迁移仓库后，请在 Settings → Pages 核对发布源，并同步调整 `src/readme.template.md` 里的网址和下载链接。
+
+把锚点加在网址末尾即可直接分享对应内容。例如 [Python 第二条建议](https://wangelaine52.github.io/still-worth-learning/#skill/python/2)、[SQL 对照样例](https://wangelaine52.github.io/still-worth-learning/#skill/sql/kit) 和 [Excel 回本算例](https://wangelaine52.github.io/still-worth-learning/#skill/excel/case)。`#library`、`#tips`、`#sources` 和 `#tools` 分别进入完整榜单、建议、来源和实用工具。文件方式打开时，复制的本地路径只在本机相同位置有效。
 
 参考 [GitHub 官方发布源说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 

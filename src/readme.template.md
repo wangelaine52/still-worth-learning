@@ -1,12 +1,16 @@
 # AI 时代，什么还值得学？
 
+**[打开网页版](https://wangelaine52.github.io/still-worth-learning/)**　·　[直达性价比排行榜](https://wangelaine52.github.io/still-worth-learning/#library)　·　[下载离线版（ZIP）](https://github.com/wangelaine52/still-worth-learning/archive/refs/heads/main.zip)
+
 **经常用 AI 办公，建议先练{{TOPTHREE}}。** 换成学习研究、数据分析或内容创作，优先顺序会变。选一个和你接近的场景，先看前三名。
 
 {{PROFILES}}
 
 **[排名和逐项解释](docs/ranking.md)　·　[两项之间怎么选](docs/ranking.md#两项之间怎么选)　·　[按技能查](#按技能查)　·　[逐条看建议](docs/ideas.md)　·　[复制工作样例](docs/examples.md)　·　[来源与局限](docs/sources.md)**
 
-下载项目后打开 [index.html](index.html)，可以修改每项技能的使用频率，生成个人榜单。在“看分项”里可指定两项技能对比。还可以做三问自测、算回本时间、收藏和导出学习单。网页离线可用，打开外部原文需要联网。
+在网页版点击「按我的情况排」，修改每项技能的使用频率，就能生成个人榜单。点击「看分项」可以指定两项技能对比。选好后，还可以[做三问自测、算回本时间](https://wangelaine52.github.io/still-worth-learning/#tools)，收藏并导出学习单。
+
+需要离线阅读时，下载 ZIP 并解压，双击项目中的 [index.html](index.html) 即可。打开外部原文需要联网。收藏与个人榜单保存在当前浏览器中，在线版和本地文件各自保存。
 
 ## 通用办公性价比排行榜
 
