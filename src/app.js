@@ -86,6 +86,11 @@ function setMenu(open){
 }
 function closeDialog(){
   if(!dialog.open) return;
+  if(page==='poster'){
+    posterSession=null;
+    if(location.hash==='#poster')replaceHash('');
+    body.replaceChildren();
+  }
   const note=$('#toast');
   note.classList.remove('show');
   document.body.append(note);
@@ -100,6 +105,7 @@ function closeDialog(){
 }
 function panel(kind,html,back='返回指南',item=null){
   $('#toast').classList.remove('show');
+  if(page==='poster')posterSession=null;
   if(!dialog.open) opener=document.activeElement;
   current=item;page=kind;
   dialog.dataset.page=kind;
@@ -211,15 +217,17 @@ function showMethod(){
     <button class="btn primary" data-action="quiz">测测该学多深${icon('right')}</button>`);
 }
 function about(){
-  panel('about',`<div class="overline">STILL WORTH LEARNING · v0.3</div>
+  panel('about',`<div class="overline">STILL WORTH LEARNING · v${editionVersion}</div>
     <h2 id="dialog-title">AI 时代，什么还值得学？</h2>
     <p class="intro">给打算把下一个晚上花在学习上的人。能选一条值得试的建议，也应该能看出哪一条今天可以不学。</p>
     <p>${articles.length} 项技能，每项拆成三个独立选择。练习和示例为讲解而写。查引文时可以点开来源，分清实测结果、适用范围和编辑判断。</p>
     <button class="text-link" data-action="method">看判断方法${icon('right')}</button>
     <h3>哪条建议在你这里失效了？</h3>
+    <p>${link(['在 GitHub 上查看项目和提交反例',$('#project-link').href])}，也可以点仓库右上角的 Star 收藏整份指南。</p>
     <p>如果愿意提供反例，记下原做法和新做法各用多久，额外复核了什么，最终结果怎样。可以在项目仓库按模板发起讨论。提交前请去除个人和单位的敏感信息。</p>
     <button class="text-link" data-action="template">${icon('download')}下载反例模板</button>
     <h3>收藏与本地数据</h3>
+    <p>点榜单下的「生成分享海报」，可以在本机预览、保存图片或复制文案。二维码和文案里的网址通往公开首页，其他人看不到你的使用频率。图片只在你选择分享后才交给系统。</p>
     <p>无需登录，不上传练习和计算结果。选择的场景、已应用的频率、收藏、选择题答案和主动保存的目标留在当前浏览器。移动离线文件或清理数据可能丢失记录，请用“我的收藏”导出 Markdown 学习单。</p>
     <p class="footnote">${persistent?'当前浏览器可使用本地记录。':'当前浏览器限制了本地存储，请在离开前导出学习单。'}</p>
     <details><summary>项目灵感与早期插画</summary>
@@ -277,6 +285,8 @@ function back(){
 }
 const actions={
   home:jumpToTop,
+  poster:openPoster,'poster-save':savePoster,'poster-send':sendPoster,
+  'poster-copy':copyPoster,'poster-image':copyPosterImage,'poster-theme':changeTheme,
   profile:btn=>setBoard(btn.dataset.profile),
   'resume-rank':()=>{if(personalBoard)setBoard(personalBoard.profile,personalBoard.tweaks);},
   criteria:showRankingMethod,breakdown:toggleBreakdown,
@@ -412,6 +422,10 @@ $('#query').addEventListener('input',e=>{filters.query=e.target.value;drawList()
 for(const key of filterKeys)$('#filter-'+key).addEventListener('change',e=>{filters[key]=e.target.value;drawList();});
 dialog.addEventListener('scroll',updateReadingNav,{passive:true});
 function openHash(){
+  if(location.hash==='#poster'){
+    if(page!=='poster')openPoster();
+    return;
+  }
   const match=location.hash.match(/^#skill\/([a-z0-9-]+)(?:\/(case|kit|practice|sources|depth|[123]))?$/);
   if(match&&byId.has(match[1])){
     if(page==='article'&&current.id===match[1])goToPart(match[2],false);

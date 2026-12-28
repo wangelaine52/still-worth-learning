@@ -1,5 +1,8 @@
 // Small interface glyphs share one stroke. Illustrations below have their own ink outlines.
 const glyph = {
+  star:'<path d="m12 2.5 2.98 6.14 6.77.93-4.92 4.75 1.2 6.72L12 17.8l-6.03 3.24 1.2-6.72-4.92-4.75 6.77-.93Z"/>',
+  share:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/>',
+  send:'<path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/>',
   sliders:'<path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/>',
   target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
   copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/>',

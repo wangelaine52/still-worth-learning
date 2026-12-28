@@ -5,6 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f9faf8">
 <meta name="description" content="AI 时代，什么还值得学？比较 18 项技能的性价比，按你的使用频率重排。查看 54 条建议的成本、收益、适用边界和出处。">
+<link rel="canonical" href="https://wangelaine52.github.io/still-worth-learning/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Still Worth Learning">
+<meta property="og:url" content="https://wangelaine52.github.io/still-worth-learning/">
+<meta property="og:title" content="AI 时代，什么还值得学？">
+<meta property="og:description" content="下个月你最常做什么？按使用频率为 18 项技能排序，选出先练的三项，生成你的学习海报。">
+<meta property="og:image" content="https://wangelaine52.github.io/still-worth-learning/assets/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="AI 时代，什么还值得学？用放大镜检查 AI 交来的稿子，按使用频率为 18 项技能排序。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 时代，什么还值得学？">
+<meta name="twitter:description" content="四个场景，18 项技能。按你的使用频率重新排名，看看下个月最值得练什么。">
+<meta name="twitter:image" content="https://wangelaine52.github.io/still-worth-learning/assets/social.png">
+<meta name="twitter:image:alt" content="AI 时代，什么还值得学？按使用频率，给 18 项技能排个序。">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>AI 时代，什么还值得学？ · Still Worth Learning</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGFyaWEtaGlkZGVuPSJ0cnVlIiB2aWV3Qm94PSIwIDAgNDAgNDAiIGZpbGw9Im5vbmUiPgogIDxwYXRoIGQ9Ik0yIDcgMTkgMTNWMzZMMiAzMFoiIGZpbGw9IiMxNDJlNzMiLz4KICA8cGF0aCBkPSJNMzggNyAyMSAxM1YzNkwzOCAzMFoiIGZpbGw9IiMyNTU0ZGMiLz4KICA8cGF0aCBkPSJNNyAyIDE5IDcuNVYxMC41TDcgNloiIGZpbGw9IiM0OTdiZmEiLz4KICA8cGF0aCBkPSJNMzMgMiAyMSA3LjVWMTAuNUwzMyA2WiIgZmlsbD0iIzhhYTVmZiIvPgogIDxwYXRoIGQ9Ik0yNiAxMS4yIDMxIDkuNVYyM0wyOC41IDIxLjggMjYgMjVaIiBmaWxsPSIjZjllMzk4Ii8+Cjwvc3ZnPgo=">
@@ -753,6 +770,103 @@ dialog[data-page=article] #dialog-body{padding:0}
 }
 @media print{.presets,.score-open,.support{display:none!important}.row-main{break-inside:avoid}}
 
+/* Site-level Star links remain distinct from a reader's local bookmarks. */
+.github-star,.podium-actions,.podium-actions a,.poster-open,.poster-options,.poster-themes,.poster-themes button,.qr-switch{display:flex;align-items:center}
+.github-star,.podium-actions a,.poster-open{gap:7px;white-space:nowrap;font-weight:600;font-size:14px;line-height:1.4}
+.github-star{color:var(--ink);min-height:38px;padding:8px 13px;border-radius:8px}
+.github-star:hover{background:#fff7d9}
+.github-star svg,.podium-actions .icon:first-child{height:17px;width:17px}
+.github-star svg{stroke:#9e680e;fill:#ffda6d}
+.podium-actions{gap:12px;justify-content:space-between;margin-top:15px}
+.podium-actions a{color:#f1f5ff;padding:9px 0;font-size:13px}
+.podium-actions a:hover{text-decoration:underline;text-underline-offset:4px}
+.podium-actions a .icon:first-child{color:#ffdf88}
+.podium-actions a .icon:last-child{width:14px;height:14px}
+.podium-actions :focus-visible{outline-color:white}
+.poster-open{border-radius:7px;min-height:39px;padding:8px 15px;color:#153473;background:white}
+.poster-open:hover{background:#e6efff}
+@media(min-width:801px) and (max-width:1090px){
+  .mast-inner{gap:9px}
+  #nav{gap:clamp(13px,1.75vw,19px)}
+  .mast-tools{gap:5px}
+  .github-star,.mast-tools .saved-btn{padding-inline:9px}
+  .github-word{display:none}
+}
+@media(max-width:690px){
+  .github-star{font-size:13px;gap:5px;min-height:35px;padding:6px 5px}
+  .github-star svg{width:16px;height:16px}
+  .github-word{display:none}
+  .podium-actions{margin-top:12px;gap:6px;flex-wrap:wrap}
+  .poster-open{padding:9px 12px;font-size:13px;gap:6px}
+  .podium-actions a{gap:5px;font-size:12px}
+}
+@media(max-width:365px){
+  .mast-tools{gap:1px}
+  .mast-tools .saved-btn{font-size:0;gap:0;position:relative;justify-content:center;min-width:36px}
+  .mast-tools .saved-btn .icon{width:18px;height:18px}
+  #saved-n{font-size:10px;position:absolute;right:0;top:1px}
+  .podium-actions a .icon:last-child{display:none}
+  .poster-open{padding-inline:9px}
+}
+@media print{.github-star,.podium-actions{display:none}}
+/* Display the exported PNG itself so the preview can be saved by long press. */
+dialog[data-page=poster]{width:min(815px,calc(100vw - 44px));max-height:94vh;max-height:94dvh}
+[data-page=poster] #dialog-body{padding:0;line-height:1.55}
+.poster-layout{display:grid;grid-template-columns:51% 49%}
+.poster-space{display:grid;place-items:center;padding:27px;background:#edf1f7}
+.poster-sheet{width:min(100%,max(238px,calc(70dvh - 92px)));aspect-ratio:3/4;position:relative;box-shadow:0 3px 8px #16223b0b,0 12px 35px #16223b17;background:white}
+.poster-sheet img{display:block;width:100%;height:100%;object-fit:contain;user-select:auto;-webkit-touch-callout:default}
+#poster-state{display:grid;place-items:center;position:absolute;inset:0;font-size:14px;padding:10%;color:var(--muted)}
+.poster-settings{align-self:center;padding:28px 32px;min-width:0}
+.poster-heading .overline{font-size:13px;letter-spacing:.06em}
+.poster-settings .poster-heading #dialog-title{margin:6px 0 22px;font-size:26px}
+.poster-options{justify-content:space-between;gap:8px;flex-wrap:wrap;padding-bottom:21px;border-bottom:1px solid var(--line);margin-bottom:21px}
+.poster-themes{gap:8px}
+.poster-themes button,.qr-switch{justify-content:center;font-size:14px;gap:7px;font-weight:550;min-height:40px;cursor:pointer;white-space:nowrap}
+.poster-themes button{border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+.poster-themes button[aria-pressed=true]{background:var(--tint);border-color:var(--blue);color:var(--blue);box-shadow:inset 0 0 0 .5px var(--blue)}
+.poster-themes i{width:16px;height:16px;background:#fdfbf2;border-radius:50%;border:1px solid #c7c1ae}
+.poster-themes [data-theme=dark] i{background:#102858;border-color:#102858}
+.qr-switch input{margin:0;width:17px;height:17px;cursor:pointer;accent-color:var(--blue)}
+.poster-controls{display:flex;gap:10px;flex-wrap:wrap}
+.poster-controls .btn{flex:1 0 auto;min-width:0;white-space:nowrap;padding:10px;gap:6px;font-size:14px}
+.poster-controls.has-extra:not(.has-all) .primary{flex-basis:100%}
+.poster-controls.has-all{display:grid;grid-template-columns:1fr 1fr}
+#dialog-body #poster-hint,#dialog-body .poster-privacy,#poster-manual label{font-size:13px;line-height:1.7;color:var(--muted);margin:13px 0 0}
+#dialog-body .poster-privacy{padding-top:15px;border-top:1px solid var(--line);margin-top:19px}
+#poster-manual{margin-top:10px}
+#poster-text{display:block;resize:vertical;width:100%;font:inherit;font-size:14px;color:var(--ink);border-radius:8px;border:1px solid var(--line);padding:8px;background:var(--paper);margin-top:6px}
+@media(min-width:691px) and (max-width:810px){
+  .poster-settings{padding:21px}
+  .poster-themes button{padding-inline:8px}
+  .poster-space{padding:19px}
+}
+@media(max-width:690px){
+  dialog[data-page=poster]{width:100%;height:100vh;height:100dvh;max-height:none;inset:0;border-radius:0;margin:0}
+  .poster-layout{display:flex;flex-direction:column}
+  .poster-heading{order:-1;padding:11px 19px 10px;align-items:center;display:flex;justify-content:space-between}
+  .poster-heading .overline{order:2;font-size:12px;letter-spacing:0}
+  #dialog-body .poster-heading #dialog-title{font-size:19px;margin:0}
+  .poster-settings{display:contents}
+  .poster-space{padding:16px 22px}
+  .poster-sheet{width:min(100%,340px);width:min(100%,365px,max(230px,calc(75dvh - 310px)))}
+  .poster-options,.poster-controls,#poster-manual{margin:0 18px}
+  .poster-options{padding:13px 0 11px;border:0}
+  .poster-themes button{padding:7px 11px}
+  #dialog-body #poster-hint,#dialog-body .poster-privacy{margin:9px 18px 0;font-size:12px}
+  #dialog-body .poster-privacy{padding:10px 0 calc(14px + env(safe-area-inset-bottom))}
+  .poster-controls{gap:7px}
+  .poster-controls .btn{padding:9px 7px;font-size:13px;gap:5px}
+  .poster-controls.has-extra:not(.has-all) .primary{flex-basis:auto}
+  #poster-manual{margin-top:10px}
+}
+@media(max-width:365px){
+  .poster-themes{gap:5px}
+  .poster-themes button{padding-inline:8px}
+  .poster-controls .btn{font-size:13px}
+  .poster-controls .btn:not(.primary) svg{display:none}
+}
+
 </style>
 </head>
 <body id="top">
@@ -775,7 +889,8 @@ dialog[data-page=article] #dialog-body{padding:0}
       <button data-action="about">关于</button>
     </nav>
     <div class="mast-tools">
-      <button id="bookmarks" class="saved-btn" data-action="saved" aria-pressed="false"><i data-icon="bookmark"></i>我的收藏<span id="saved-n" hidden>0</span></button>
+      <a class="github-star" id="project-link" href="https://github.com/wangelaine52/still-worth-learning" target="_blank" rel="noopener noreferrer" aria-label="去 GitHub 给项目点 Star（新窗口）" title="在 GitHub 仓库点 Star 收藏整份指南"><i data-icon="star"></i><span><span class="github-word">GitHub </span>Star</span></a>
+      <button id="bookmarks" class="saved-btn" data-action="saved" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i>我的收藏<span id="saved-n" hidden>0</span></button>
       <button class="square mobile-menu" data-action="menu" aria-expanded="false" aria-label="展开导航" aria-controls="nav"><i data-icon="menu"></i></button>
     </div>
   </div>
@@ -792,7 +907,13 @@ dialog[data-page=article] #dialog-body{padding:0}
         <button class="text-link" data-action="criteria">为什么这样排？<i data-icon="right"></i></button>
       </div>
     </div>
-    <section id="podium" aria-label="优先学的技能和第一轮练习" aria-live="polite"></section>
+    <section id="podium" aria-label="优先学的技能和第一轮练习">
+      <div id="board-picks" aria-live="polite"></div>
+      <div class="podium-actions">
+        <button class="poster-open" data-action="poster" hidden><i data-icon="share"></i>生成分享海报</button>
+        <a href="https://github.com/wangelaine52/still-worth-learning" target="_blank" rel="noopener noreferrer" title="在仓库点 Star 收藏整份指南"><i data-icon="star"></i>去 GitHub 收藏<i data-icon="out"></i></a>
+      </div>
+    </section>
   </section>
   <section id="library" aria-label="完整榜单和学习指南">
     <div class="frame">
@@ -859,7 +980,7 @@ dialog[data-page=article] #dialog-body{padding:0}
 </main>
 <footer>
   <div class="frame footer-inner">
-    <span>还值得学吗？　<span>v0.3</span></span>
+    <span>还值得学吗？　<span>v0.4</span></span>
     <button data-action="about">项目与投稿</button>
     <a href="#top">回到顶部<i data-icon="up"></i></a>
   </div>
@@ -878,6 +999,8 @@ dialog[data-page=article] #dialog-body{padding:0}
 <script type="application/json" id="content-data">{"articles":[{"id":"excel","title":"Excel 公式","category":"编程与数据","level":1,"minutes":10,"summary":"先检查新加的一行算不算数，再决定要不要把月报做成模板。","keywords":"Excel WPS 表格 函数 电子表格 办公 数据处理 SUMIF","why":"每月最后一个工作日，区域经理会收到一张销售汇总表。今天新来一笔 8,000 元的订单，明细在，总额却没变。公式没有报错，负责交表的人也找不到红色警告。等经理问起来，只好把这一整个月重新加一遍。\n\n学 Excel 有一笔常被低估的收益。即使别人替你写好了公式，你也能用一笔知道答案的交易，判断这张表有没有资格继续用。偶尔收一次表，学到这里已经很合算。每周还要复制、粘贴、拖公式的人，才值得接着算自动化的账。","tips":[{"title":"用一笔模拟订单查出漏算","time":10,"cost":"在副本里花 3 分钟确认“实收”的定义，4 分钟各加一笔已收和未收记录，再花 3 分钟核数。需要能查看公式的表格软件。","gain":"在范围内新增一笔已收 100 元，总额应加 100 元。只把付款状态改为未收，总额应回到原值。两步能分别检验取数范围和筛选条件。","limit":"整列金额对了也可能整列错位。把同一行的状态、金额和订单号对照一次。收到的若只是截图，先要明细。","grade":"A","reason":"SUMIF 的条件区和求和区可以不同，区域尺寸不匹配时也可能算出一个数。能直接查证的是函数行为。","refs":["S05"]},{"title":"把每次重选范围改成追加一行","time":20,"cost":"用 10 分钟将明细转换成 Excel 表并给列命名，另用 10 分钟在表内增删两行，和原结果比对。原工作簿先留副本。","gain":"将固定的列号范围改为表名和列名。下一次只要记录确实进入表内，求和引用会随表扩展，交接的人也看得出公式用了哪一列。","limit":"从别的文件粘贴在表外、导入时悄悄改了列名都可能出问题。每次先看表边界，再核行数。一次性小表可以不改。","grade":"A","reason":"结构化引用跟踪表内数据行的增删。它不负责判断表外的数据是否本该进表。","refs":["S06"]},{"title":"算清维护费，再做自动化","time":40,"cost":"挑 3 份旧周报，花 10 分钟计时，20 分钟做一版可复用模板，10 分钟拿最乱的一份试跑。另记每月修模板的时间。","gain":"得到一次真实的新旧耗时对比和一份失败清单。下月要不要继续投入，可以拿使用次数乘单次节省，减去维护再决定。","limit":"表头每周都变，或每次核表比原来手工做还久，先停在可读的公式上。需要新买软件时，订阅费应单列。","grade":"C","reason":"结构化引用让复用成为可能。这里的 40 分钟及回本条件来自示例账本，需要用你的实测时间替换。","refs":["S06","S04"]}],"example":{"title":"每周省 8 分钟的模板，什么时候回本？","text":"假设整理一次周报原来要 12 分钟。做模板用了 40 分钟，以后每次导入加核对要 4 分钟，每月还要花 8 分钟维护。每月交 4 次，净省 4 × (12 − 4) − 8 = 24 分钟。做完第一个月仍欠 16 分钟，第二个月结束时才净赚 8 分钟。\n\n如果改成每月只交 1 次，省下的时间正好被维护吃完。此时模板还可能有价值，比如防止漏算新行。那就另记一笔漏报的次数，别把尚未发生的返工提前算成收益。","refs":["S06"]},"kit":{"title":"一张能抓出漏单的试算表","intro":"把这段制表符分隔的文字粘贴到 Excel 的 A1。先用 E2 的公式核对前三笔，再在第 5 行新增订单 A04，状态为已付，金额为 15。","language":"text","body":"订单号\t状态\t金额\t\t已付合计\nA01\t已付\t30\t\t=SUMIF(B2:B4,\"已付\",C2:C4)\nA02\t已退\t40\nA03\t已付\t20","check":"原式应得 50，新增行后仍是 50。把公式的 B4 和 C4 都改成第 5 行，才得到 65。再把 A04 的状态改成已退，合计应回到 50。部分地区的 Excel 需要把公式参数间的逗号换成分号。"},"refs":["S06","S05","S04"],"story":"店长发来一份截至周五的订单导出表。要交的是目前仍处于已付状态的订单金额，已退订单整笔排除。请先手算，再检查公式覆盖了哪些行。","targets":["说清楚一行代表一笔订单还是一件商品，在小样本上手算一个对照数。","能在条件求和公式里换掉范围和条件，知道追加一行后它会不会被统计。","自己设计原始明细、汇总和核对区，别人新增记录时也能发现漏算或重复计算。"],"ai":"请它根据虚构的小样本写公式，并逐个解释参数。一定要加入一行容易误算的记录，自己验一遍。","skip":"暂时放下巨型嵌套公式和宏。先让一列代表一件事，给条件求和配一个手算样本。连续几周重复同一串操作，再考虑自动化。","question":"B2 到 B4 依次为“已付、已退、已付”，C2 到 C4 的金额是 30、40、20。只合计目前已付的订单，该用哪条公式？","choices":["`=SUM(C2:C4)`","`=SUMIF(B2:B4,\"已付\",C2:C4)`","`=SUMIF(B2:B3,\"已付\",C2:C3)`"],"correct":1,"explanation":"正确结果是 50。A 把退单算进去，得到 90。C 的条件没错，范围却少了最后一行，只得到 30。一个数字看起来很正常，照样可能漏单。","practice":"从表格第 2 行开始录入“已付 30、已退 40、已付 20”，用 SUMIF 合计已付金额。再补一行“已付 15”，先预测结果，然后检查原公式。把范围改到第 5 行，确认合计是 65。最后把第 5 行改成“已退”再验一次。"},{"id":"writing","title":"写作与改稿","category":"语言与表达","level":1,"minutes":10,"summary":"把能核对的底稿交给 AI 改，把承诺、数字和立场留给自己。","keywords":"中文 文章 写作 写邮件 文案 公文 润色 总结 改稿","why":"同事写“预计周四完成内部测试”，改过的邮件变成“我们将于周四正式交付”。它读起来顺多了，客户也立刻把上线通知发了出去。你能在两分钟里改完一封信，也可能用一个下午收回多许下的一句承诺。\n\n写得慢的人，值得试试把第一稿交出去。写得过分顺畅的人，更值得练的是审稿时专挑动词看。谁预计、谁决定、谁有权承诺，三者有时分属三个部门。","tips":[{"title":"先给 AI 一份事实清单，再要初稿","time":15,"cost":"挑一封发过的同类邮件，用 5 分钟列事实、收件人和请求，5 分钟取一个初稿，5 分钟核对。只用允许处理的虚构或公开材料。","gain":"拿到一份可比较的草稿，并记录从准备到可以发送的总时间。与同类旧稿对照，看看节省的起草时间有没有被审核吃掉。","limit":"如果主要时间花在调查事实或等人批准，写得更快也解决不了这一段。不要把实验平均值填成自己的收益。","grade":"B","reason":"职业写作实验支持特定任务中有提速空间。先列事实和本地计时是为判断自身情况设计的做法。","refs":["S16"]},{"title":"发出前，单独读一遍承诺","time":10,"cost":"5 分钟在底稿和改稿中圈出日期、数量、条件词、责任人，5 分钟把行动改成谁在何时做什么。后续每份外发稿都要花这笔时间。","gain":"能查出“预计”变成“保证”、“内部验收”变成“客户交付”这样的改动。最终版本里每项承诺都找得到授权它的人或原话。","limit":"如果没有底稿可对照，先回去问。文字读起来清楚，只能说明人看得懂，不能代替事实确认。","grade":"C","reason":"公共服务写作指南支持明确行动者和使用具体措辞。逐项核承诺是本文的编辑习惯，未测出能少多少纠纷。","refs":["S18"]},{"title":"需要有个人判断时，先写一段异议","time":20,"cost":"先用 10 分钟写一件亲历的事和最强反例，再花 10 分钟读 AI 版本，对比哪一句换成竞争对手的署名仍然成立。","gain":"留下一个可追问的独有细节和一条愿意承担的判断。如果删掉你的材料文章毫无变化，就知道该补采访还是改观点。","limit":"标准通知、统一答复追求一致，没必要刻意制造风格。亲历个案也不能代替总体数据。","grade":"B","reason":"短篇故事实验同时发现个体创意评价上升和作品间相似性增加。先独立构思能否改善商业文章，仍待验证。","refs":["S17"]}],"example":{"title":"写稿快了四成，一小时的工作就能省 24 分钟吗？","text":"一项有 453 名专业人士参加的随机实验中，ChatGPT 辅助组完成指定写作任务的平均用时下降约 40%，质量评分提高约 18%。研究给出了试用工具的好理由，却没有替你的工作流程按下秒表。\n\n举个假设。60 分钟的周报里只有 20 分钟在起草。如果这一段恰好缩短四成，只省 8 分钟。为核对新增事实又花 6 分钟，整份周报就只快了 2 分钟。若下一次把可核验的数据先备好，比较两次总耗时才知道值不值。","refs":["S16"]},"kit":{"title":"一封把预计和承诺分开的交付邮件","intro":"请从底稿填入可核验事实，再交给工具润色。对外发送前删掉方括号和内部核对说明。","language":"text","body":"主题　[项目] 本周测试进度及需要确认的事项\n\n截至 [日期和时间]，我们已完成 [已核实的动作]。\n预计 [日期] 完成 [内部测试]，前提是 [条件]。\n[正式交付日期] 仍待 [负责人或环节] 确认。\n请您在 [时点] 前确认 [具体问题]。\n我会在 [可兑现的时点] 前回复最新进展。\n\n内部核对　每个数字的出处 / 每项承诺的授权人 / 改稿新增的信息","check":"把测试日期改成正式发布日期再审一次。若清单拦不下这处修改，回到底稿补上交付物和确认人。"},"refs":["S16","S18","S17"],"story":"一家书店拿 100 本书试摆了两天。第一天卖掉 11 本，第二天卖掉 18 本。初稿写“这次活动充分唤醒了社区阅读热情”。店主需要据此决定下周要不要再租摊位。","targets":["标出稿子里的事实、推断和承诺。每个事实都找得到来源，每个承诺都有人认领。","把一句抽象评价改成读者可以复核的描述，保留原文里必要的限制。","自己定下稿子要回答的问题，找到关键材料，在有人反对时仍能解释为何这样写。"],"ai":"给出已经核实的内容，请它指出三处可能让读者误会的句子。要求它先提问，等你补完信息后再改。","skip":"普通周报可以先不用研究金句和标题套路。先把事实、依据和下一步写准确。要争取陌生读者的注意力时，再专门练开头。","question":"手头只有这两天的销售记录。下面哪一句放进周报最稳妥？","choices":["第二天延长营业时间让销量增长了 64%。","我们已经找到了可持续的社区阅读模式。","两天共售出 29 本，第二天比第一天多卖 7 本。"],"correct":2,"explanation":"第三句的每个数字都能从现有记录得到。第一句里的涨幅接近事实，可延长营业时间及其作用都没有依据。第二句需要更长的观察。","practice":"找一段你写过的总结，把“显著、大幅、全面、成功”圈起来。选一个词，用一个可查的数字或细节替换。再问自己，删掉这句话是否会改变读者的决定。"},{"id":"python","title":"Python 编程","category":"编程与数据","level":1,"minutes":10,"summary":"只想自动处理表格，值得先学的是读懂筛选条件和补测试。","keywords":"编程 代码 脚本 数据清洗 编码 coding 自动化","why":"一个清洗脚本把“本周没有下单的客户”和“本周没有上报的客户”一起删掉了。销售主管拿着剩下的名单安排回访，最该打电话的人恰好全消失了。程序运行成功，导出的文件也照常打开。\n\n如果你只跑一次脚本，会拿三行数据试它，可能比从第一章读完整本语法书更划算。下周还要运行同一段程序，就再多学一点，能把这次踩过的坑变成下次自动响的警报。","tips":[{"title":"分清零、空值和空字符串","time":15,"cost":"先用 5 分钟写出业务含义，再用 10 分钟在现有 Python 环境里试四个值。首次安装、配环境另计。","gain":"给定 0、空字符串、None 和 2，能在运行前说出两种条件各保留哪些值。把“只删 None”准确写成 `x is not None`。","limit":"如果业务把空字符串也算未填，这个条件就不够。先问清哪些值可删，再改程序。","grade":"A","reason":"Python 文档明确列出逻辑值为假的对象。`if x` 同时排除 0、空字符串和 None，解释器里就能验证。","refs":["S01"]},{"title":"把最贵的一次错误留下做测试","time":25,"cost":"花 10 分钟从旧故障提炼最小输入，10 分钟写预期值和断言，5 分钟故意改错一次。后续每次变规则都要维护预期值。","gain":"原先错误的条件应当触发失败，改正后测试通过。以后别人改同一段代码，你能立即检查这一个旧问题有没有重现。","limit":"一个测试只覆盖你写进去的情形。若测试和实现都从同一段含糊需求自动生成，它们可能一起答错。","grade":"A","reason":"标准库提供可重复运行的相等断言。它能报告本例输出与预期不一致，无法替你判定业务规则。","refs":["S02","S01"]},{"title":"需要接手维护，就独立改一次规则","time":35,"cost":"拿已跑通的脚本，10 分钟画出读入、筛选和导出三步，15 分钟独立改一条规则，10 分钟用原样本和新样本复跑。","gain":"下次有人问“为什么这一行不见了”，你有一份能重跑的副本，能指到删行的条件，也能恢复旧结果。","limit":"一次性交付且有人负责后续维护，可把时间留给抽查。涉及多表、权限和部署时，这半小时远不够独立接管。","grade":"B","reason":"学习新库的实验提醒人们区分完成任务与理解代码，计算实践指南支持保留原始输入和处理步骤。这套分配时间的方法尚未被单独检验。","refs":["S03","S04"]}],"example":{"title":"要交出文件，还是下周还要自己改？","text":"有一项学习陌生 Python 库的实验，把 52 名已有 Python 经验的工程师分组。任务后的测验中，手写组的平均得分率约 67%，允许 AI 辅助的组约 50%。两组完成任务的用时差异没有达到统计显著。相差的 17 个百分点描述的是测验表现，不能当作程序员产能损失。\n\n这给“把整段代码交给 AI”加了一个条件。如果下次的考题就是你要独立修的故障，今天最好留一次关掉答案、自己改条件的机会。如果只要一个可核对的临时文件，做完输入输出核验就可以停。","refs":["S03"]},"kit":{"title":"一段能抓住误删零值的 Python 测试","intro":"复制到 Python 3 运行。先不改任何内容，确认两条测试通过。再把条件改成 if x，验一下警报会不会响。","language":"python","body":"def keep_reported(values):\n    return [x for x in values if x is not None]\n\nassert keep_reported([0, 2, None, 5]) == [0, 2, 5]\nassert keep_reported([None, 0, 0, None]) == [0, 0]\nprint(\"两条都通过\")","check":"默认运行时，改成 if x 后第一条断言就会失败。再问业务方，空字符串和 False 算不算已上报。如果规则改变，先加一个对应的例子。这里使用默认解释器设置，优化模式可能跳过 assert。"},"refs":["S03","S01","S02","S04"],"story":"客户回访名单里，0 代表本周一次也没下单，None 才是本周未报。把口头要求“清除空数据”改写成一句可以测试的规则。","targets":["挑出零值、缺失值和普通值三条记录，先写出期望结果，再和程序输出核对。","读懂筛选条件，能删改一条规则，并加一条防止老问题重现的测试。","从一份空文件开始写出清洗流程，保留原表，解释每条被排除的记录。"],"ai":"让它搭好读写表格的框架，列几个异常输入。自己先写预期结果，别让同一个回答既交卷又定答案。","skip":"不用背全套语法和库函数。先练读条件、查文档和验证输出。等你开始维护多人共用的项目，再系统补环境管理与模块组织。","question":"本周下单次数是 `[0, 2, None, 5]`，只有 `None` 代表未填。AI 用 `[x for x in data if x]` 清洗，程序实际会留下什么？","choices":["`[0, 2, 5]`","`[2, 5]`","`[0, 2, None, 5]`"],"correct":1,"explanation":"Python 在条件里把数字 0 和 None 都视为假。改成 `if x is not None`，才能保住“确实没有下单”的记录。程序顺利运行，只能说明它执行了这条规则。","practice":"给 `data = [0, 2, None, 5]` 再添一个 0 和一个 None。先手写只去掉 None 的预期结果，再用 Python 跑一次。试着把条件从 `if x is not None` 换成 `if x`，确认你能抓到漏掉的记录。"},{"id":"english","title":"英语沟通","category":"语言与表达","level":2,"minutes":10,"summary":"邮件能慢慢改，临场听到日期、范围和条件时要能追问。","keywords":"英文 翻译 外语 英语 口语 阅读 听力 english 邮件 雅思","why":"英文邮件里有查词、翻译和复核的余地。视频会议临近结束时，对方突然问能否把日期提前，留给你的通常只有一个停顿。此时最值钱的一句话，可能只是“你指的是初稿，还是最后签字的版本？”\n\n如果你一年只收几份英文资料，直接用翻译加术语表就可能够用。经常被点名表态的人，值得给自己练出几秒钟的缓冲。先把问题听明白，再决定要不要回答。","tips":[{"title":"背熟三种能把问题问窄的句子","time":15,"cost":"5 分钟从近期邮件挑三处歧义，10 分钟各练一次请求重复、二选一确认和复述。可以独自录音，无需先报课。","gain":"在没听清时能说 “Could you say the last part again?”，听懂单词但不确定含义时能给出两种选项。对方的回答能真正缩小范围。","limit":"如果困难主要在专业名词，先建一页双语对照，别把所有停顿都当成口语问题。","grade":"A","reason":"CEFR 明列请求澄清和核对理解这类可观察能力。它支持把追问当作目标，不保证背三句就达到某一等级。","refs":["S13"]},{"title":"只纠正一个会改变意思的错误","time":20,"cost":"找能判断语义的人陪练 10 分钟，约定只在时间、数量或否定说错时提示。自己再花 10 分钟重说。搭档时间和付费课费用另算。","gain":"能听出 “by Friday” 与 “on Friday” 给出的时间约束不同，接到提示后自己修正原句，并在换一个日期时再说对。","limit":"如果搭档只能给流利度分数，无法指出哪一项信息变了，这轮反馈价值有限。AI 给的语义判断也要核对。","grade":"B","reason":"课堂研究支持口头纠错，尤其是促使学习者自行修正的提示。个人商务陪练和机器人反馈不在同一条件下。","refs":["S15"]},{"title":"把背稿的最后一轮换成意外追问","time":25,"cost":"用 5 分钟准备一段真实介绍，请搭档在 10 分钟内临时改两次条件，再花 10 分钟回听。可让工具模拟提问，正式承诺要向团队核实。","gain":"碰到超出权限的变更时，能用自己的话说明可交付的部分和待确认的部分，给出下次答复时间。","limit":"只做书面交流时可先不练。常要谈判或处理专业争议时，还要补行业术语与真实互动。","grade":"B","reason":"CEFR 将处理后续提问列为发言能力之一。把一轮背稿换成条件变化练习是对这一目标的推演。","refs":["S14","S13"]}],"example":{"title":"同一句 “by Friday”，三个人能听出三件事","text":"假设客户在伦敦、设计在上海、审批人在出差。“周五前给我”至少还缺三件事，交哪一版、按哪个时区、谁来确认。可以先问 “Do you mean the draft or the approved version?”，再问 “What time on Friday, and in which time zone?”\n\n如果对方要的是审批件，而你只能保证初稿，“I can send the draft by then. I need to check the approval date.” 就是一次合格的回应。这里能当场验收的是双方能否说出同一个交付条件。口音是否变好，暂时不影响这个决定。","refs":["S13","S14"]},"kit":{"title":"三段可以直接开口的改期对话","intro":"把方括号换成自己的项目。请搭档临时把交付物、时区或批准人改掉一项。","language":"text","body":"确认范围\nWhen you say [the final version], do you mean [the draft] or [the approved copy]?\n\n核对时间\nJust to check, do you need it by [3 p.m.] on [Friday], [London time]?\n\n说明承诺边界\nI can send [the draft] by then. I need to confirm [the approval date].\nI'll update you by [noon tomorrow, London time].","check":"对话结束后，各自写下要交的版本、最晚时刻和仍未确认的事。对不上就只重练产生歧义的那一句。答应下一次更新时间前，先确认能够做到。"},"refs":["S13","S14","S15"],"story":"有人在会议最后提议把整批样品的交付提前两天。团队还没评估过产能，你要让对方知道你听清了，同时给自己留出核实的时间。","targets":["对照原文圈出时间、数量、否定和条件。核对译文是否偷偷把“可能”变成了“确定”。","把模糊的答复改成自己能兑现的一句话，并补上时区或日期。","不看翻译，能听出对方在改哪个条件，当场追问、复述并确认下一步。"],"ai":"把会议背景改成虚构信息，请它轮流扮演语速快的同事、临时改期的客户。每轮让它只追问一个条件，等你答完再纠错。","skip":"赶着开线上会议时，先放下生僻词表和口音模仿。能把数字、日期和承诺说清楚更急。要做专业口译，再单独练术语和连续表达。","question":"原定周五交付。对方说 “Could we move the deadline up by two days?” 你还没问团队，哪句回复既核对了日期，又没擅自答应？","choices":["“Sure, Friday works.”","“So, Sunday instead?”","“Do you mean Wednesday? Let me check with the team.”"],"correct":2,"explanation":"在这个语境里，move up 指提前。周五提前两天是周三。最后一句先确认日期，再说明自己需要核实。即使碰上有歧义的说法，复述具体日期也能让对方纠正。","practice":"把手机录音打开，依次应对“改时间、减预算、换负责人”。每次只说两句，第一句确认变化，第二句说你什么时候能答复。回放时听听有没有无意间做出承诺。"},{"id":"minutes","title":"会议纪要","category":"职场协作","level":0,"minutes":8,"summary":"真正值得复核的是从“讨论过”变成“决定了”的那一句。","keywords":"开会 转写 录音 会议纪要 待办事项 记录 总结 工作","why":"评审会上说“周五看看能不能发”，纪要写成“周五发布”。这句话只有几个字不一样，影响的却是工单、客户通知和三个人接下来的日程。更麻烦的是，谁都能在录音里搜到“周五”和“发布”两个词。\n\n生成全文摘要的成本已经很低。复核时间有限时，先花在改变别人行动的句子上。特别留意会上改过口的事项、带前提的承诺和没人明确接下来的活。","tips":[{"title":"找最后一次确认，保留“如果”","time":10,"cost":"用 3 分钟圈出日期和承诺，5 分钟核对最后一次讨论，2 分钟重写附带条件的句子。只用获准保留的转录或记录。","gain":"把已决定、待核实和被否决的方案分开。行动项能指回支持它的原话，避免把“评审日”抄成“上线日”。","limit":"转录也可能出错。听不清或最后没有明确结论时，保留待确认状态，请说话人核对。","grade":"B","reason":"产品文档提示转录与回顾可能有误，会议摘要研究也列出了多类错误。优先回听改口处是一种针对性抽查。","refs":["S43","S42"]},{"title":"拿原议程反查一次遗漏","time":10,"cost":"会前留 2 分钟把议题编号，会末用 3 分钟独立记决定，会后再花 5 分钟从议题逐项找回对应结论。","gain":"给每个议题标出已决、延期、未讨论或待确认。这样即使 AI 漏掉一整个议题，也有另一份清单提醒你回查。","limit":"临时插入的事项不在原议程里，仍需补记。两份记录若都来自同一个摘要，就没有独立对照的作用。","grade":"B","reason":"人工标注的会议摘要中有遗漏这一错误类别。议程反查能提供另一个入口，研究没有测这种办法能找回多少。","refs":["S42"]},{"title":"让行动项可以被当事人否认或确认","time":5,"cost":"用 3 分钟写下谁同意做什么、交给谁、何时确认，2 分钟标出空缺。等待对方回复的日历时间另算。","gain":"一条行动可以直接交给负责人核对。会上没定期限就写“日期待定”，没有人认领就写“待分配”，避免捏造承诺。","limit":"纯讨论会不一定有任务，允许清单为空。涉及正式表决的纪要仍要遵守本组织的确认程序。","grade":"B","reason":"地方政府的会议记录指南支持记录决定、动作和负责人。标出空缺和逐条确认是本文的执行建议。","refs":["S44"]}],"example":{"title":"一段 45 分钟的会，有必要重听 45 分钟吗？","text":"假设普通周会列出 4 条会后行动。每条回听前后合计 90 秒，再用 4 分钟把分歧发给负责人确认，一轮投入约 10 分钟。这比从头播放短，但只覆盖已经被摘要提到的事项。如果摘要把第五条整个漏了，沿着它回听永远找不到。\n\n所以留一条独立的线索。会议结束前自己记一份决定清单，或者拿原议程逐项对照。涉及正式承诺、有争议的记录或按规定须完整核查的场合，这种抽查不能代替完整流程。","refs":["S42","S43","S44"]},"kit":{"title":"一封能把分歧暴露出来的确认消息","intro":"把方括号换成会上能查到的事实。请明确把谁来做、什么时候判断、实际交付日期分开。","language":"text","body":"关于 [议题]，请核对我记录的最后决定。\n\n已决定　周五评审，暂不承诺周五发布。\n行动　小林在 [已确认时间 / 待定] 前提交评审稿。\n发布条件　[满足哪些条件，谁有权确认]\n待确认　实际发布日期及对外通知人。\n核对依据　[原议程编号 / 最后一次确认的时间码]\n如有出入，请指出需要改动的句子。","check":"用原议程逐项打勾。凡是在议程里找得到、消息里完全看不到的事项，回去确认是取消、延期还是漏记。沉默不能自动当作同意。"},"refs":["S42","S43","S44"],"story":"上线时间在同一次会议里改过两次，项目经理希望用一条短消息向所有人交代最后确定的动作。请按发言顺序核对下面三句话。","targets":["逐项核对负责人、交付物、时间和前置条件，特别留意最后一次变更。","把决议和待确认事项分开，把“尽快推进”改成能核实的下一步，不确定就标待确认。","能在散会前当场复述分歧和决定，请相关人确认，发现没分配的事项。"],"ai":"用允许处理的会议记录生成行动项草稿，每条都要求附上原句或时间戳。没有明确约定的地方留空。","skip":"内部行动清单不必逐句修饰发言。先把决定和待办核实清楚。如果要保留正式逐字记录，另按约定校对原话。","question":"发言先后为“小林周五发正式版”“先等等，周五只评审，发布日待定”“好，按后一个来，小林送审”。纪要怎么写？","choices":["小林周五发布正式版。","评审取消，小林等通知。","小林周五送审，正式发布日期待定。"],"correct":2,"explanation":"最后确认的动作是送审，正式发布仍无日期。记录变化时要更新动作和时间的关系，不能只留下最近出现的人名和日期。","practice":"从最近一次讨论里挑三句话，分成“决定了、提过但没定、仍需追问”三组。把一项决定改写成含人名、动词、交付物和时间的短句。缺哪项就写待确认。"},{"id":"stats","title":"统计思维","category":"编程与数据","level":2,"minutes":10,"summary":"汇报增长前，把百分比换回人数，把平均数的权重说清。","keywords":"统计学 概率 样本 平均值 分母 因果关系 数据分析 数学 百分比","why":"“转化率提升了 50%”可以是一条值得追问的消息。若每百人里原来有 2 人下单，现在有 3 人，新增的其实只有 1 人。若两个月来的还不是同一类客户，连这多出来的 1 人该记在谁头上都不好说。\n\n只要工作里常出现“增长”“平均”“大多数”，就值得学会把一句结论倒推回几个人、几件事。能做到这一点，很多争论在打开分析软件之前就能结束。","tips":[{"title":"同一行写出相对变化和百分点","time":10,"cost":"从一份周报挑一个百分比，5 分钟找原始分子和分母，5 分钟把标题改写成两种说法。纸笔即可。","gain":"从 2% 到 3%，可以同时报告“提高 1 个百分点”和“相对增长 50%”。两期若各有一万人，分子相差 100 人。","limit":"起始值为零时无法照常计算相对增长。两期分母不同，要列出两期实际人数，不能套用同一万人。","grade":"A","reason":"百分点是两个百分比的差。相对增幅还要除以基期值，两个量可以直接验算。","refs":["S11"]},{"title":"把“平均”改写成“平均每谁”","time":15,"cost":"拿两组人数悬殊的数据，先用 5 分钟做等权平均，再花 10 分钟按人数加权，并给两个数各起一个标题。","gain":"明确“平均每家店”和“平均每位顾客”给了谁相同权重。以后看见总计行，知道应该向制表人补要哪一列。","limit":"各组有重叠，或同一个人可以出现多次时，人数不能直接相加。别在汇总表上猜去重结果。","grade":"A","reason":"加权平均公式支持按人数合并互不重叠群体的比率。权重由问题决定，公式本身不替你选。","refs":["S10","S12"]},{"title":"宣布改版有效前，固定一次人群构成","time":30,"cost":"找两期同口径分组表用 10 分钟。用旧权重重算新数据用 15 分钟，余下 5 分钟写一个竞争解释。取不到分组明细时另计。","gain":"得到一个可与总趋势并列的数。若固定权重后增幅消失，汇报时就能把人群构成变化单独列出来。","limit":"这只排查了已有分组的构成差异，不能排除季节、选择偏差等因素。需要因果结论时，还得另外设计比较。","grade":"B","reason":"重算用的是加权平均的直接性质。挑哪几个分组来检查、它们能否解释一次业务变化，需要额外证据。","refs":["S10"]}],"example":{"title":"两个渠道都没进步，总转化率为何翻了几倍？","text":"老客转化率一向是 20%，新客是 2%。上月来了 100 位老客、900 位新客，合计 20 + 18 = 38 单，转化率 3.8%。本月客户构成调换，合计 180 + 2 = 182 单，转化率 18.2%。\n\n总体变化是真的，但这组数没有要求任何一个渠道变得更好。若按上月的客户构成重新加权，本月仍是 3.8%。看到增长先做一次这种重算，能发现解释里漏掉了谁。它依然不能证明某个改动没有作用。","refs":["S10","S11"]},"kit":{"title":"一条可以直接放进周报的数字说明","intro":"方括号里的文字要从原始明细里找。基期为零时，删去相对变化一项。","language":"text","body":"对象与时间　[同一批对象吗？观察窗口各有多长？]\n上期　[分子] / [分母] = [基期比率]\n本期　[分子] / [分母] = [本期比率]\n绝对变化　[(本期小数比率 − 基期小数比率) × 100] 个百分点\n相对变化　[差值除以基期比率，写成百分数]\n把本期各组比率按上期人数占比重算　[结果]\n目前还不能排除　[客群变化、季节、其他同时发生的事]","check":"拿两期各 100 人、下单数从 2 到 3 的例子试填，应得到增加 1 个百分点、相对增长 50%。原始明细没有分组时，构成变化一栏写未知。"},"refs":["S10","S11","S12"],"story":"两家门店试饮后都做了调查。东区 10 人试饮，9 人愿意再来。西区 90 人试饮，45 人愿意再来。总部简报写“顾客回访意愿为 70%”。核对一下这行字。","targets":["把每个比率还原成“多少人里有多少人”，查清没被统计的人。","换一种分组或权重，检查结论是否反转，能把相对变化改写成绝对差。","自己界定总体、指标和比较对象，能举出另一种可能解释，并说出数据无法回答什么。"],"ai":"让它生成画图代码，或者故意构造一组会让平均数误导你的数据。选择哪种算法、对外说哪句话，留给自己。","skip":"手上只有几组汇总数字时，可以先放下复杂模型的调参技巧。先讲清比较的是谁、和谁比。要从样本推到更大群体时，还得认真补抽样和不确定性。","question":"两区共 100 位不同试饮者，人人作答。要说“所有试饮者中愿意再来的比例”，该写多少？","choices":["54%","70%","90%"],"correct":0,"explanation":"愿意再来的人有 9 加 45，共 54 人。70% 是把两个门店的比率等权平均，给了小门店和大门店一样的影响。90% 只代表东区。这里问的是人。","practice":"东区从 10 人中 9 人愿意再来，改成 100 人中 90 人愿意再来。西区仍是 90 人中 45 人愿意。两个门店的比率都没变。重新算全体比例，解释它为什么从 54% 变成约 71.1%。"},{"id":"search","title":"文献检索","category":"学习与研究","level":1,"minutes":15,"summary":"能把一句话追到原文，比一次搜出五十篇更有用。","keywords":"学术 搜索 文献 检索 参考文献 论文 查资料 DOI 来源 学术搜索","why":"客户在方案上留了一条批注，“能把支持这个数字的论文发给我吗？”这时候才发现，标题和期刊都很像真的，点开链接却是另一个课题。花了半小时把引文格式排整齐，真正能用的一条还没找到。\n\n如果你只是想知道一个术语怎么拼，搜到权威定义就可以停。若这句话明天要署你的名，至少要过两道关。先查文献是否存在，再查作者是否真的得出了这句结论。","tips":[{"title":"先写一句什么样的研究才算答题","time":10,"cost":"5 分钟把问题拆成人群、比较对象和结果，5 分钟各写一组同义词，先试一条检索式。一般可从公开数据库起步。","gain":"把“AI 有用吗”缩小为“学生停止使用 AI 后，独立考试成绩和对照组相比怎样”。可以当场排除只测满意度或教师备课用时的文章。","limit":"新问题用词还不统一时，过多限制会漏文献。先看几篇相关摘要里的原词，再加筛选条件。","grade":"B","reason":"Cochrane 手册支持按概念组织检索。这里为日常查证简化了流程，未覆盖系统综述所需的全部步骤。","refs":["S29"]},{"title":"分两次查一条关键引文","time":15,"cost":"用 5 分钟在期刊、DOI 登记或学术数据库交叉核对题名和作者，再花 10 分钟找到支持原句的结果段。付费全文和等待馆际互借的成本另计。","gain":"分别标出“书目存在”和“原文支持”。如果只读到了摘要，就只保留摘要明确说出的内容，把其他细节标成待核。","limit":"一次没搜到不能判为虚构，题名翻译、版本变化或会议记录缺失都可能让检索失败。找不到支持句时先撤掉这条论据。","grade":"B","reason":"书目核查研究直接发现虚构与真实文献中的信息错误。两步核验是针对两类风险设计的做法，未测节省工时。","refs":["S28","S27"]},{"title":"给会更新的结论留一行检索日志","time":10,"cost":"花 3 分钟记平台与日期，4 分钟复制完整检索式和筛选条件，3 分钟记下最像答案却被排除的一篇及理由。后续每次更新补一行。","gain":"同事下个月可以重做同一检索，并看出哪些是新增研究、哪些只是换了筛选口径。","limit":"查一个不会复用的定义，保存原始链接通常够了。若要发表系统综述，要回到完整规范并记录各个数据库。","grade":"B","reason":"PRISMA-S 将平台、日期和检索式列为重要报告信息。一行简记适合个人复查，不能宣称检索已经穷尽。","refs":["S30"]}],"example":{"title":"一条确实存在的引文，也能把话说错","text":"有一项早期研究从 84 篇生成文本里核查了 636 条参考文献。其设置下，GPT-3.5 提供的引文中有 55% 是虚构的，GPT-4 对应比例为 18%。这是旧模型的历史样本，不能拿来估算今天随手一问的风险。\n\n再看另一种错法。你能查到一篇真实论文，说 AI 辅助写作在特定任务中平均快了四成。把它接在“所有岗位每周能省两天”后面，书目全对，论断依然没有依据。两道关必须分开过。","refs":["S28","S16"]},"kit":{"title":"一份可复查的检索记录","intro":"在支持布尔检索的数据库先试这组英文词，再用最接近的论文补上作者自己的说法。不同平台的引号、字段和运算符可能不同。","language":"text","body":"问题　停用 AI 辅助之后，学生能否独立完成新题？\n检索式　(\"AI tutor\" OR \"generative AI\") AND (unaided OR unassisted OR \"independent test\")\n平台与日期　[名称] / [日期]\n纳入　[学生独立作答，有可比较的结果]\n排除　[只有满意度或带工具的练习成绩]\n书目存在　[题名、作者、年份、DOI 或正式页面]\n支持原句　[研究对象、结果段或表格、结论的限制]","check":"先拿 S25 的高中数学实验检查纳入标准。若检索式漏掉这篇，检查原文用词，再尝试只检索第一组概念。一次找不到不等于研究不存在。"},"refs":["S28","S16","S29","S27","S30"],"story":"你在替培训部门查一项采购建议。试用期里新人借助 AI 做题很快，部门更想知道试用结束、工具停掉以后，成绩是否还能保持。","targets":["在原始页面核对标题、作者、年份和标识符，再看研究对象与结果指标。","把问题拆成对象、干预和结果，替换一个同义词，比较搜到的内容怎样变化。","自己写纳入与排除规则，保留完整检索记录，并能解释可能漏掉了哪类材料。"],"ai":"请它为每个概念列出中英文同义词，拿你已经找到的一篇文章做反向测试。引用信息回到期刊或数据库核实。","skip":"几页课程报告不必先搭一整套文献管理系统。先查一篇贴题的原文，把检索词和出处记下来。资料多到重复下载时，再整理标签和自动归档。","question":"你想找“关掉 AI 之后，学生还能做对题吗”的研究。只看摘要里的测量方式，哪一项最值得先打开？","choices":["学生自评使用聊天工具后更有信心。","学生练习时可以用工具，之后独立完成一组新题。","教师用 AI 准备题目的平均耗时。"],"correct":1,"explanation":"第二项有离开工具后的表现指标。接着还要查有没有合适的对照组、两组起点是否可比，以及新题离原题有多远。只凭这一句还不能宣布哪种教学更有效。","practice":"试搜“AI tutor unaided test”，再把最后两个词换成“independent performance”。两次各挑前三条结果，用一列写测量指标，一列写是否关闭工具。选出最贴题的一篇，核对原文。"},{"id":"slides","title":"PPT 制作","category":"设计与创作","level":0,"minutes":8,"summary":"能让人看清要做的决定，就不必为每一页重新设计版式。","keywords":"幻灯片 演示 文稿 PowerPoint 答辩 汇报 排版 设计","why":"申请增开一个服务窗口，做了 26 页汇报。前五页介绍部门，后五页展望未来，负责人在手机上划了半天，只问“不开的话，明天会有多少人等？”这一页恰好没做。\n\nAI 可以把标题、图片、图标很快铺满页面。更值得练的是决定每个位置放什么证据。把最能改变决定的一页做扎实，往往比让所有页面看上去一样隆重更容易验收。","tips":[{"title":"把目录式标题改成可质疑的判断","time":15,"cost":"取下次要讲的三页，各花 5 分钟写成完整句，再检查每句在页面上都能找到对应数字、图或原话。","gain":"只把三条标题发给同事，他能说出目前的问题、依据和要决定的事。缺证据的标题会在这一步暴露。","limit":"议题尚在探索，或者只是用作导航时，可以保留问题式标题。不要为了句子有力，抹掉“预计”和“在这些条件下”。","grade":"B","reason":"工程教育研究比较了整套幻灯片设计。它支持把主张和视觉证据放在一起，却未单独测量改标题的作用。","refs":["S21"]},{"title":"让关键图离开颜色也能读","time":10,"cost":"5 分钟给图中系列加直接标签，5 分钟用灰度或高对比度检查，按放映顺序读一次。已有演示工具即可。","gain":"不靠“红色那条”“右上角那个”也能认出对象、单位和时期，使用辅助技术的读者可以按预期顺序读取内容。","limit":"自动检查只能发现一部分问题。正式投影前仍要用实际尺寸看一次，尤其要检查图表内部的小字。","grade":"A","reason":"PowerPoint 官方文档明确给出标题、阅读顺序、对比度和避免仅靠颜色区分信息的做法。","refs":["S22"]},{"title":"用一次无讲解阅读决定还要不要美化","time":15,"cost":"整理一页用 8 分钟，找没参加项目的同事看 2 分钟，5 分钟记录他复述时漏了什么。另占用同事约 2 分钟。","gain":"如果对方能说出建议、最重要的反例和需要他做的决定，先停在这里。说不出时，下一轮只改那一处。","limit":"客户发布会、品牌发布和远距离投影有额外视觉要求。一位同事的反应只用于排查问题，不能代表全部听众。","grade":"C","reason":"读者复述是这里建议的低成本试读方法。现有对照研究测了理解，并没有验证两分钟试读或规定过关人数。","refs":["S21"]}],"example":{"title":"只拿得出一页，哪三个数不能删？","text":"假设下场培训有 116 人确认，原场地只有 80 个座位。备选场地有 140 个座位，今天 17 点前可以换。把“报名情况概览”换成“确认人数超过座位 36 人，今天 17 点前可换场”。图里标出 80、116 和 140，页脚写明确认名单的截止时间。\n\n如果有人质疑会有缺席，你还能算出一个门槛。至少 36 人缺席才坐得下，约占 116 人的 31%。没有往期到场记录，就保留这个条件。不能直接把确认人数当成明天一定会到的人数。","refs":["S21","S22"]},"kit":{"title":"一页可以直接填的决策稿","intro":"把这五行贴到空白幻灯片，填完再决定哪些适合文字，哪些需要图。","language":"text","body":"标题　确认人数超过座位 36 人，今天 17 点前可换场\n需要谁决定　活动负责人决定是否换到 140 座的场地\n依据　现有 80 座 / 已确认 116 人 / 备选 140 座\n关键条件　至少 36 人缺席，原场地才容得下其余确认者\n数据与缺口　[名单截止时间及出处] / [换场费用] / [往期缺席记录]","check":"找一个没参加筹备会的人读。他能指出谁做决定、最迟何时定、什么情况会改变选择，就可以把背景细节移到备份页。"},"refs":["S21","S22"],"story":"运营想更换仓库。下批到货共 320 箱，空货位只能放 260 箱。会议只讨论要不要租临时货位。把“仓储运营状况与发展展望”改成一句可以据此做决定的标题。","targets":["遮住正文，只读标题，能说出听众要做什么决定、理由是什么。","删掉一页装饰，把一张图、一句结论和一个待决问题放在同一页。","从听众最可能问的三个问题出发，独立完成一份能在规定时间里讲完的报告。"],"ai":"请它把同一份已核实的素材排成两版，分别给参与者和负责人看。让它标出缺少数据的地方，禁止自行补数。","skip":"先跳过转场特效、三维图标和逐页找配图。等到演示确实要解释一个随时间变化的过程，再考虑动画。","question":"只知道到货量和剩余容量。下面哪句话能用于明天的决策会？","choices":["下批到货超出空位 60 箱，需要临时库位或分批收货","仓储情况与相关数据分析","仓库长期严重不足，立即迁建新仓"],"correct":0,"explanation":"第一句让人知道缺口和可选动作。第二句只报了主题，第三句把一次到货推成了长期结论。决定前还可查有没有即将腾出的货位。","practice":"拿一份旧幻灯片，只抄前五页的标题。把每个“情况介绍”改成一句可以被追问的判断。删掉其中一页再读，逻辑没有断就让它留在备份里。"},{"id":"prompting","title":"写提示词","category":"职场协作","level":1,"minutes":10,"summary":"经常重复同一任务，留几道会出错的样例，比收藏长提示更实用。","keywords":"提问 Prompt 提示词 大模型 ChatGPT 人工智能 AI 协作 验收标准","why":"客服组用同一段提示给工单分类。演示时十条都对，上线后“已经退款但钱没到账”却被当作“请求退款”，又发出一封申请流程。你当然可以再加一句“请认真理解客户意图”。真正能判断这次修改管不管用的，是把这条工单再放回去。\n\n如果每次要的都是一段不同风格的文案，没必要建完整题库。重复提取资料、分单、改格式时，值得把精力从措辞转到输入、标准答案和会失败的边界上。","tips":[{"title":"用一对相似输入写清边界","time":15,"cost":"5 分钟找一条出错记录并脱敏，5 分钟写一条只差一个条件的邻近例子，5 分钟给两条分别定正确输出。工具调用费按实际计。","gain":"“申请退款”和“已退未到账”得到不同动作。以后换一句提示，至少能检查这条分界是否还在。","limit":"如果业务方自己也无法给一致答案，先回去统一规则。把有争议的样本强行定成真值，会让测试奖励错误行为。","grade":"B","reason":"工程评测指南提倡从真实失败和可判断的结果开始。个人只写一对相近样例是简化做法。","refs":["S41"]},{"title":"只调换示例顺序，看看结论稳不稳","time":20,"cost":"5 分钟固定模型、参数和待测输入，10 分钟换两种示例排列运行，5 分钟对照。要支付额外调用或等待时间。","gain":"发现看似有效的提示是否会因例子位置变化而翻转。分类一旦发生变化，就有理由保留人工检查。","limit":"只试两次无法分离模型随机性。需要归因时，每种排列都要重复运行，并检查模型版本和参数。","grade":"A","reason":"ACL 研究在多种少样本分类设置中直接观测到示例顺序敏感性。并不保证你的任务一定会复现。","refs":["S40"]},{"title":"把严重错误单列，再比较总分","time":30,"cost":"10 分钟给历史失败分级，10 分钟选一小组未参与调试的记录，10 分钟把新旧提示并排跑一次。以后维护样例和标注也会花时间。","gain":"保留一份能解释换不换版本的表。只要新版新增了不该自动结案的记录，就先暂停替换，核对这条失败。","limit":"没有反复使用的任务，不必承担维护成本。关键错误清单也要随业务变，测试通过仍需观察真实使用。","grade":"C","reason":"回归评测有工程实践依据。把哪类错误定为一票否决、用几条题目和何时切换，需要由使用方决定。","refs":["S41"]}],"example":{"title":"从 8 条答对到 9 条答对，要不要换新版？","text":"假设旧提示在 10 条样例中答对 8 条，新提示答对 9 条。摊开看，它修好了两处轻微的格式错误，却把一条原本该转人工的争议工单判成自动结案。只看总分，新版赢了。按“未经确认不能结案”的底线，它没有通过。\n\n先列不能发生的错误，再看普通错误和人工复核用时。10 条是为了演示方便，不能据此宣称上线准确率为 90%。如果十条全是调试时反复用过的，还要留出没参与修改的新案例。","refs":["S41","S40"]},"kit":{"title":"一组故意让提示词出错的报名记录","intro":"把下面的规则和数据一起交给工具，保留标准答案在自己手里。这些记录均为虚构。","language":"text","body":"任务　每个报名号保留最后一次提交。时间并列且内容不同，转人工确认。\n输出　报名号、姓名、场次。另列待确认记录。\n报名号\t姓名\t提交时间\t场次\nA01\t王小雨\t09:30\t下午\nB02\t王小雨\t09:15\t上午\nA01\t王小雨\t09:00\t上午\nC03\t李青\t09:45\t晚上","check":"正确结果有三人，A01 下午，B02 上午，C03 晚上。调换行序后答案应当不变。再加一条 C03、09:45、上午的冲突提交，这次 C03 应进入待确认。"},"refs":["S41","S40"],"story":"训练营允许重复报名，以最后提交的版本为准。两位名字相同的人分别拥有自己的报名号，同一个人修改表单也会留下多行。","targets":["举出一个合格输出和一个看似合理的错答，说得出两者差在哪里。","能补上关键约束、反例和缺失信息的处理方式，改完用同一组例子复测。","能从零设计任务说明与验收样例，换成没见过的数据后仍能判断做得怎样。"],"ai":"请它扮演挑剔的执行者，先列出两种可能的理解，再各给一个会出错的案例。选定规则后，自己留一份没有给它看过的测试样本。","skip":"可以先跳过按模型背诵的提示词大全。一条经过复测的具体规则更容易迁移。需要稳定批量输出时，再系统设计格式约束和评测样本。","question":"已知每人有唯一报名号。同一人可多次报名，要保留其最后一条记录。哪句要求最有用？","choices":["按报名号去重，保留时间最新的一条。时间并列或缺失时单列给我。","请你作为一位优秀的表格专家，认真去重。","遇到相同姓名就保留最后一行。"],"correct":0,"explanation":"第一句给了判断身份的依据、保留规则和例外处理。最后一行未必最晚，同名也未必同人。要继续验证，可以故意把记录的排列顺序打乱。","practice":"写四行虚构记录，让其中两人同名、一人报了两次，行序和时间相反。先自己写出答案，再交给工具。最后用一条时间缺失的记录检查它会不会擅自猜测。"},{"id":"charts","title":"数据可视化","category":"设计与创作","level":1,"minutes":10,"summary":"柱长表示数量就从零画起。想看小变化，可以换图并标出差值。","keywords":"图表 绘图 数据分析 图形 科研绘图 折线图 可视化 chart","why":"周会上两根柱子几乎一高一矮，高的那根约有矮的五倍。仔细读标签，满意率只是从 48% 变成 52%。有人说这就是故意误导，也有人说数字明明都写着。两边都略过了一个问题，读者第一眼比较的是柱长，还是旁边的小字？\n\n值得学的制图知识不多，但有些规则可以立刻验证。先换一条坐标轴看看，改变的是数据，还是读者从图形上看到的差距。","tips":[{"title":"画柱子前先检查零在哪里","time":5,"cost":"在现有图里花 2 分钟找基线，3 分钟生成一版从零开始的图，比较柱长和标签的比例。","gain":"一眼发现“数值差一点、柱长差几倍”的情况。把起点改回零，柱长比例会和正数的数值比例一致。","limit":"涉及负数时保留清晰零线，让正负分向两侧。折线图重点若是变化趋势，无须把这条规则生搬过去。","grade":"A","reason":"英国政府制图指南明确建议条形图以零为起点。示例中的两个长度比也能用减法和除法验证。","refs":["S33"]},{"title":"要读出细小差异，就把差值写在图上","time":15,"cost":"5 分钟做一张点图或折线图，5 分钟标出区间、起点和终点，5 分钟用同一句说明和零起点柱图比较。","gain":"既能保留变化方向，又让读者直接看到“增加 4 个百分点”。读者不必用眼睛估两根柱子的长度。","limit":"只有两三个精确数字且没有趋势问题时，一句话可能已经够了。换成折线也不能免除清楚标轴的责任。","grade":"B","reason":"感知实验支持慎用截断轴，百分比指南说明差值写法。哪种图在你的版面上更清楚，仍要用真实任务检查。","refs":["S34","S11"]},{"title":"把“看出多大”和“要不要行动”分开问","time":20,"cost":"准备两版同数据的图用 10 分钟，再用 10 分钟请两名读者各看一版，分别问差多少和会不会因此改计划。需要两位读者配合。","gain":"发现究竟是图让人读错数，还是大家读对了数却对行动门槛意见不同。前者改图，后者要补背景和决策标准。","limit":"两位读者只能帮助发现误读，无法估计误读比例，也无法证明某张图导致态度改变。","grade":"C","reason":"两项研究测了不同的结果。分开问是受其启发的试读办法，并非经过验证的两人实验设计。","refs":["S34","S35"]}],"example":{"title":"同样 4 个百分点，怎么画成了 5 倍？","text":"把柱状图的基线设成 47%，两根柱子露出的长度就是 48 − 47 = 1 和 52 − 47 = 5。若从零起画，长度比则是 52 ÷ 48，约 1.08。两张图都用同一组数据。要突出小幅变化，用两点加“上升 4 个百分点”的标注就足够明确。\n\n实验在这里还有一处有用的分歧。Correll 等发现，截断坐标轴会影响读者感受到的差距。Driessen 等在两个附带背景的折线图情境里，未检出对意见或估计的显著影响。感到差距更大，距离改变态度还有一步，别把前一种发现说成后一种。","refs":["S33","S34","S35"]},"kit":{"title":"一份可以复画的两点数据","intro":"把两列粘贴进制图工具。画两张柱状图，第一张从 0% 开始，第二张从 47% 开始。第二张只用于识别问题。","language":"text","body":"轮次\t支持率\n第一次\t48%\n第二次\t52%","check":"从零开始时柱长比约为 1.08，从 47% 开始时柱长比变成 5。请写一条不依赖颜色或柱长的说明，例如“支持率由 48% 升至 52%，增加 4 个百分点”。"},"refs":["S33","S34","S35","S11"],"story":"两次用户调查的支持率从 48% 到 52%。制图工具把纵轴下限设在 47%。你需要给图片写一条在语音播报里也准确的说明。","targets":["从图上读回几个原始值，对照单位、时间间隔、坐标起点和图例。","能为强调差距的图换成点图，或把表达大小的柱子改到从零起步，并标清实际数值。","根据读者的问题独立选图，让没看过数据的人看一遍，查他们得出的结论。"],"ai":"请它把同一组数据分别做成柱图和点图，保留单位与原始数值。自己比较两张图首先让人注意到什么。","skip":"先别收集几十套配色和稀奇图形。先画一张两种颜色、单位完整的图。要同时比较多组数据时，再补颜色区分和图例设计。","question":"支持率从 48% 升到 52%。哪一句能准确说明变化，而且不会把柱高变化误当成支持率的变化？","choices":["支持率涨到了原来的五倍。","支持率相对增长了 4%。","支持率增加了 4 个百分点。"],"correct":2,"explanation":"52% 减去 48% 是 4 个百分点。若问相对增幅，要再除以原来的 48%，约为 8.3%。截掉的纵轴改变了柱子的可见高度，原始比例并没有变。","practice":"用 48% 和 52% 画两组柱子，一组从 47% 起，一组从 0 起。都标上准确值。再写一个不靠柱高也能读懂的标题。若你最想表达的是 4 个百分点的差，试试只用两个点和一条注释。"},{"id":"papers","title":"论文精读","category":"学习与研究","level":2,"minutes":15,"summary":"只精读会改变决定的论文，先看人群、对照和测量时间。","keywords":"科研 学术 论文 阅读 文献 解读 摘要 证据 实验 研究生","why":"两份简报先后送到培训负责人桌上。一份写 AI 辅导比课堂有效，另一份写用了 AI 考得更差。预算只能批一次，该信哪份？如果只让模型把两篇摘要再压成一句话，很可能把真正重要的差别压掉。\n\n精读的起点可以很小。把研究对象、对照组、工具怎么用、什么时候测、实际测到什么并排写下。若哪一栏的差别足以让你改决定，就值得把对应的方法和结果段读完。","tips":[{"title":"在摘要旁补一行适用范围","time":15,"cost":"5 分钟圈出样本和比较组，5 分钟查工具和持续时间，5 分钟把这些条件加回一句结论。需能读到对应方法或摘要。","gain":"把“AI 比课堂好”收窄为可核对的课程、任务、对照与测量时点。把原文没交代的条件直接写成未知。","limit":"只看到二手报道时不要补造样本量或实验周期。若原文只报告短期结果，也不要替作者许诺一年后的效果。","grade":"B","reason":"对 4,900 份科研摘要的评估发现了扩大概括范围的问题。逐项加回限定语是应对它的一种办法。","refs":["S27","S26"]},{"title":"把练习成绩和撤掉工具后的成绩分开抄","time":20,"cost":"10 分钟在方法里找测试规则，10 分钟把各组在两个时点的结果分栏抄出。没有测量的一格留空。","gain":"能说清楚学生在哪个阶段可以用帮助、哪个阶段必须独立作答，从而发现同一工具对两项结果可能方向不同。","limit":"如果工作允许永久使用工具，独立完成未必是唯一目标。反过来，只测当场速度的研究也无法回答能力是否保留。","grade":"A","reason":"高中数学实验直接报告练习与撤掉工具后测试的不同结果。这一判断限于该实验的组别与测量。","refs":["S25"]},{"title":"要花一笔钱，再找一篇可能推翻它的研究","time":40,"cost":"15 分钟反向检索，15 分钟按同一组字段并排读第二篇，10 分钟写下最可能改变选择的本地条件。全文获取与专业评审另计。","gain":"得到一条能用在试点里的验收条件。例如工具停用一周后，让新人完成同难度的陌生工单，与未用者比较。","limit":"选两篇论文可能遗漏整个研究方向。金额大、影响面广时要继续查综述、核查方法质量，不能把两篇案例当成完整证据。","grade":"C","reason":"两项实验说明工具设计与评价方式值得区分。额外找一篇、间隔一周和怎样试点，都是供读者修改的方案。","refs":["S26","S25"]}],"example":{"title":"两项研究，能否投票表决要不要买 AI 家教？","text":"一项大学物理课程实验把专门设计的 AI 辅导与课堂主动学习做比较，覆盖两节课。使用辅导工具时，学生课后测验表现更好，所用时间更短。另一项近千名高中生参加的数学实验中，通用对话帮助提高了当下练习表现，撤掉后独立考试成绩却比对照组低约 17%。有教学引导限制的版本大幅缓解了这个问题。\n\n两项实验没有测同一件事。若你采购工具是为了让新人独立上岗，应该追问试用结束后能否独立完成一项新任务。如果只是要提高当场操作速度，就应另外测带工具的完成时间和错误数。","refs":["S26","S25"]},"kit":{"title":"一张能把两篇论文放在一起的对读表","intro":"复制到表格软件中。每列描述一篇研究，空缺写“未报告”，不要根据标题猜。","language":"text","body":"项目\t论文甲\t论文乙\n研究对象与课程\t高中数学\t大学物理\n允许怎样使用工具\t通用辅助或受限辅导\t专门设计的课程辅导\n和谁比较\t未获该工具的对照组\t课堂主动学习\n何时测\t练习与撤去工具后\t两节课各自的课后测验\n一年后还会吗\t这组结果无法回答\t这组结果无法回答\n原始来源\tS25\tS26","check":"把表格最后两行盖住，试着解释“撤掉帮助后怎样”和“这节课学得怎样”为何不能互相替代。然后回到方法部分核对比较条件。"},"refs":["S26","S25","S27"],"story":"项目组准备把一篇大学物理课的论文放进产品提案。客户希望把它写成“一学年的课堂教学都可以替换”。先核对研究的测量时间。","targets":["把总结中的每个具体数字定位到原文，查单位、样本和比较组。","把过强的总结改成材料能支持的句子，补回对象、条件和时间。","独立解释一个关键图表，提出一种替代解释，再设计能把两种解释分开的比较。"],"ai":"让它按“对象、比较、指标、测量时间”整理你提供的段落。允许它填写“文中未说明”。自己回原文定位每个答案。","skip":"不必逐句翻译整篇论文。先追一条与你有关的结论，从图注读回方法。关键术语、排除标准和可能改变结论的原句值得精读。","question":"一项大学物理研究比较了专门设计的 AI 辅导和课堂主动学习，测了两节课各自的课后表现。哪一句超出了这套设计能直接支持的范围？","choices":["可以比较学生在两种条件下的课后测验表现。","换成通用聊天工具后能否重现结果，还需要验证。","任何专业的学生使用任意聊天机器人，一年后都能记得更牢。"],"correct":2,"explanation":"研究对象、工具类型和时间跨度都变了。短期测验不能替代一年后的追踪，定制辅导也不能直接代表任意聊天工具。原研究发现的短期收益依然值得认真看。","practice":"打开来源 S26 的大学物理课研究，查两组学生在第二个教学单元互换了什么。把摘要结论压成一句话，写上“在哪门课、与谁比、何时测”。再补一句你还想知道但研究没回答的问题。"},{"id":"speaking","title":"公开演讲","category":"语言与表达","level":2,"minutes":8,"summary":"比起多背一遍讲稿，更值得练一次被打断之后怎样回答。","keywords":"口才 演讲 答辩 汇报 演示 表达 即兴 发言 面试","why":"开口三分钟，听众问“刚才的 30% 和谁比？”如果答案埋在第十二页，你是把演讲从第一段重新启动，还是先用一句话把比较对象讲清？这就是会写演讲稿和会当场解释一件事之间的距离。\n\n只做一次录播，提词器可能已经够用。经常要做项目答辩、销售演示、内部争取资源的人，值得单独练习脱离稿子后怎样接住问题，尤其是目前答不上来的那种。","tips":[{"title":"回看时只挑一个听众听不懂的地方","time":20,"cost":"2 分钟录下真实开场，8 分钟回听并标出一句含糊的话，5 分钟重写，5 分钟再录和比较。手机即可，录别人前先征得同意。","gain":"留下可以前后对比的两段声音。检查第二遍是否更早交代结论，是否把“很多”“明显”换成能复述的对象和数字。","limit":"独自回听容易习惯自己的遗漏。若两遍都找不到问题，可让一名目标听众说说哪里跟不上。","grade":"B","reason":"录像反馈的元分析来自演讲教学，通常还有教师或同伴参与。它支持尝试回看，无法估计个人只录音一次的收益。","refs":["S19"]},{"title":"为最容易被追问的数字准备一句出处","time":15,"cost":"从讲稿选三个数，每个花 5 分钟找回原表，写下时间、对象、比较基准和一个不能回答的问题。","gain":"有人打断时可以停在当前页直接答出“30% 跟谁比”。如果对方其实问同比，你能立刻说明只有环比数据。","limit":"如果连原始出处都追不回，删掉数字或明确它只是估计。准备好三句答案也不能替代完整的专业审查。","grade":"C","reason":"大学演示指南支持先听清和澄清问题。逐个给数字备出处是为数据型汇报设计的经验方法。","refs":["S20"]},{"title":"练习一次有下文的“不知道”","time":10,"cost":"用 3 分钟请搭档写一个材料外的问题，4 分钟练习复述和划定已知范围，再用 3 分钟写下可兑现的跟进安排。","gain":"区分现在能答的部分和需要补查的部分。结束时双方知道谁去查、查哪张表、什么时候在哪个渠道回复。","limit":"问题若当场就能核实，不必机械地留到会后。无法承诺具体时间时，先约定下一次进度更新。","grade":"B","reason":"答问教学指南建议坦承未知并后续答复。把它练成一次带责任人和时间的回应，是对这条建议的具体化。","refs":["S20"]}],"example":{"title":"一段录音应该听几遍？","text":"假设你能拿出 20 分钟。录一段两分钟的说明，第一次只记观点出现在哪一秒，第二次只记哪句话没有比较对象。若第一遍说“换了新流程，效果好了很多”，重说时改成“同一类工单，上月平均 10 分钟，本月 7 分钟。人员安排也变了，暂时不把变化全算给新流程”。\n\n第二次录完，如果听众能复述 10 和 7 分别指什么，就不必为了消灭三个“嗯”继续重录。录像反馈的研究支持练习方向，这个停手标准仍是一个供你试用的选择。","refs":["S19"]},"kit":{"title":"一张被追问时能用的答问卡","intro":"挑讲稿中最容易被质疑的数字，把下面几行放在演讲者备注里。","language":"text","body":"我刚才报告的数字　平均处理时间缩短了 30%。\n它怎么来的　同类工单，上月 10 分钟，本月 7 分钟。\n确认提问　您问的是与上月相比，还是与去年同期相比？\n现在能答　目前这张表只能做环比。\n暂时答不了　去年同期是否也有相同变化。\n下一步　[负责人] 在 [可兑现的时间] 前补查 [原表]，通过 [渠道] 回复。","check":"请同事随机插入一个未准备的问题。你的第一句能否接住对方的问题，最后一句能否让他知道何时会收到什么。"},"refs":["S19","S20"],"story":"你介绍本月平均处理时长比上月缩短了 30%。有人打断你，问是不是整个行业每年这个月份都比较清闲。你手上没有行业数据。","targets":["听一段录音，找出听众最容易误解的数字、术语和省略掉的前提。","把书面长句拆成能一口气说完的短句，调换段落让结论先出现。","离开提词器，能接住一个意外问题。没有答案时说清还需要查什么。"],"ai":"让它扮演不熟悉背景的听众，只根据你给的讲稿追问。要求它在回答太空泛时继续追问一句。","skip":"先不背整篇逐字稿。练好开场、核心判断和回答质疑这三个片段。只有必须严格按原文宣读的部分，才需要逐字核对。","question":"你的材料只比较了本月和上月。听众问“和去年同月比也涨了吗？”你应该怎么答？","choices":["这份表只有环比。同比需要去年同月的数据，我会后核对再回复。","环比涨了，同比大概率也涨了。","这个问题我们回到第一页再看一遍。"],"correct":0,"explanation":"第一个回答交代了现有比较对象和缺少的数据。把问题留待核实也能是一次完整的回答。如果没有权限拿到去年数据，就把下一步改成确认数据能否取得。","practice":"录一段 60 秒的项目介绍，中途暂停，随机插入一句“这对我有什么用？”重新开始录音，第一句先回答这个问题。再试听，删掉你用来争取思考时间的空话。"},{"id":"sql","title":"SQL 查询","category":"编程与数据","level":1,"minutes":12,"summary":"先分清一行代表什么，再让 AI 写连接和汇总。","keywords":"数据库 取数 去重 数据分析 查询 SQL JOIN 探查","why":"周会有两个数。运营说上周有 600 个客户，产品看板写着 840。两套查询都跑完了，抽取的订单也都真实。后来才发现，第二套把订单明细连了进去，买三种商品的人就占三行。\n\n写 SQL 最值得花的第一刻钟，常常是在纸上。先画一个人、两张订单、三条明细，再问报表里要出现哪个数字。能预报答案，才知道 AI 交回来的查询到底在数什么。","tips":[{"title":"把人数、订单数和行数各算一遍","time":15,"cost":"花 5 分钟写三行数据，5 分钟补一个空客户号，5 分钟手算后在已有的本地练习库运行。只需要模拟数据。","gain":"面对客户号 A、A、空值，能预报 `COUNT(*)` 为 3，`COUNT(客户号)` 为 2，`COUNT(DISTINCT 客户号)` 为 1。","limit":"空字符串与数据库的 NULL 不同。客户换号、共用账号时，查到的是标识数，是否等于人数仍要判断。","grade":"A","reason":"SQLite 文档直接规定三种计数方式。例子里空值特指 NULL，其他系统需核对相应方言。","refs":["S07"]},{"title":"检查连接以后谁多了、谁消失了","time":25,"cost":"10 分钟准备无订单、单订单、多订单各一人。另用 15 分钟对照左连接前后行数，把一个筛选条件从 WHERE 移到 ON 再看结果。","gain":"能解释“没下过单的人为何不见了”，并在右表多行时发现左表金额被重复累计。","limit":"条件位置没有固定的正确答案。只看已付款人和还要显示零付款人是两道题。先和报表使用者统一口径。","grade":"A","reason":"左连接补出的 NULL 行可能被 WHERE 排除。SQLite 说明了 ON 与 WHERE 在外连接中的处理顺序。","refs":["S08","S12"]},{"title":"给常用报表留第二组数据","time":30,"cost":"15 分钟复制一份微型样本，加入同额订单和重复明细。10 分钟写明两个正确总额，5 分钟执行旧查询。以后加指标时同步更新样本。","gain":"区分真正按订单去重和只碰巧按金额去重的查询。留下两组可复跑的输入和输出，下一次改动时可以再验。","limit":"两组都通过依然不是正确性的证明。一次性查询、数据很少时，独立手工核总数可能更快。","grade":"B","reason":"文本转 SQL 研究使用多份测试数据库区分语义不同的查询。把它缩小成两份报表样本是这里的迁移做法。","refs":["S09","S07"]}],"example":{"title":"把业绩做大，只需要多连一张表","text":"用一个只有两张订单的例子验算。甲订单 100 元，有两条明细。乙订单 50 元，只有一条。以订单号连接后会得到三行。如果三行都带着订单总额，直接相加就是 100 + 100 + 50 = 250 元，原来的销售额只有 150 元。\n\n有人会用 SUM(DISTINCT 金额) 补救。再把乙订单改成 100 元，这个补丁就只剩 100 元，正确答案是 200 元。要保留的是一张订单一份金额。先把明细按订单号汇总，或直接从订单表计算。","refs":["S08","S12"]},"kit":{"title":"一段可以直接跑的 SQLite 对照查询","intro":"在 SQLite 里执行。整段只用临时查询构造两张微型表，不会改动数据库。试试把第二笔订单的 50 改成 100。","language":"sql","body":"WITH orders(id, total) AS (\n  VALUES ('甲', 100), ('乙', 50)\n), lines(order_id, item) AS (\n  VALUES ('甲', 'A'), ('甲', 'B'), ('乙', 'C')\n)\nSELECT SUM(o.total) AS joined_sum,\n       SUM(DISTINCT o.total) AS by_amount,\n       (SELECT SUM(total) FROM orders) AS by_order\nFROM orders AS o JOIN lines AS l ON o.id = l.order_id;","check":"第一次三列依次是 250、150、150。改成同额订单后变成 300、100、200。只有按原订单表计算的最后一列两次都对。"},"refs":["S08","S12","S07","S09"],"story":"一场行业展有三场分论坛。每位参会者有唯一编号，在几个分论坛签到就留下几行。主办方和餐饮商分别想知道签到人次与需要备餐的人数。","targets":["挑一个编号追到原始记录，解释它为什么在结果里出现了多次。","能改筛选范围、分组列和去重字段，分别算出人数与人次。","能在连表前预测哪些记录会丢失或被复制，并用一张小表独立验证。"],"ai":"先写清每张表各行的含义与目标口径，请它给两种查询思路，并造一个能让两种写法算出不同结果的例子。","skip":"第一次写周报可以暂缓数据库调优。先在十行数据上算对人数和人次。等同一条查询在真实规模下变慢，再看索引和执行计划。","question":"签到表恰好有四行，参会编号依次是 A、A、B、C。每人一个固定参会编号，没有空值。要统计到过场的参会者人数，应该选什么？","choices":["`COUNT(*)`","`COUNT(attendee_id)`","`COUNT(DISTINCT attendee_id)`"],"correct":2,"explanation":"四行只对应三位参会者。A 统计行数，B 统计参会编号非空的行数，这里都是 4。C 把同一参会编号的多次出现合并，得到 3。如果改问“累计签到人次”，答案就该变了。","practice":"在纸上画两张表。第一张写 A 和 B 两位报名者，第二张写 A 的两次签到。分别算“报名人数、签到人数、签到人次”。再解释为什么不能只从已经签到的明细里推回应到人数。"},{"id":"modeling","title":"数学建模","category":"学习与研究","level":2,"minutes":15,"summary":"先用一个反例检验承诺，再决定要不要做复杂仿真。","keywords":"数学 竞赛 数学建模 假设 预测 模型 仿真 优化","why":"客服部门说“一个小时能接 600 通电话”，业务部门转述成“每个人十分钟内一定接通”。两个承诺听起来差不多，写进服务标准之后，兑现第二个承诺可能需要额外的人手。哪怕一小时的总量完全算对，也没人保证 600 通电话会平均分到每一分钟。\n\nAI 能很快给出一组漂亮的公式。值得自己学的是把事情说到可以推翻的程度。例如等待从什么时候开始，到接通还是到办完结束，承诺针对所有人还是其中的九成。","tips":[{"title":"给“快一点”写上起止点和单位","time":15,"cost":"用 5 分钟写下需要做的决定，5 分钟给每个变量加单位，5 分钟和使用者确认哪一个结果算通过。纸笔即可。","gain":"区分每小时完成多少人、每人等几分钟和超过十分钟的人数占比。能指出每个目标分别需要记录哪些时刻。","limit":"真实决策方还没选定目标时，先把几种口径都列出，别为了容易计算替他选一个。","grade":"B","reason":"模型标准强调用途与验收条件。把它落到服务窗口的三个指标，是简化的工作方法。","refs":["S31"]},{"title":"用两个极端到达顺序验总量模型","time":20,"cost":"用 10 分钟分别画均匀到达和集中到达，另用 10 分钟手算前两批和最后一批的开工时刻。无需仿真软件。","gain":"用同样的平均服务能力算出两种不同的最长等待时间。能明确说明总量指标不能保证等待上限，并区分在办与排队。","limit":"反例只证明原承诺无法由现有条件保证。它没说真实客流一定集中，更没算出明天应该增开几个窗口。","grade":"A","reason":"累计进出量关系和等时服务假设都可以逐步验算。59.5 分钟只属于上面的构造情境。","refs":["S32"]},{"title":"把最后一天留作一次独立核验","time":45,"cost":"已有记录时，15 分钟选一日暂不参与调参，20 分钟比较预测与实际排队，10 分钟把最差时段和原因写下。采集到达及开工时间另计。","gain":"看到模型会在哪个时段低估等待。若最差时段正好是排班要处理的高峰，就不能只展示全天平均误差。","limit":"只留一天可能刚好碰到平淡日。节假日、设备故障或重大排班决定需要更多不同情境和专业复核。","grade":"C","reason":"工程标准支持验证、确认和考察不确定性。留一天只是便于入门的试验设计，没有通用的最低天数。","refs":["S31"]}],"example":{"title":"五个窗口够不够，取决于人什么时候到","text":"假设每个窗口一次接待 1 人，每人恰好办 30 秒。5 个窗口一小时可以办 600 人。若每 30 秒恰好来 5 人，开门时系统为空，每个人都可以直接开始。若 600 人开门时一起来，最后 5 人要到第 119 批办完才能开始，等待 119 × 0.5 = 59.5 分钟。\n\n再看第 10 分钟刚过，已有 100 人办完，另有 5 人正在办理。系统里还有 500 人，其中纯排队的有 495 人。把累计到达减累计离开当成纯等待人数会多算 5 人。这个小例子已经足以否定“平均能力够，等待就一定短”。","refs":["S32","S31"]},"kit":{"title":"一张排队观察表","intro":"假设系统起初为空，5 个窗口各同时服务 1 人。开门时 600 人全部到齐，每次服务恰好 30 秒。每次记录都在下一批刚开始时取值。","language":"text","body":"开门后分钟\t累计到达\t累计办完\t正在办理\t仍在系统\t纯等待\n0\t600\t0\t5\t600\t595\n0.5\t600\t5\t5\t595\t590\n10\t600\t100\t5\t500\t495\n59.5\t600\t595\t5\t5\t0\n60\t600\t600\t0\t0\t0","check":"每行都满足“仍在系统 = 累计到达 − 累计办完”和“纯等待 = 仍在系统 − 正在办理”。再把到达改为每 30 秒来 5 人，看同样的总量如何改变等待。"},"refs":["S32","S31"],"story":"午间食堂有 5 个窗口，每个服务能力相同。后勤想在门口贴“排队不超过十分钟”的承诺，手上却只有全天各个时段的总客流。","targets":["逐个给变量写上单位，试一下没人来、所有人一起来时模型会说什么。","把平均到达量换成分时段人数，观察开窗建议对变化有多敏感。","自己定义目标、约束和可检验的假设，找一批没参与建模的记录检查结果。"],"ai":"把已经写明的假设交给它实现成计算表或仿真程序，要求输出中间过程。先亲手算一个小例子对照。","skip":"先别为排队问题挑最复杂的算法。两个能算清的小例子就能暴露平均值的盲点。模型简单到解释不了真实排队时，再逐步放宽假设。","question":"每个窗口每分钟稳定服务 2 人，5 个窗口。一小时共 600 人。仅凭这些信息，能保证所有人等候不超过 10 分钟吗？","choices":["不能，还要知道这 600 人分别什么时候到。","能，每小时总服务能力正好是 600 人。","一定不能，至少要开 6 个窗口。"],"correct":0,"explanation":"若每分钟刚好来 10 人，且服务均匀，排队可以很短。若 600 人同时到达，前 10 分钟只能服务完 100 人。相同的总量足以产生两种不同结果。","practice":"把场景缩成 1 个窗口，每分钟服务 1 人。分别画出 6 人同时来和每分钟来 1 人时各自的开工时刻。比较最长等待时间，再说说还需在食堂门口记录什么。"},{"id":"video","title":"视频剪辑","category":"设计与创作","level":1,"minutes":12,"summary":"交给 AI 粗剪之前，先学会判断一句话被剪短以后还算不算原话。","keywords":"剪辑 视频 短视频 字幕 卡点 口播 采访 粗剪 音频","why":"一位受访者说“设备到齐的话，七月可以试产，批量供货还要等”。自动剪出的高光只有“七月可以”，标题接上了“批量供货”。每个词都能在素材里找到，合在一起却成了一份从没给过的保证。\n\n剪辑如果只用于家人旅行留念，可以优先学节奏和挑镜头。一旦成片替别人发言，值得先投入的是复原上下文、校字幕、保留能追查的切点。这些工作不显眼，交片后被质疑时最有用。","tips":[{"title":"剪短以前，先找出不能剪掉的词","time":15,"cost":"用 5 分钟找一段含条件的完整问答，5 分钟标出对象、否定、范围和时间，5 分钟比较剪前剪后的意思。需有获准使用的原片。","gain":"能把“如果设备到齐，七月可试产”与“七月供货”分开。若压缩后保不住条件，可以改选一段连续原声。","limit":"报道、访谈和品牌内容的编辑规则可能不同。无法证明片段忠于原意时，宁可不采用这条引语。","grade":"B","reason":"美联社的编辑规范要求保持原意，对声音剪辑做了更严格的规定。这里取其语义原则，具体流程由项目决定。","refs":["S36"]},{"title":"专门听一遍数字、否定和人名","time":10,"cost":"以 1 分钟短片为例，3 分钟对原声，4 分钟改自动字幕，3 分钟按正常速度重播。片长、音质和说话人数会显著改变用时。","gain":"把“十五”与“五十”、“没有”与“有”逐一对准。为理解内容所必需的画外声音也能在静音时被识别。","limit":"这几项只是优先级。正式无障碍字幕还要完整检查同步、说话人、声音信息和断句，不能只抽关键词。","grade":"A","reason":"W3C 明确指出自动字幕可能产生改变意思的错误，应核对和编辑。没有统一的每分钟校对工时。","refs":["S37"]},{"title":"要交给别人改，就留下回到原片的路","time":20,"cost":"10 分钟给关键片段标出原文件和入出点，5 分钟留一版剪辑工程，5 分钟让接手者试找一条。存储、保管与授权管理另计。","gain":"收到“这句有没有下文”的反馈时，接手者能从时间码调回原片复核，无需翻遍素材。","limit":"一次性私用片段未必值得逐句登记。原始素材只按约定范围与期限保存，无法保留时交代核对方式。","grade":"C","reason":"新闻规范解释了为什么原意重要。时间码交接表是本文给出的做法，未测出它能省多少返工。","refs":["S36"]}],"example":{"title":"一条 30 秒成片，为什么要多听两分钟？","text":"假设片中有 4 处引语，每处在原素材中多听切点前后各 15 秒，额外回听就是 4 × 30 秒 = 2 分钟。把问题中的对象、答复里的否定和最后补充的条件抄下来，逐句对照标题、字幕与配音。\n\n这两分钟不含定位素材和返剪。若受访者先说“可以”，隔了一分钟才解释例外，固定多听 15 秒也不够。遇到代词指代不明、前后改口的片段，就回到完整问答。","refs":["S36","S37"]},"kit":{"title":"一份短片引语复核单","intro":"给成片里每个可能改变意思的引语填一次。保留原始时间码，方便交接。","language":"text","body":"原文件及入出点　[文件名] / [开始] — [结束]\n提问指向　[谁、哪件事、哪一段时间]\n未剪原话　设备到齐的话，七月可以试产，批量供货还要等。\n不可删除　设备到齐 / 试产 / 供货未定\n成片表述　[听原声填写]\n字幕与标题　[静音逐字核对]\n冲突处理　[补回上下文 / 改标题 / 不采用]","check":"让没听过原片的人只看标题和字幕。他若读成七月一定可以批量供货，说明还需要改，不能靠评论区补充。"},"refs":["S36","S37"],"story":"公司在征集搬迁意愿，受访员工表示周末能否乘班车是自己是否愿意过去的条件。你的任务是缩短这句话，同时让只看字幕的人理解条件。","targets":["把成片里的关键引语放回上下句，检查代词指谁，字幕有没有漏掉否定词。","能在时间线上找回限定条件，修正字幕断句和声音切点，再用手机完整听一遍。","围绕一个明确问题独立取舍片段，让节奏服务叙事，并保留不同说法的原意。"],"ai":"用获准处理的素材做转写、静音标记和粗剪。要求候选片段附起止时刻，自己回听每处切口前后的原声。","skip":"先不学花哨的无缝转场。把一句话剪短还保留原意，保证字幕和声音对齐。等镜头之间确实需要交代时间或空间关系，再设计转场。","question":"原话是“如果周末也有班车，我就愿意到新园区上班”。哪条短字幕最忠实？","choices":["周末有班车的话，我愿意到新园区上班。","我愿意到新园区上班。","我已经决定周末到新园区上班。"],"correct":0,"explanation":"原话含有一个条件。B 把条件剪掉，C 又多加了一个已经作出的决定。剪短一句话时，先保住它在什么情况下成立。","practice":"自己录一条含“除非、但、只有”之一的 20 秒发言。剪到 10 秒，关掉画面听一遍。用一句话写出听到的主张，和原话对照，确认没有把条件剪掉。"},{"id":"notes","title":"做学习笔记","category":"学习与研究","level":0,"minutes":6,"summary":"只给下次需要从脑子里取出来的东西做自测，能查的留索引。","keywords":"笔记 知识管理 摘要 自学 记忆 Notion Obsidian 复习","why":"读完一份四十页的操作手册，AI 给了你一份三页摘要。明天碰到客户临时改地址，你能不能先问出决定处理方式的那两个条件？如果要等打开手册才想起来，这份摘要很适合查阅，现场调用还没练过。\n\n做笔记之前先分两堆。软件某个菜单的位置变得快，留链接更便宜。必须在对话中随时提取的判断，值得写成自己会答错的问题。两堆材料没必要采用同一种整理办法。","tips":[{"title":"合上材料，先答一个问题再看原文","time":10,"cost":"读完一个小节，3 分钟写问题，4 分钟合上材料回答，3 分钟对照原文改错。纸笔即可。以后每复习一次都要再花作答时间。","gain":"看到一个具体缺口，例如记得要算平均值，却忘了人数不同要加权。下一轮可以只补这一处。","limit":"没有可信答案可核对时，先请人确认或找到原文。只想查一个按钮的位置，保存链接通常更省事。","grade":"A","reason":"课堂测验的综合证据支持通过测验促进学习，效果随反馈和测验方式而变。这里的 10 分钟是一次练习预算。","refs":["S23"]},{"title":"过两天，换一道题再答","time":12,"cost":"现在用 5 分钟做一道变式并存好答案，两天后花 7 分钟独立重做和核对。主动投入合计 12 分钟，日历跨度两天。","gain":"区分记住那道例题和换一个条件仍然会用。把错因标成记不住、套错规则或不会解释，再决定是否复习。","limit":"如果考试就在十分钟后，先复看要点有现实价值。两天只是一个可操作的间隔，没有理由人人照搬。","grade":"B","reason":"短文研究支持区分即时和延迟测验。改成工作场景的变式题又多了一步迁移，效果不能直接照抄。","refs":["S24","S23"]},{"title":"给笔记设一条删除规则","time":15,"cost":"打开最近十条笔记，花 5 分钟分成必须记住与随时可查，再花 10 分钟只为前者写问题。先归档原笔记，避免丢掉唯一来源。","gain":"每项需要记住的内容都有一道可以回答的问题。剩下的材料保留题名、关键词和入口，少维护一套不断过期的副本。","limit":"离线工作、原文可能消失或需要留档时，要保留完整副本。分类若比重读还费时，先只处理最常用的一页。","grade":"C","reason":"测验研究没有比较归档软件，也没有研究“十条笔记”的最优处理方式。这里把有限的复习时间优先给需要回忆的内容。","refs":["S23"]}],"example":{"title":"一项汇总了 222 项研究的分析，能替你省多少时间？","text":"它没测这个问题。覆盖 48,478 名学生的课堂测验元分析报告平均效应量 g = 0.499，大约半个标准差。读成“考试能提高 49.9 分”或“复习时间减半”都不成立。这项结果支持为提高成绩练习提取记忆，至于能省多少时间，需要另外计时。\n\n另一项短文实验更能改变今晚的安排。5 分钟后就考，反复阅读占优。等到 2 天或 1 周之后，练过回忆的人记得更好。明早临时发言和三个月后还要独立上手，值得分开安排复习。","refs":["S23","S24"]},"kit":{"title":"一张第二天还能拿来用的自测卡","intro":"第一遍只填问题和核对依据。关掉材料，再完成其余几行。","language":"text","body":"问题　两家店好评率分别为 90% 和 50%，全体顾客好评率是多少？\n还缺什么　[先独立回答]\n补充　两店分别有 10 人和 90 人评价，顾客不重叠。\n我的答案与解释　[计算并说出权重]\n原文核对　[来源与位置]\n换一个条件　把两店人数调换，结果怎样？\n下一次　[日期]，只看问题，遮住以下内容再答。","check":"需要两家店各自的评价人数。补充条件后答案是 54%，人数调换后是 86%。如果两次都写 70%，下一轮只复习“平均每谁”。"},"refs":["S23","S24"],"story":"新人刚读完业务数据手册，明天要解释为什么平均客单价不能简单地把各门店数字相加再除以门店数。给自己留一条能检查掌握程度的笔记。","targets":["抽查一个数字、一项例外和一个例子，确认都能定位回材料。","把一个小节改成两道问答，附一个能推翻常见误解的反例。","不看资料讲清核心关系，并把它用在原材料没有出现过的情境里。"],"ai":"请它按你给的材料列出复习问题，暂时隐藏答案。等你答完，再让它用原文指出漏掉的条件。","skip":"暂时不用设计多级标签、关系图谱和自动同步流程。先试着凭一条提示找回结论。等你确实找不到旧材料时，再改索引。","question":"你要检验自己能否把刚学的平均数知识用在新情境。以下哪一种记录最直接？","choices":["整理出了 12 条关于平均数的笔记。","合上笔记算出了两个不同规模班级的合并平均分，并讲清了权重。","重新读笔记时每句话都觉得熟悉。"],"correct":1,"explanation":"第二项留下了一次独立解题和解释的记录。笔记的完整程度与阅读时的熟悉感很难回答“换一题我能用吗”。一次答对也只说明这一次会做。","practice":"翻开最近一页笔记，选一个结论，写下“如果把哪个条件换掉，答案会变？”合上笔记作答，圈出你拿不准的地方。明天再换一个条件试试。"},{"id":"brief","title":"需求沟通","category":"职场协作","level":2,"minutes":10,"summary":"有人要做实时看板，先问清昨天哪件事因为没它而耽误了。","keywords":"需求澄清 需求分析 项目管理 产品经理 沟通 提问 团队协作 需求文档","why":"“做个实时看板”听上去已经够具体，连界面都可以当场生成。真的跟着使用者过一遍工作，才知道他每天三点需要一张未交材料的名单，好在下班前打完电话。刷新间隔从五分钟缩到五秒，对这件事几乎没帮助。\n\nAI 把做出第一张图的成本降了下来。也正因为太快，团队很容易把第一张图当成已经确认的需求。愿意多花十几分钟的人，可以先拿昨天的记录试着做完那通电话之前的工作。","tips":[{"title":"请对方回放最近一次遇到麻烦的过程","time":15,"cost":"5 分钟约定一个具体日期，10 分钟请对方按顺序说或演示输入、动作和卡住的地方。需要使用者同时在场，材料可以脱敏。","gain":"得到一句带时点和后续动作的需求，例如“每天下午三点，我要找出还需电话提醒的申请人”。可以据此判断实时刷新有没有用。","limit":"罕见但重要的未来场景未必有旧记录。找不到上一次时，改用演练并把假设标清。","grade":"B","reason":"深度访谈指南建议追问事实、故事与例子。一次回放能帮助找具体问题，不能说明所有人都有同样困难。","refs":["S45"]},{"title":"先手工交付一次最小结果","time":20,"cost":"15 分钟在纸上或表格里做一份样本，5 分钟看对方独立使用。占用一位实际使用者的时间，不必先买开发工具。","gain":"分辨哪些字段会改变行动。若对方必须回旧系统查延期状态，就知道下一版应补哪一列。","limit":"若要验证并发量、权限隔离或真实响应速度，纸面演示回答不了。到此就要换更接近实际环境的测试。","grade":"B","reason":"原型设计指南支持按问题选择纸面或交互原型。具体选一份名单，是针对本例的低成本实现。","refs":["S46"]},{"title":"给需求补一条不应该发生的结果","time":15,"cost":"先用 5 分钟写正常情形，5 分钟写容易误伤的反例，再用 5 分钟与规则负责人确认应该怎样处理。","gain":"留下能用于验收的正反两例。例如逾期未交者出现，已获批延期且期限未到者不出现。后续换成任意实现都能复查。","limit":"如果规则还在谈判，先把争议保留为开放问题。不要把一位使用者的偏好直接写成全公司的规则。","grade":"C","reason":"用户故事指南要求结果可验收。额外加一条反例是本文建议的检查习惯，没有固定数量能保证需求完整。","refs":["S47"]}],"example":{"title":"先付半小时的试错费，买到的是什么？","text":"给一个原型预算。访谈 10 分钟，手工整理昨天的数据 15 分钟，请使用者模拟操作 5 分钟。假设名单中有甲、乙、丙三人，乙已补交，丙已明确申请延期。你列了甲和丙，使用者却只给甲打电话。现在才知道，延期批准与否是一条必须补问的规则。\n\n这半小时买到一条会改变筛选结果的信息。说它一定省了两周开发费就过头了，你并不知道团队原本会不会做错。下一步要看这条规则是否稳定，以及谁有权确认它。","refs":["S45","S46","S47"]},"kit":{"title":"一段不急着答应做看板的访谈提纲","intro":"用对方上一次处理事情的材料走一遍。先问经过，再讨论界面。","language":"text","body":"上一次你在几点打开了什么？可以用脱敏样例给我看吗？\n你想做的下一步是什么？当时哪一步最费时间？\n哪一项信息会改变你的动作？如果它晚到半小时会怎样？\n给你昨天这份名单，第一通电话你会打给谁？哪些人不能打？\n可以验收的例子　[条件满足] 时，[对象] 应该出现。\n需要排除的例子　[例外成立] 时，[对象] 不应该出现。\n还没有统一的规则　[待哪位负责人确认]","check":"为了检查这套提纲有没有用，试着删掉“看板”两个字。若仍能讲清使用者、时刻、动作和例外，就已经有一份可试做的需求。"},"refs":["S45","S46","S47"],"story":"一家培训机构打算重做报名系统。负责人说“能不能智能一点”，你面前有一份上次在截止日期之后还在反复调整的报名单。","targets":["复述需求，用一句话说出谁会在什么场景下使用结果。","把“好用、智能、实时”换成可以现场演示的一项操作和一个验收例子。","能独立访谈、处理互相冲突的要求，用小样确认方向，并和对方约定哪些事暂时不做。"],"ai":"把脱敏后的需求交给它整理成问题清单，要求区分已确认事实、暂时假设和待问问题。关键取舍由实际使用者确认。","skip":"先不做一整套高保真页面。用一张手画的名单验证对方下一步要做什么。确认流程后，再细化界面和交付文档。","question":"培训负责人要一个“更智能的报名系统”。第一次沟通，你只能先问一句，哪句更容易定位真正的麻烦？","choices":["界面更喜欢蓝色还是绿色？","上次处理报名时，具体哪一步让你多花了时间？","需要我加一个聊天机器人吗？"],"correct":1,"explanation":"从刚发生的事问起，能得到谁做了什么、浪费在哪里等具体线索。颜色和聊天入口也许有用，但现在问会过早限定可选的方案。","practice":"回想一个别人交给你的模糊任务。写下对方上一次怎么做、最难的一步、拿到结果后做的决定。用纸画一份最小样例，标出需要对方亲自确认的一处。"},{"id":"cutout","title":"图片抠图","category":"设计与创作","level":0,"minutes":5,"summary":"偶尔做配图，先学会换底验边。经常交付透明图，再学蒙版。","keywords":"抠图 修图 图片处理 摄影 后期 PS Photoshop 美工 海报 设计","why":"一张白底商品照，自动抠图花了几秒。做图的人继续在白底上检查，一切正常。电商同事把它放在黑色横幅上，玻璃杯的把手里却多出一块白色实心的月牙。问题一直都在，只是检查时用的背景刚好把它藏住了。\n\n若成品永远是一张浅底小缩略图，花一晚修每一根毛发不一定合算。同一素材要给多个渠道换背景，就值得多学一步，保留以后能改的蒙版。","tips":[{"title":"先换黑、白和实际背景各看一遍","time":5,"cost":"在已有编辑器里用 2 分钟放好三层纯色或实际背景，3 分钟检查轮廓、内部空洞和投影。能切换背景即可，不必为检查单独买软件。","gain":"浅色残边在深底显露，暗色污染在浅底显露。可以标出问题究竟在杯把、发丝还是投影上。","limit":"若素材将来用在哪种背景还不确定，不能只交一张合成预览。玻璃和薄纱需要另外看透光效果。","grade":"A","reason":"Adobe 文档明确列出黑底、白底等选区预览方式。检查能否暴露某一处瑕疵还取决于反差。","refs":["S38"]},{"title":"只在蒙版上修，保住原始像素","time":20,"cost":"5 分钟保留原图和蒙版，10 分钟用黑白画笔处理两处误选，5 分钟故意涂错再恢复。需要支持图层蒙版的编辑器，软件费用另计。","gain":"遮掉多余背景后还能找回误删的边缘。能解释为什么黑色隐藏、白色恢复，灰色可用于半透明过渡。","limit":"拿到的若是已经擦掉背景并压平的文件，蒙版无法凭空恢复原像素，先要源图。","grade":"A","reason":"Photoshop 文档直接说明了蒙版黑白灰的可见性规则。其他软件要核对选中的究竟是蒙版还是像素层。","refs":["S39"]},{"title":"按交付尺寸决定是否继续精修","time":10,"cost":"用 5 分钟导出小图和最大使用尺寸，再花 5 分钟在目标背景按实际显示大小对照。若是印刷品，另算打样。","gain":"把“边缘不够完美”换成明确返工项，例如只修首页深色横幅上的白边。其余版本可以先交。","limit":"若客户购买的是以后反复裁切的素材，最大使用尺寸未知，不能按当前缩略图标准验收。先约定交付规格。","grade":"C","reason":"文档支持切换背景和修改边缘。输出尺寸的取舍是编辑判断，示例中的几何换算不等于人眼可见阈值。","refs":["S38","S39"]}],"example":{"title":"放大到 400% 才看见的白边，值得修吗？","text":"假设原图主体宽 2,400 像素，边缘有 2 像素宽的浅色残留。缩到 300 像素的小图，按几何比例约宽 0.25 个输出像素。换成 1,200 像素的首页图，就约是 1 个像素。实际观感还受重采样、背景反差和屏幕影响，不能说小于一个像素就一定消失。\n\n最便宜的决定方法是各导出一张实际尺寸的图，在最终底色上查看。若小图合格、大图露边，交小图，保留底稿，修图时间只花在需要大图的版本上。","refs":["S38","S39"]},"kit":{"title":"一张交付前的透明图验收单","intro":"复制给接手的设计师。先写最终用途和尺寸，再打开原图。","language":"text","body":"用途与最大尺寸　[渠道] / [宽 × 高，像素]\n深底　浅色残边在哪里？[ ]\n浅底　暗色残边在哪里？[ ]\n实际底色　轮廓、杯把空洞、头发、投影是否自然？[ ]\n实际尺寸　哪些问题仍能看见？[ ]\n可编辑底稿　原始像素和蒙版是否各自保留？[ ]\n交付　[通过的版本] / [需修的版本与具体部位]","check":"换一张底色再验。如果交付要求透明，重新打开导出文件确认透明区域仍在，并检查修正后的大图和缩略图。"},"refs":["S38","S39"],"story":"一只白色咖啡杯要分别出现在网页浅底卡片和深蓝色海报上。收到的透明图看上去很干净，杯把内部和杯口附近还没有在实际背景上看过。","targets":["在亮底、暗底和成品尺寸下看轮廓，找白边、缺角和被填实的空隙。","能在局部蒙版上找回误删的细节，处理边缘色偏，保留一份原始素材。","面对玻璃、发丝、金属反光等不同材质，能决定哪些区域需要透明、保留或手动重建。"],"ai":"让工具生成初版蒙版，先处理大块轮廓。把最容易出错的细节留给人工验收，例如眼镜框、车轮辐条和杯把内侧。","skip":"先放下像素级逐根修毛和复杂的通道技巧。只有目标尺寸下仍有明显瑕疵，或者要做大幅印刷，再投入那段时间。","question":"白杯子从浅色背景抠出，要放到深蓝色海报。哪一步最能发现杯把里残留的浅色背景？","choices":["只在原来的浅色底上放大检查。","先放在深蓝色底上，再看杯把内侧。","先给杯子整体增加亮度。"],"correct":1,"explanation":"换成目标底色，杯把内部应该透出的蓝色与残留的浅色会形成明显反差。最后还要回到实际使用尺寸，判断瑕疵是否真的可见。","practice":"找一张自己拍的杯子或自行车照片。用任意抠图工具做初稿，分别放到黑、白两块背景上。只修成品尺寸下还能看见的一个问题，给自己定下停手标准。"}],"sources":{"S01":{"label":"Python 逻辑值","type":"官方文档","who":"Python Software Foundation · Python 3","title":"Built-in Types • Truth Value Testing","locator":"内置类型 · 逻辑值检测","finding":"数字 0、None 和空容器在条件判断中都为假。只排除 None 需要更窄的判断条件。","limit":"只说明语言行为，业务上哪些值要保留，得看数据定义。","url":"https://docs.python.org/zh-cn/3/library/stdtypes.html#truth-value-testing"},"S02":{"label":"Python 单元测试","type":"官方文档","who":"Python Software Foundation · Python 3","title":"unittest — 单元测试框架","locator":"基础示例里用 assertEqual 比较实际值与预期值的段落","finding":"用固定输入和预期输出写断言，可以在改动后重复运行同一组检查。","limit":"测试覆盖的情形有限。预期结果如果一开始就写错，全部通过也没用。","url":"https://docs.python.org/zh-cn/3/library/unittest.html"},"S03":{"label":"新手学库实验","type":"研究预印本","who":"Shen 与 Tamkin · arXiv，2026","title":"How AI Impacts Skill Formation","locator":"研究设计与测验结果 · Trio 编程任务","finding":"研究团队招募 52 名有 Python 经验、没用过 Trio 的工程师。手写组在随后的测验中平均得分率约为 67%，AI 组约为 50%，调试题差距尤其明显。两组任务耗时差异未达统计显著。","limit":"一次短时实验，比较的是学习陌生库后的测验。不能把 17 个百分点当作长期能力损失，也没单独验证本指南的练习时长。","url":"https://arxiv.org/abs/2601.20245","doi":"10.48550/arXiv.2601.20245","companion":"https://www.anthropic.com/research/AI-assistance-coding-skills"},"S04":{"label":"可复查的工作流","type":"方法指南","who":"Wilson 等 · PLOS Computational Biology，2017","title":"Good enough practices in scientific computing","locator":"Data management、Software 与 Project organization","finding":"保留原始数据，记录加工步骤，把重复操作写成可重跑的脚本，并组织好输入与输出。","limit":"面向科研计算的实践建议，没有测量你这张周报能省多少时间。","url":"https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1005510","doi":"10.1371/journal.pcbi.1005510"},"S05":{"label":"SUMIF","type":"官方文档","who":"Microsoft Support · Excel","title":"SUMIF 函数","locator":"语法及关于 sum_range 大小和形状的说明","finding":"条件区域和求和区域承担不同职责。两者的大小和形状应一致。即使宽高不符，Excel 仍可能从指定起点按条件区的形状进行计算。","limit":"文档解释函数行为，无法决定一笔退款应该记在哪个月。","url":"https://support.microsoft.com/zh-cn/excel/functions/sumif-function"},"S06":{"label":"结构化引用","type":"官方文档","who":"Microsoft Support · Excel","title":"对 Excel 表格使用结构化引用","locator":"向表中添加或删除列和行","finding":"Excel 表中的结构化引用会随表内数据行增删而调整。","limit":"适用于已经建成 Excel 表且记录确实写入表内的情况。普通固定区域和写到表外的数据不在此列。","url":"https://support.microsoft.com/zh-cn/excel/using-structured-references-with-excel-tables"},"S07":{"label":"SQL 聚合函数","type":"官方文档","who":"SQLite · SQL Language","title":"Built-in Aggregate Functions","locator":"count(X)、count(*) 与 DISTINCT","finding":"COUNT(*) 数行，COUNT(X) 数非空值，COUNT(DISTINCT X) 对非空值去重后再数。","limit":"这里只保证 SQLite 的函数语义。两个人共用一个编号时，去重后的数并不代表真实人数。","url":"https://sqlite.org/lang_aggfunc.html"},"S08":{"label":"SQL 表连接","type":"官方文档","who":"SQLite · SQL Language","title":"SELECT","locator":"SELECT · FROM 与 WHERE 的处理顺序","finding":"连接会组合符合条件的行。左连接在没有匹配时补空值，随后的 WHERE 过滤仍可能移除这些行。","limit":"能追溯行数变化，不能决定哪张表是业务上的权威记录。","url":"https://www.sqlite.org/lang_select.html"},"S09":{"label":"多组数据验 SQL","type":"同行评审研究","who":"Zhong、Yu 与 Klein · EMNLP，2020","title":"Semantic Evaluation for Text-to-SQL with Distilled Test Suites","locator":"摘要与测试库构造方法","finding":"研究在多份测试数据库上比较预测查询与参考查询的执行结果，用不同输入暴露只在单一数据库上碰巧答对的查询。","limit":"研究对象是文本生成 SQL 的评测。个人准备三张小表属于简化迁移，没有相同的覆盖率保证。","url":"https://aclanthology.org/2020.emnlp-main.29/","doi":"10.18653/v1/2020.emnlp-main.29"},"S10":{"label":"加权平均","type":"技术参考","who":"NIST · Dataplot","title":"Statistics LET Subcommands • Weighted Mean","locator":"Weighted mean · 第 1 页公式","finding":"用每组样本数给组均值加权，总和除以总样本数，即得个体层面平均值。","limit":"只适用于目标和权重匹配的情况。单纯按人数加权无法消除抽样偏差。","url":"https://itl.nist.gov/div898/software/dataplot/refman2/ch2/weigmean.pdf#page=1"},"S11":{"label":"百分比与百分点","type":"统计科普","who":"国家统计局 · 统计百科，2023","title":"“百分数”与“百分点”","locator":"关于百分数的用法以及第一产业比重变化的算例","finding":"百分点用来说明两个百分数相差多少。计算相对增减百分比时，需要以原来的水平为基数。","limit":"写法不能代替统计推断。分母很小或起始值为零时尤其要展示原始数。","url":"https://www.stats.gov.cn/zs/tjws/tjbk/202301/t20230101_1912934.html"},"S12":{"label":"表里的一行","type":"官方文档","who":"Microsoft Learn · Power BI","title":"了解星型架构及其对 Power BI 的重要性","locator":"事实数据表的粒度定义与一致性建议","finding":"建议同一事实表的数据保持一致粒度。销售订单、订单明细、一个客户分别属于不同的观察单位。","limit":"来自数据建模指南。是否按客户、订单还是商品行计算仍是业务选择。","url":"https://learn.microsoft.com/zh-cn/power-bi/guidance/star-schema"},"S13":{"label":"听不懂时的追问","type":"能力框架","who":"欧洲委员会 · CEFR 增补卷，2018","title":"Common European Framework of Reference for Languages: Companion Volume with New Descriptors","locator":"Asking for clarification，印刷页 102，B2 描述","finding":"能力描述包含请求对方解释、澄清有歧义的地方，以及通过追问核实自己是否理解了对方的意思。","limit":"量表能帮助定义练习目标，不能说明哪句英语最有效，也不要求读者先达到 B2。","url":"https://rm.coe.int/cefr-companion-vol-ume-with-new-descriptors-2018/1680787989#page=102"},"S14":{"label":"即席回应听众","type":"能力框架","who":"欧洲委员会 · CEFR 增补卷，2020","title":"Common European Framework of Reference for Languages: Companion Volume","locator":"Addressing audiences，印刷页 65","finding":"把按准备好的内容发言和临场应对听众追问分别描述。B2 的一项表现是能以一定的流畅性和自发性接住一连串追问。","limit":"描述的是能做什么，没有给出训练到这一水平所需的小时数。","url":"https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4#page=65"},"S15":{"label":"口语纠错与学习","type":"元分析","who":"Lyster 与 Saito · Studies in Second Language Acquisition，2010","title":"Oral Feedback in Classroom SLA: A Meta-Analysis","locator":"摘要，课堂研究的纳入范围与整体效果","finding":"综合 15 项课堂研究，涉及 827 名学习者。口头纠错对目标语言的学习有显著且持续的作用。提示学生自己修正的效果总体上大于直接重述正确说法。","limit":"研究在语言课堂中进行，纠错者和测量方式会影响结果。不能直接推出任意语音机器人都能提供同等质量的反馈。","url":"https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/oral-feedback-in-classroom-sla/4999EE1C8379B2BF026B148EAF373CA1","doi":"10.1017/s0272263109990520"},"S16":{"label":"AI 辅助职业写作","type":"随机实验","who":"Noy 与 Zhang · Science，2023","title":"Experimental evidence on the productivity effects of generative artificial intelligence","locator":"摘要，任务耗时与独立评分","finding":"453 名受过大学教育的专业人士参加了职业写作实验。分配到 ChatGPT 条件后，任务平均耗时下降约 40%，产出质量评分提高约 18%。","limit":"测的是指定写作任务的当次表现。质量评分的相对变化不等于正确率，也不能代表包含取材、审批和返工的全部工作时间。","url":"https://pubmed.ncbi.nlm.nih.gov/37440646/","doi":"10.1126/science.adh2586"},"S17":{"label":"创意与作品相似性","type":"随机实验","who":"Doshi 与 Hauser · Science Advances，2024","title":"Generative AI enhances individual creativity but reduces the collective diversity of novel content","locator":"摘要，短篇故事的评价与作品间相似度","finding":"获得 AI 故事点子的参与者，作品的创意评价有所提高，原本创意表现较弱的人获益更明显。与此同时，不同作者的作品彼此更相似。","limit":"研究的是短篇故事。有观点的商业文章是否也趋同、先自己写一段能否改变结果，都没有直接测试。","url":"https://pubmed.ncbi.nlm.nih.gov/38996021/","doi":"10.1126/sciadv.adn5290"},"S18":{"label":"把读者要做的事说清","type":"写作指南","who":"英国政府 · GOV.UK 内容设计指南","title":"Use the right tone","locator":"Use the right tone，直接称呼读者与主动语态","finding":"建议按读者需要选择语气，用直白、具体的词和主动表达写出谁要做什么。","limit":"属于公共服务写作规范，没有量化某种邮件模板能让人少追问几次。","url":"https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/right-tone/"},"S19":{"label":"录像反馈与演讲","type":"元分析","who":"Bourhis 与 Allen · Communication Research Reports，1998","title":"The role of videotaped feedback in the instruction of public speaking: A quantitative synthesis of published empirical research","locator":"摘要，公开发表研究的综合结果","finding":"汇总 12 项公开发表的演讲教学研究，使用录像反馈与演讲内容和技能表现改善有关。","limit":"研究年代较早，多来自教学场合。录像往往伴随指导，单独对着手机练一遍的收益不能从中剥离。","url":"https://bearworks.missouristate.edu/articles-coal/349/","doi":"10.1080/08824099809362121"},"S20":{"label":"处理听众提问","type":"教学指南","who":"Northern Illinois University · Effective Presentations","title":"Handling Questions and Answers","locator":"Handling Questions and Answers，复述问题及不知道答案时的处理","finding":"建议先确认问题，必要时转述给全场。没有把握时承认暂时不知道，并在事后补上答案。","limit":"是教学建议，未提供不同答问流程的效果比较。","url":"https://www.niu.edu/presentations/questions/index.shtml"},"S21":{"label":"结论与证据放在同一页","type":"对照研究","who":"Garner 与 Alley · International Journal of Engineering Education，2013","title":"How the Design of Presentation Slides Affects Audience Comprehension: A Case for the Assertion-Evidence Approach","locator":"第 29 卷第 6 期，1564–1579 页，研究设计与结果","finding":"110 名工程专业学生观看不同版本的技术演示。采用一组以主张和视觉证据为核心的设计原则时，学生理解更好，误解更少，报告的认知负荷更低。","limit":"一次改变了多项设计，不能把全部差异归给标题。测量的是技术内容理解，不能推断商业提案会更容易获批。","url":"https://writing.engr.psu.edu/ae_comprehension.pdf#page=1"},"S22":{"label":"幻灯片可访问性","type":"官方文档","who":"Microsoft 支持 · PowerPoint","title":"使 PowerPoint 演示文稿便于残疾人士访问","locator":"幻灯片标题、阅读顺序、颜色对比度相关各节","finding":"逐页给出唯一标题，检查阅读顺序和文字对比度，避免仅用颜色传达含义。页面还列出 PowerPoint 的相关检查工具。","limit":"检查器只能发现部分问题。通过检查不保证听众能从会议室最后一排看清字号，也不保证理解正确。","url":"https://support.microsoft.com/zh-cn/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities"},"S23":{"label":"课堂小测的平均效果","type":"系统综述与元分析","who":"Yang 等 · Psychological Bulletin，2021","title":"Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review.","locator":"摘要，纳入研究数、合并效应及调节因素","finding":"汇总 222 项独立研究、48,478 名学生的课堂数据，测验对学习成绩的平均效应量为 Hedges’ g = 0.499，约半个标准差。反馈、次数和测验形式等都会影响结果。","limit":"0.499 是标准化差异，不能读成分数提高 49.9%。这也没有测量个人笔记软件或复习模板的效果。","url":"https://pubmed.ncbi.nlm.nih.gov/33683913/","doi":"10.1037/bul0000309"},"S24":{"label":"马上再读和延迟回忆","type":"对照实验","who":"Roediger 与 Karpicke · Psychological Science，2006","title":"Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention","locator":"摘要，两项实验中的 5 分钟、2 天与 1 周后测","finding":"学生学习短文后，反复阅读在 5 分钟后的测验上占优。延迟到 2 天或 1 周，练过回忆的组保留得更好。","limit":"比较的是特定短文和测验安排，不能把其中一个时间间隔当成普遍最优的复习周期。","url":"https://pubmed.ncbi.nlm.nih.gov/16507066/","doi":"10.1111/j.1467-9280.2006.01693.x"},"S25":{"label":"撤掉 AI 后的数学测验","type":"现场实验","who":"Bastani 等 · PNAS，2025","title":"Generative AI without guardrails can harm learning: Evidence from high school mathematics","locator":"摘要与结果，练习期表现和独立考试分列","finding":"近千名高中生参加数学学习实验。使用通用对话式帮助的一组在练习时做得更好，撤掉工具后成绩却比对照组低约 17%。加入教学引导限制的版本大幅缓解了这一下降。","limit":"17% 是该实验的相对差异。研究对象、数学任务和两种工具的设计都很具体，不能推广成所有 AI 辅导对所有人的效果。","url":"https://pubmed.ncbi.nlm.nih.gov/40560616/","doi":"10.1073/pnas.2422633122"},"S26":{"label":"专门设计的物理辅导","type":"随机对照实验","who":"Kestin 等 · Scientific Reports，2025","title":"AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting","locator":"摘要与方法，大学物理课程中的两节课","finding":"在大学物理课程中，研究者为课程内容专门制作 AI 辅导工具。与课堂主动学习环节相比，学生在对应课后测验中学得更多，所用时间更少。","limit":"测试了两节课中的特定设计，不能证明通用聊天工具可以长期替代教师。它和高中数学实验的场景、工具、指标都不同。","url":"https://pubmed.ncbi.nlm.nih.gov/40537565/","doi":"10.1038/s41598-025-97652-6"},"S27":{"label":"摘要扩大结论范围","type":"实证评估","who":"Peters 与 Chin-Yee · Royal Society Open Science，2025","title":"Generalization bias in large language model summarization of scientific research","locator":"摘要，模型数、摘要数与概括范围的比较","finding":"研究比较了 10 个大语言模型生成的 4,900 份科研摘要，发现部分模型在概括研究时会把结论扩展到原文没有覆盖的人群或情境。","limit":"研究测的是概括范围，不能把结果解释成整篇摘要全错，也不能用作后来模型的固定错误率。","url":"https://pubmed.ncbi.nlm.nih.gov/40309181/","doi":"10.1098/rsos.241776"},"S28":{"label":"看似真实的虚构书目","type":"实证评估","who":"Walters 与 Wilder · Scientific Reports，2023","title":"Fabrication and errors in the bibliographic citations generated by ChatGPT","locator":"摘要，42 个主题、84 篇生成文本中的 636 条引文","finding":"实验中，GPT-3.5 生成的书目有 55% 属于虚构，GPT-4 的相应比例是 18%。真实存在的文献也可能被写错题名、作者或其他书目信息。","limit":"这是旧版模型在该实验提示和环境中的数据。不能用它预测今天带搜索功能的工具，且查到文献只解决“是否存在”。","url":"https://pubmed.ncbi.nlm.nih.gov/37679503/","doi":"10.1038/s41598-023-41032-5"},"S29":{"label":"拆分检索概念","type":"方法手册","who":"Cochrane Handbook · 第 4 章","title":"Cochrane Handbook for Systematic Reviews of Interventions, Chapter 4: Searching for and selecting studies","locator":"Searching for and selecting studies，检索策略设计与布尔运算","finding":"把核心概念拆开，在一个概念内用 OR 连接近义词，在不同概念间用 AND 组合。不同数据库的字段与语法需要分别适配。","limit":"手册面向系统综述。一般查资料不必执行所有流程，关键词变多也可能增加无关结果。","url":"https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04"},"S30":{"label":"可重做的检索记录","type":"报告规范","who":"Rethlefsen 等 · Systematic Reviews，2021","title":"PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews","locator":"PRISMA-S 16 项清单中的平台、完整检索式、检索日期","finding":"规范要求记录信息源、检索平台、完整检索策略、日期等细节，使后来者知道文献是怎样找来的。","limit":"记录完整不等于检索全面。普通工作只写几个字段是本文为降低成本作的取舍，不代表已符合整套规范。","url":"https://pubmed.ncbi.nlm.nih.gov/34285662/","doi":"10.1186/s13643-020-01542-z"},"S31":{"label":"先说模型要支持什么决定","type":"技术标准","who":"NASA · NASA-STD-7009B，2024","title":"Standard for Models and Simulations","locator":"适用目的、验收准则、验证与确认、敏感性分析相关条款","finding":"该标准要求在模型与仿真的使用中明确预期用途，给出可接受性标准，并从验证、确认、不确定性等角度评价可信度。","limit":"用于工程模型的技术标准。这里借用的是审查思路，文中的简化示例没有经过 NASA 认证。","url":"https://standards.nasa.gov/standard/nasa/nasa-std-7009"},"S32":{"label":"用累计曲线数系统里的人","type":"课程讲义","who":"MIT · 1.041，2023 春季","title":"1.041 Transportation: Foundations and Methods — Lecture 3, Cumulative diagrams","locator":"Lecture 3，Cumulative diagrams，第 6 页","finding":"同一时刻，累计进入量与累计离开量的垂直差表示系统内的积存量。初始已有的人也要计入。","limit":"若离开指办完离开，差值包含正在服务的人。只数排队等待的人还要减去已在服务的人，单个时点也不能给出每个人的等候时长。","url":"https://web.mit.edu/1.041/spring2023/lectures/L3-cumulative-diagram-2023sp-v1.1.pdf#page=6"},"S33":{"label":"条形图的零基线","type":"制图指南","who":"英国政府 · Analysis Function","title":"Introduction to data visualisation — Module 5: Bar charts","locator":"Module 5: Bar charts，关于数轴起点的说明","finding":"条形图以条的长度编码数值，数轴应从零开始。若需要看清很小的差异，可以考虑换一种图形。","limit":"这条规范针对长度编码，不能机械地要求所有折线图都从零开始。","url":"https://analysisfunction.civilservice.gov.uk/support/communicating-analysis/introduction-to-data-visualisation-e-learning/module-5-bar-charts/"},"S34":{"label":"截断轴与主观差距","type":"感知实验","who":"Correll、Bertini 与 Franconeri · CHI，2020","title":"Truncating the Y-Axis: Threat or Menace?","locator":"摘要与实验，感知到的效应大小，链接为作者公开稿","finding":"实验中，截断纵轴会改变读者对差异大小的主观感受。有些明确标记截断的做法也没有完全消除这种影响。","limit":"感知到的差距和最后的态度是不同的结果变量。这里没有证明读者必然会做出某个决定。","url":"https://arxiv.org/abs/1907.02035","doi":"10.1145/3313831.3376222"},"S35":{"label":"给图加上背景之后","type":"随机实验","who":"Driessen 等 · PLOS ONE，2022","title":"Misleading graphs in context: Less misleading than expected","locator":"摘要与结果，有背景说明的两个折线图情境","finding":"在这两种情境中，研究者未检出纵轴截断对意见或数值估计的显著影响，背景信息影响了意见。","limit":"没有检出显著影响不代表任何图形、任何场合都安全。研究设计和所测问题与感知差距实验不同。","url":"https://pubmed.ncbi.nlm.nih.gov/35704592/","doi":"10.1371/journal.pone.0265823"},"S36":{"label":"剪辑引语的边界","type":"编辑规范","who":"Associated Press · News Values and Principles","title":"Telling the Story","locator":"Telling the Story，音视频引语和声音剪辑规范","finding":"美联社要求保留受访者原意，对声音片段内部剪辑、改变原话语境等有具体限制。","limit":"新闻机构给自己的规范较严格。这里借用保持语义的原则，不把某家机构的完整操作规范推广到所有创作者。","url":"https://www.ap.org/about/news-values-and-principles/telling-the-story/"},"S37":{"label":"自动字幕需要复核","type":"无障碍指南","who":"W3C · Web Accessibility Initiative","title":"Captions/Subtitles","locator":"Captions/Subtitles，Automatic captions 部分","finding":"自动字幕可能漏字或写错词，造成含义改变。需要校对语音内容，并为理解内容所必需的非语言声音提供相应信息。","limit":"指南说明为什么需要校对，没有给出各种语言的通用错误率。只抽查数字和否定词仍可能漏掉其他问题。","url":"https://www.w3.org/WAI/media/av/captions/"},"S38":{"label":"在不同底色上检查选区","type":"官方文档","who":"Adobe · Photoshop 桌面版","title":"在 Photoshop 中优化选区","locator":"视图模式设置、调整模式","finding":"选择并遮住工作区支持在黑、白等底色上预览选区，并提供适用于头发等复杂边缘的细化方式。","limit":"文档说明工具能做什么。实际要花多久、是否值得逐根修发丝，取决于素材、背景和交付尺寸。","url":"https://helpx.adobe.com/cn/photoshop/desktop/make-selections/refine-modify-selections/refine-your-selection-and-mask.html"},"S39":{"label":"怎样把误删的细节找回来","type":"官方文档","who":"Adobe · Photoshop 桌面版","title":"在 Photoshop 中编辑图层蒙版","locator":"选中蒙版缩览图后，使用黑、白、灰绘制蒙版的操作说明","finding":"图层蒙版用黑色隐藏、白色显示，灰色表示部分可见。只要原始像素还在，改蒙版就可以调整保留范围。","limit":"不适用于已经破坏性删除且没有底稿的像素。其他软件的界面、快捷键可能不同。","url":"https://helpx.adobe.com/cn/photoshop/using/editing-layer-masks.html"},"S40":{"label":"示例顺序会改变输出","type":"会议论文","who":"Lu 等 · ACL，2022","title":"Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity","locator":"长文集，实验部分关于示例排列与分类表现","finding":"在少样本分类任务中，提示里相同的几个示例换个顺序就可能显著改变表现。对一个模型有效的排列未必迁移到另一个模型。","limit":"特定模型和分类任务的结果，不能推出通用的最佳示例顺序，也没有验证所有写作提示。","url":"https://aclanthology.org/2022.acl-long.556/","doi":"10.18653/v1/2022.acl-long.556"},"S41":{"label":"从真实失败里挑测试题","type":"工程实践","who":"Anthropic · Engineering","title":"Demystifying evals for AI agents","locator":"Demystifying evals for AI agents，Getting started 部分","finding":"工程团队建议从实际任务、历史失败和清楚的成功条件开始建立评测集，保留已解决的问题以便发现倒退。","limit":"供应商分享的工程经验，面向智能体评测。本文缩小成个人练习，样例数量和节省的时间都没有经过该文验证。","url":"https://www.anthropic.com/research/demystifying-evals-for-ai-agents"},"S42":{"label":"会议摘要会错在哪","type":"会议论文","who":"Kirstein、Ruas 与 Gipp · COLING，2025","title":"What’s Wrong? Refining Meeting Summaries with LLM Feedback","locator":"论文集 2100–2120 页，QMSum Mistake 数据集与错误分类","finding":"研究者对 200 份自动生成的会议摘要做人工标注，把错误分成 9 类，其中包括遗漏。","limit":"来自特定会议数据集和摘要系统。不能据此估计你的会议记错责任人或日期的概率。","url":"https://aclanthology.org/2025.coling-main.143/"},"S43":{"label":"会议回顾的输入限制","type":"官方文档","who":"Microsoft 支持 · Teams 个人版","title":"Microsoft Teams 中供个人使用的概要","locator":"关于会议转录以及 AI 生成的内容可能不准确、不完整的说明","finding":"AI 生成的回顾依赖转录文本，生成结果可能不完整或不准确，需要人工确认。","limit":"描述特定产品的功能与限制。不能从这里推算别的会议软件的表现。","url":"https://support.microsoft.com/zh-cn/teams/meetings/recap-microsoft-teams-personal-use"},"S44":{"label":"纪要里的行动和责任人","type":"实务指南","who":"West Dunbartonshire Council","title":"Taking a minute of your meeting","locator":"Taking a minute of your meeting，决定与行动记录","finding":"建议记录会上达成的决定、同意采取的行动和负责执行的人，便于会后跟进。","limit":"面向居民组织的会议指南。这是记录规范，不是衡量纪要对团队效率影响的实验。","url":"https://www.west-dunbarton.gov.uk/housing/council-housing/tenant-participation/tenants-residents-groups/taking-a-minute-of-your-meeting"},"S45":{"label":"追问一次真实经历","type":"实务指南","who":"英国政府 · GOV.UK Service Manual","title":"Using in-depth interviews","locator":"Using in-depth interviews，访谈过程与提问方式","finding":"鼓励受访者说出具体的故事和真实例子，追问当时做了什么，避免只得到抽象意见。","limit":"一次访谈可以揭示一种困难，不能据此估计它在所有用户中有多常见。","url":"https://www.gov.uk/service-manual/user-research/using-in-depth-interviews"},"S46":{"label":"在开发前试用原型","type":"实务指南","who":"英国政府 · GOV.UK Service Manual","title":"Making prototypes","locator":"Making prototypes，纸面草图与原型选择","finding":"原型可以从纸面草图做到接近真实服务的交互版本。应根据当前要验证的问题选择原型的精细程度。","limit":"能在草图上完成一次任务，不等于在正式系统中也能完成，更不能证明有足够的付费需求。","url":"https://www.gov.uk/service-manual/design/making-prototypes"},"S47":{"label":"写下验收条件","type":"实务指南","who":"英国政府 · GOV.UK Service Manual","title":"Writing user stories","locator":"Writing user stories，用户、需要、目标与验收条件","finding":"用户故事要说清为谁、要做什么、为何要做。验收条件把结果写成可以判断完成与否的检查项。","limit":"这是团队协作方法。没有直接证据保证照模板写就能减少某个比例的返工。","url":"https://www.gov.uk/service-manual/agile-delivery/writing-user-stories"}},"grades":{"A":"直接依据","B":"间接依据","C":"经验判断"},"categories":["编程与数据","语言与表达","学习与研究","设计与创作","职场协作"],"ratings":{"profiles":[{"id":"office","label":"通用办公","summary":"写材料、接需求是日常，每周还要开会、看报表。","takeaway":"拿旧邮件就能练改稿，问清需求还得约到使用者。读报表同样重要，这里假设用得少一些。"},{"id":"study","label":"学习研究","summary":"平时要检索、精读论文和复习，每周写分析、解释数据。","takeaway":"检索比精读容易上手。先核对引文是否支持原句，再选值得细读的论文，把最常忘的条件改成自测题。"},{"id":"data","label":"数据分析","summary":"经常查库、核对指标、出图，每周也会维护报表和脚本。","takeaway":"用现成报表就能练分母和加权。SQL 还得跑通查询，出图则要请读者试读，免得让图形夸大差距。"},{"id":"creator","label":"内容创作","summary":"经常写稿、剪片、做配图，每周核对资料、沟通需求。","takeaway":"稿件和视频都常发。错引会动摇整篇稿子的依据，核对引文又比剪片更省时，所以检索排在剪辑前。"}],"skills":{"writing":{"usage":[4,3,2,4],"impact":4,"judgment":2,"barrier":0,"pick":2,"lead":"核对改稿里多出来的承诺","reason":"把“预计测试”改成“正式交付”，客户就可能据此排期。拿一封旧邮件练核对，下次发稿就能用上。","impactWhy":"一封发出的邮件可能直接改变客户安排。","judgmentWhy":"只有经办人知道哪些事实核过、谁能承诺交期。","barrierWhy":"拿旧邮件对照改稿就能自己练习。","when":"常替团队对外表态，优先练承诺核对。若平常只发固定回执，把时间留给更常遇到的任务。"},"brief":{"usage":[4,2,2,3],"impact":4,"judgment":2,"barrier":1,"pick":1,"lead":"先问对方上次卡在哪一步","reason":"问清用户下午三点究竟要给谁打电话，就可能把一整套实时看板换成一张名单。得先约到真正用它的人。","impactWhy":"需求方向错了，整份交付都可能作废。","judgmentWhy":"工具能列访谈提纲，谁在什么情况下要采取行动得向使用者核实。","barrierWhy":"要约到实际使用者，请对方试用一次样稿。","when":"要负责立项或经常接到模糊需求，优先练这一项。若输入、输出和验收规则都已固定，可以往后放。"},"stats":{"usage":[3,3,4,2],"impact":4,"judgment":2,"barrier":0,"pick":1,"lead":"把增长五成换算成多了多少人","reason":"从 2% 到 3%，既是相对增长五成，也是每百人只多 1 人。看清实际增量，才好判断要不要追加投入。","impactWhy":"错把客群变化当成改版效果，可能改变下一轮资源分配。","judgmentWhy":"采用谁做分母、需要排除什么解释，取决于正在做的决定。","barrierWhy":"一张两期汇总表加纸笔就能练习，文内有替代样本。","when":"一旦要用转化率或满意度分配预算，哪怕一月只碰一次，也该在拍板前练。"},"minutes":{"usage":[3,1,2,2],"impact":3,"judgment":2,"barrier":0,"pick":1,"lead":"从最后一次改口找出决定","reason":"把“周五只评审”写成“周五发布”，整组人就会按错误日期准备。用议程和最后一次确认交叉核对，起步很快。","impactWhy":"错误的行动项会让数人按不同计划干活。","judgmentWhy":"会议参与者得区分提议、改口和真正同意的行动。","barrierWhy":"手头有议程和自己的记录即可尝试，不要求另购转录工具。","when":"需要跨组跟进、会上反复改口时优先。只有旁听任务且无需确认行动，可以先不练。"},"excel":{"usage":[3,2,3,1],"impact":4,"judgment":1,"barrier":0,"pick":1,"lead":"测一笔新订单有没有被漏掉","reason":"一条漏掉末行的公式会跟着周报反复出错。模拟订单能查出漏算，但做模板还得算上后续维护。","impactWhy":"整份报表可能漏掉一批订单，进而影响备货或分配。","judgmentWhy":"先用有答案的订单核对合计，再决定是否接受工具给出的公式。","barrierWhy":"按已有电子表格软件估算。只练核数，无需写宏或搭环境。","when":"开始周期性对账时调高频率。只拿到一张截图，先要明细，暂缓模板和自动化。"},"search":{"usage":[2,4,2,3],"impact":4,"judgment":1,"barrier":0,"pick":2,"lead":"查文献是不是真能支持原句","reason":"搜得到论文，未必引对了结论。多查一次原文的对象和结果，就可能赶在署名前发现关键证据对不上。","impactWhy":"关键证据对不上，整份提案的选择理由可能失效。","judgmentWhy":"有明确的对照物，可以逐项把引文与期刊记录、摘要和结果段比对。","barrierWhy":"公开检索页和现成例子就能练第一轮。补全文可能另有成本。","when":"常写提案、报告或论文时优先。只查术语拼写，留一个可靠入口就够了。"},"prompting":{"usage":[3,2,3,3],"impact":3,"judgment":2,"barrier":0,"pick":1,"lead":"用一对近似样本验提示词","reason":"“申请退款”和“已退未到账”只差几个字，处理方法却不同。拿两条工单测试提示词，同类任务越多越划算。","impactWhy":"同一套提示会把一种错误复制到一批工单里。","judgmentWhy":"动作边界和禁止自动处理的情况需要业务方自己定义。","barrierWhy":"按已有 AI 工具并能用模拟记录估算，额外调用费另记。","when":"当同一种提取、分类要做很多次，值得建测试样本。每次任务都不同，先把目标写清楚即可。"},"notes":{"usage":[2,4,2,2],"impact":3,"judgment":1,"barrier":0,"pick":1,"lead":"合上资料答题，再翻回去核对","reason":"摘要利于查找，遇到新问题还得自己想起适用条件。把最常忘的一条改成自测题，下一轮就能检查。","impactWhy":"漏记一条适用条件，会让同类问题反复答错。","judgmentWhy":"用原文和预留答案能检查独立回忆是否正确。","barrierWhy":"纸笔就能做。需要过几天再答的练习只计算动手时间。","when":"要参加闭卷考试或现场独立处理问题时优先。随时可查、经常变动的资料留链接即可。"},"charts":{"usage":[2,2,4,2],"impact":3,"judgment":1,"barrier":1,"pick":1,"lead":"把柱子的起点拉回零","reason":"纵轴从 47% 起画，52% 的柱子是 48% 的五倍高。改回零起点，读者就不容易高估差距。","impactWhy":"读者可能因图形误读差距，影响整场讨论。","judgmentWhy":"图形的比例有明确参照，把标签、原始数和轴起点对照就能复核。","barrierWhy":"重画柱图用原有软件就够了。要检验读者会不会误解，还得请两个人分别看两版图。","when":"每周需要对外出图，值得排到前面。只有两个数字时，先试一句带单位的说明。"},"slides":{"usage":[2,2,2,2],"impact":3,"judgment":1,"barrier":1,"pick":1,"lead":"把标题改成会场要决定的事","reason":"“还缺 36 个座位”比“人员情况”更能引出决策。要确认这一页真能独立说清问题，还得找人试读。","impactWhy":"关键缺口藏得太深，会让整场汇报需要补讲或重做。","judgmentWhy":"把标题里的建议和原始数字、可选方案逐一对照，可以检查页面是否说过了头。","barrierWhy":"要请一位没参加项目的人独立试读，单靠排版检查不够。","when":"常需要争取资源、做评审就调高频率。仅在固定模板里更新数字，先练核对数据。"},"english":{"usage":[1,3,1,1],"impact":4,"judgment":2,"barrier":2,"pick":1,"lead":"确认交付范围和时区","reason":"邮件可以等翻译，会上答应提前交付却很难收回。现场沟通的收益很大，但需要基础和持续的真人反馈。","impactWhy":"误听范围或时间可能变成无法兑现的承诺。","judgmentWhy":"应当当场答应什么、哪些事要带回团队确认，最终由你决定。","barrierWhy":"要练现场应答，需要基础听说能力，练习中还要有人反馈。三次试练替代不了长期积累。","when":"只要开始固定参加英文会议，就应上调。只读产品文档，可以先用翻译配术语表。"},"sql":{"usage":[1,1,4,1],"impact":4,"judgment":2,"barrier":1,"pick":1,"lead":"先算清一行是人还是订单","reason":"一个人下三笔订单，连表后可能冒出十行。自己取数，常要辨清这三种数字。只读汇总表，较少有机会改查询。","impactWhy":"取数口径错误会把同一笔钱计入多次，影响整个指标。","judgmentWhy":"“有多少人”和“有多少次”需要先由用数的人定口径。","barrierWhy":"可用文中的 SQLite 样本练习，仍要熟悉运行查询和读表结构。","when":"自己负责取数或审核查询时应优先。只有汇总表时，先练追问分母和去重口径。"},"papers":{"usage":[1,4,1,1],"impact":4,"judgment":2,"barrier":1,"pick":1,"lead":"把实验结论限定到它测过的范围","reason":"两节课后考得好，不足以支持换掉一学年的课程。要据此做决策，值得多花时间读懂实验设计。","impactWhy":"把短期实验外推到长期政策，可能改变整项采购或研究方向。","judgmentWhy":"原研究能否回答自己的问题，要比较对象、对照与真正想要的结果。","barrierWhy":"要读懂方法和测量设计，遇到付费全文还需另找合法入口。","when":"研究设计、选题或采购依据依赖论文时应提前。只需要查一个定义时不必逐段精读。"},"modeling":{"usage":[1,3,3,1],"impact":4,"judgment":2,"barrier":2,"pick":2,"lead":"用两个极端情境检验承诺","reason":"总量够用不代表没人久等。模型能在签下等待上限前推翻错误假设，但要花时间定义变量、收集记录和核验。","impactWhy":"把平均能力当成等待上限，会直接影响人手配置和服务承诺。","judgmentWhy":"模型要服务什么决定、允许多大误差，必须由实际负责人确定。","barrierWhy":"需要数量关系基础和独立记录来检验假设。缺少其中一个，很难判断预测能否使用。","when":"承担排班、预测或容量承诺时优先。若只汇总过去的结果，先核对统计口径。"},"speaking":{"usage":[1,2,1,2],"impact":3,"judgment":2,"barrier":1,"pick":2,"lead":"为容易被追问的数字备好出处","reason":"有人打断你问“30% 跟谁比”，工具很难代你在台上收住结论。值得为答辩练，单向录播可以先用提词器。","impactWhy":"一次没说清比较对象，可能让听众对整份汇报产生误解。","judgmentWhy":"要当场判断对方在追问什么，说明已知与未知并承诺下一步。","barrierWhy":"需要回听和他人临场提问，自己默读无法覆盖打断和追问。","when":"答辩、谈判或客户演示在即，直接提前练答问。主要交书面材料，先练改稿。"},"video":{"usage":[1,1,1,4],"impact":3,"judgment":2,"barrier":1,"pick":1,"lead":"剪短前，先标出不能删的词","reason":"“到货后可以试产”剪短后可能变成“可以供货”。经常替别人发声时，守住原意比学转场更能减少返剪。","impactWhy":"删掉一句前提，标题、字幕和成片都可能要返工。","judgmentWhy":"剪到哪里仍忠于原意，需要把说话人的意图和完整语境放在一起判断。","barrierWhy":"要拿到获准使用的原声，并让接手的人试着从剪辑工程里找回原片。","when":"持续做访谈和短视频，应该往前排。偶尔剪个人片段，先学会核字幕即可。"},"python":{"usage":[1,2,4,1],"impact":3,"judgment":1,"barrier":2,"pick":2,"lead":"写一个能抓住误删零值的测试","reason":"脚本会把错误稳定地执行很多遍。经常清洗数据的人能复用测试，偶尔整理一张表则要先付出环境和调试成本。","impactWhy":"错误筛选会反复漏掉一批记录，测试能让同一错误再次出现时被发现。","judgmentWhy":"业务规则一旦明确，可以用预先写好的输入与期望输出直接比对。","barrierWhy":"要有可运行的环境，也要能读条件、理解报错并维护测试。","when":"每周接到同结构文件且要自己排错时，上调频率。只做一次可手核的汇总，先用表格。"},"cutout":{"usage":[1,1,1,4],"impact":2,"judgment":0,"barrier":1,"pick":1,"lead":"换黑底、白底和实际底色检查","reason":"五分钟换底就能发现白边，收益却只在要交透明图时出现。用途固定且成图很小，继续精修的回报有限。","impactWhy":"主要修正一张图片的边缘，通常能局部重做。","judgmentWhy":"给定底色与交付尺寸后，是否露出残边可以直接目测。","barrierWhy":"基础检查很快，完整练习还需要一个支持蒙版的编辑器和原图。","when":"电商详情、海报换底成为日常工作时上调。只用固定背景缩略图，按最终尺寸看一次即可。"}},"comparisons":[{"pair":["writing","prompting"],"title":"常用 AI 写材料，改稿和提示词先练哪个？","lesson":"让 AI 写得更像一份交付通知，可能把“预计测试”写成“保证交付”。先练习从改稿里找回限定条件。等到同一类材料反复出现，再用正反两份样本测试提示词。","profile":"office"},{"pair":["search","papers"],"title":"读很多篇摘要，还是吃透一篇论文？","lesson":"先用检索确定哪一篇真的回答问题。若一句结论关系到选题或采购，再细读它的对照组和测量方法。手头已有指定论文要做组会报告，就从精读开始。","profile":"study"},{"pair":["excel","python"],"title":"一份周报该用表格，还是写脚本？","lesson":"下周只多一行订单，用表格就能检验合计有没有漏掉它。若每周收到十几份结构相同的文件，还要能追查哪一批出了错，试着把同一个核对动作写成自动测试。","profile":"data"},{"pair":["video","cutout"],"title":"内容创作先修白边，还是先核对剪掉的话？","lesson":"一次剪错否定词，标题和字幕可能都得重来。白边通常可以局部修正。换成只交透明底商品图的店铺，抠图就该提前，剪辑可以暂缓。","profile":"creator"}]}}</script>
 <script>
 'use strict';
+const siteQR=["1111111001011010001001000100101111111","1000001011011110010001100000101000001","1011101011110110111110011111001011101","1011101000101100010000111111001011101","1011101001011011110010001101001011101","1000001000011001100101100010001000001","1111111010101010101010101010101111111","0000000000100101101010011111100000000","0111011000101111011111100111100000110","0111100011011110100100010101000101000","1101101111110001100100011100110111010","1010010010001001001010101111000111111","0101001100000001110010001110011010110","0100110101101100100000001101001110111","1000111111111101110010100100110100110","0100010110011110101011110011111100011","1011001011111010100110001101010101110","1101100100001011111100000111011100001","0011101100111110010101100111000100011","0001010010000010010110110001100111010","0000111111110000100001001011110010010","0101010000001111111000010000000100100","1111011010100001000001110010001011100","1110010111101100110110110111101001110","0110001110011101110100100000011010111","0011110001011110010001001001011110011","0101001001101101010100000010000110010","1000110011010011011111101010110110011","0001111001101100011011100100111110111","0000000011100010111101111100100011101","1111111000111000001110100010101011011","1000001011011010001111010011100011010","1011101000010010100110000010111111011","1011101010001101100000000101001110110","1011101011100101011000100101101110110","1000001010110001001100111110000011100","1111111000001110100000110111000001111"];
+const editionVersion='0.4';
 // The same rules run in the browser and in the Node tests.
 const guide = (() => {
   const levels = ['会检查','能修改','独立做'];
@@ -1113,6 +1236,9 @@ if(typeof module!=='undefined'&&module.exports)module.exports=ranking;
 
 // Small interface glyphs share one stroke. Illustrations below have their own ink outlines.
 const glyph = {
+  star:'<path d="m12 2.5 2.98 6.14 6.77.93-4.92 4.75 1.2 6.72L12 17.8l-6.03 3.24 1.2-6.72-4.92-4.75 6.77-.93Z"/>',
+  share:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/>',
+  send:'<path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/>',
   sliders:'<path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/>',
   target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
   copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/>',
@@ -1537,6 +1663,7 @@ let chosenProfile='office',personalBoard=null,tweaks={},board=[],rated=new Map()
 const selectedProfile=()=>ratings.profiles.find(p=>p.id===chosenProfile);
 const personalized=()=>Object.keys(tweaks).length>0;
 const boardName=()=>personalized()?'我的榜单':selectedProfile().label+'榜';
+const priorityPicks=rows=>rows.filter(row=>row.rank&&row.rank<=3);
 const rankingState=()=>({profile:chosenProfile,tweaks,mine:personalBoard});
 function normalizeChanges(profile,raw){
   const at=ratings.profiles.findIndex(p=>p.id===profile);
@@ -1566,7 +1693,7 @@ function refreshBoard(){
   $('#presets').classList.toggle('has-mine',!!personalBoard);
   $('#mine').setAttribute('aria-pressed',String(personalized()));
   for(const b of $$('#presets [data-profile]'))b.setAttribute('aria-pressed',String(b.dataset.profile===chosenProfile&&!personalized()));
-  const first=board.filter(r=>r.rank&&r.rank<=3);
+  const first=priorityPicks(board);
   const minutes=first.reduce((sum,r)=>sum+r.entry.time,0);
   $('#board-context').textContent=boardName();
   const label=personalized()?'根据'+selectedProfile().label+'调整了 '+Object.keys(tweaks).length+' 项频率。切换场景后，点“我的”可返回。':selectedProfile().summary;
@@ -1576,7 +1703,8 @@ function refreshBoard(){
     <span><span class="top-name">${escapeText(r.title)} <span data-band="${r.band}">${r.band}</span></span><span class="start-action">${escapeText(r.lead)}</span></span>
     <span class="pick-time">${r.entry.time} 分钟</span>${icon('right')}
   </a>`).join('');
-  $('#podium').innerHTML=`<div class="top-kicker"><h2>${escapeText(boardName())}<span>·</span>${first.length?(first.length<=3?'先练这'+['','一','两','三'][first.length]+'项':'优先练习'):'近期计划'}</h2>
+  $('.poster-open').hidden=!first.length;
+  $('#board-picks').innerHTML=`<div class="top-kicker"><h2>${escapeText(boardName())}<span>·</span>${first.length?(first.length<=3?'先练这'+['','一','两','三'][first.length]+'项':'优先练习'):'近期计划'}</h2>
       ${first.length?`<span class="sum-time">${icon('clock')}共约 ${minutes} 分钟</span>`:''}</div>
     <p class="audience">${escapeText(label)}</p>
     <div class="quick-set">${first.length?quick:`<div class="no-task"><strong>暂时没有要用的技能</strong><p>可以保留这段时间，等下一件具体任务出现。</p><button class="btn secondary" data-action="custom-rank">修改使用频率</button></div>`}</div>
@@ -1667,7 +1795,7 @@ function previewRanking(){
   const items=ranking.make(articles,ratings,draft.profile,draft.usage);
   const changes=normalizeChanges(draft.profile,draft.usage);
   $('#changed-n').textContent='已调整 '+Object.keys(changes).length+' 项';
-  $('#preview-ranking').textContent=items.filter(x=>x.rank&&x.rank<=3).map(r=>r.rank+'. '+r.title).join('　')||'没有使用场景，可以等下一个具体任务出现。';
+  $('#preview-ranking').textContent=priorityPicks(items).map(r=>r.rank+'. '+r.title).join('　')||'没有使用场景，可以等下一个具体任务出现。';
   for(const el of $$('#dialog-body [data-rate]'))el.closest('label').classList.toggle('altered',Object.hasOwn(changes,el.dataset.rate));
 }
 function resetDraft(){
@@ -1748,6 +1876,298 @@ function toggleBreakdown(btn){
   region.hidden=!open;
   btn.setAttribute('aria-expanded',String(open));
   btn.querySelector('span').textContent=open?'收起':'看分项';
+}
+
+// One snapshot drives the preview, PNG, native share sheet and plain text.
+// Never copy stored preferences, attempts, bookmarks or an arbitrary location URL.
+function posterPlan(rows,label,site) {
+  const picks=priorityPicks(rows).map(r=>({
+    id:r.id,rank:r.rank,shared:r.shared,title:r.title,lead:r.lead,time:r.entry.time
+  }));
+  if(!picks.length)return null;
+  const minutes=picks.reduce((sum,r)=>sum+r.time,0);
+  const title='我先练这'+(['','一','两','三','四','五','六'][picks.length]||picks.length)+'项';
+  const text=['下个月，'+title+'｜'+label,
+    ...picks.map(r=>(r.shared?'并列':'')+'第 '+r.rank+' 名　'+r.title+' · '+r.time+' 分钟，'+r.lead),
+    '第一轮练习共约 '+minutes+' 分钟。你最想先练什么？',
+    '《AI 时代，什么还值得学？》 '+site].join('\n');
+  return {picks,minutes,title,label,text,site};
+}
+
+function posterImage(src) {
+  return new Promise(resolve=>{
+    const image=new Image();
+    image.onload=()=>resolve(image);
+    image.onerror=()=>resolve(null); // Missing illustrations must not prevent saving the plan.
+    image.src=src;
+  });
+}
+function posterSVG(svg,size){
+  const standalone=svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" width="'+size+'" height="'+size+'" ');
+  return posterImage('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(standalone));
+}
+function posterAssets(plan){
+  return Promise.all([
+    posterImage($('#artwork').content.querySelector('img').src),
+    posterImage($('link[rel=icon]').href),
+    ...plan.picks.map(item=>posterSVG(art(item.id),240))
+  ]);
+}
+function drawSiteCode(ctx,x,y){
+  const unit=4,margin=4,size=(siteQR.length+2*margin)*unit;
+  ctx.fillStyle='#ffffff';
+  ctx.fillRect(x,y,size,size);
+  ctx.fillStyle='#08142d';
+  siteQR.forEach((row,i)=>{
+    for(let j=0;j<row.length;j++)if(row[j]==='1')
+      ctx.fillRect(x+(j+margin)*unit,y+(i+margin)*unit,unit,unit);
+  });
+}
+
+// All coordinates are output pixels. Keep QR modules square with a four-module margin.
+function paintPoster(plan,images,dark,showQR){
+  const canvas=document.createElement('canvas');
+  canvas.width=1080;canvas.height=1440;
+  const ctx=canvas.getContext('2d',{alpha:false});
+  if(!ctx)throw Error('Canvas unavailable');
+  const [cover,logo,...icons]=images;
+  const ink=dark?'#fcfcff':'#122346',paper=dark?'#102858':'#fdfbf2';
+  const accent=dark?'#ffdb63':'#214fd2',soft=dark?'#c4d8ff':'#465875';
+  const rule=dark?'#496491':'#bcc6da',highlight=dark?'#2552aa':'#ffdc59';
+  const face='"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif';
+  const text=(s,x,y,size,weight=600,color=ink,align='left',width=930,font=face)=>{
+    ctx.font=weight+' '+size+'px '+font;
+    const actual=ctx.measureText(s).width;
+    if(actual>width)ctx.font=weight+' '+Math.floor(size*width/actual)+'px '+font;
+    ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(s,x,y);
+  };
+  const box=(x,y,w,h,fill)=>{ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);};
+  const ruleAt=y=>box(72,y,936,2,rule);
+  const illustration=(img,x,y,w,h)=>{
+    if(!img)return;
+    const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight);
+    const iw=img.naturalWidth*scale,ih=img.naturalHeight*scale;
+    ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih);
+  };
+  ctx.imageSmoothingQuality='high';
+  box(0,0,1080,1440,paper);
+  if(dark) {
+    for(let x=586;x<1020;x+=26)for(let y=172;y<479;y+=26)box(x,y,3,3,'#32548d');
+    box(71,56,65,65,'#fff');
+  }
+  illustration(logo,76,61,55,55);
+  text('AI 时代，什么还值得学？',154,89,39,700);
+  text(plan.label,1008,89,34,700,accent,'right',290);
+  box(72,142,936,3,ink);
+
+  const n=plan.picks.length;
+  const offset=n===1?82:n===2?34:0;
+  const headingY=235+offset*.45;
+  box(73,headingY+13,228,26,highlight);
+  text('下个月，',71,headingY,78,800,ink);
+  text(plan.title,71,headingY+99,78,800,accent,'left',534);
+  text('第一轮练习共约 '+plan.minutes+' 分钟',75,headingY+193,36,600,soft);
+  illustration(cover,597,172+offset*.45,417,296);
+
+  const top=508+offset,bottom=1176;
+  const rowHeight=(bottom-top)/n;
+  const compact=n>3;
+  const scale=Math.min(1,rowHeight/159);
+  plan.picks.forEach((item,i)=>{
+    const y=top+i*rowHeight;
+    const centre=y+rowHeight/2;
+    ruleAt(Math.round(y));
+    const dy=compact?34:44;
+    const rankColor=item.rank===1?accent:soft;
+    const artSize=(n===1?196:n===2?142:compact?98:112)*scale;
+    const nameSize=n===1?72:n===2?63:compact?49:57;
+    if(n===1){
+      illustration(icons[i],442,y+37,artSize,artSize);
+      text(item.title,540,y+315,77,800,accent,'center',920);
+      text(item.lead,540,y+416,45,600,ink,'center',910);
+      text('先试 '+item.time+' 分钟',540,y+508,38,700,soft,'center');
+      return;
+    }
+    text(String(item.rank).padStart(2,'0'),72,centre-(item.shared?18:0),65*scale,800,rankColor,'left',94,'Arial,sans-serif');
+    if(item.shared)text('并列',112,centre+37,25,650,rankColor,'center');
+    text(item.title,204,centre-dy*scale,nameSize*scale,750,ink,'left',480);
+    text(item.time+' 分钟',825,centre-dy*scale,33*scale,650,accent,'right',145);
+    text(item.lead,206,centre+dy*scale,36*scale,500,soft,'left',632);
+    illustration(icons[i],1008-artSize,centre-artSize/2,artSize,artSize);
+  });
+  box(72,bottom,936,3,ink);
+  if(showQR){
+    drawSiteCode(ctx,828,1215);
+    text('换成你，会先练什么？',72,1251,46,750);
+    text('扫码打开指南，按自己的情况排一次。',74,1321,32,550,soft);
+    text(plan.site.replace(/^https:\/\//,'').replace(/\/$/,''),74,1382,26,700,accent,'left',700,'Consolas,monospace');
+  }else{
+    text('换成你，会先练什么？',540,1267,48,750,ink,'center');
+    text('STILL WORTH LEARNING',540,1358,27,700,accent,'center',850,'Consolas,monospace');
+  }
+  return canvas;
+}
+
+let posterSession=null;
+function openPoster(){
+  const plan=posterPlan(board,boardName(),$('link[rel=canonical]').href);
+  if(!plan){
+    if(location.hash==='#poster')replaceHash('');
+    toast('先选择至少一项会用到的技能');
+    return;
+  }
+  const session={plan,dark:false,showQR:true,serial:0,images:posterAssets(plan)};
+  panel('poster',`<div class="poster-layout">
+    <div class="poster-space">
+      <div class="poster-sheet" aria-busy="true">
+        <img id="poster-img" width="1080" height="1440" alt="${escapeText([plan.label,...plan.picks.map(r=>ranking.place(r)+' '+r.title+'，'+r.lead+'，'+r.time+' 分钟'),'首轮共约 '+plan.minutes+' 分钟'].join('。'))}" hidden>
+        <span id="poster-state" role="status">正在生成海报…</span>
+      </div>
+    </div>
+    <div class="poster-settings">
+      <div class="poster-heading">
+        <div class="overline">${escapeText(plan.label)}　/　${plan.picks.length} 项练习</div>
+        <h2 id="dialog-title">分享学习海报</h2>
+      </div>
+      <div class="poster-options">
+        <div class="poster-themes" role="group" aria-label="海报配色">
+          <button data-action="poster-theme" data-theme="light" aria-pressed="true"><i></i>暖白</button>
+          <button data-action="poster-theme" data-theme="dark" aria-pressed="false"><i></i>深蓝</button>
+        </div>
+        <label class="qr-switch"><input type="checkbox" id="poster-qr" checked>附二维码</label>
+      </div>
+      <div class="poster-controls">
+        <button data-action="poster-save" class="btn primary" disabled>${icon('download')}保存海报</button>
+        <button data-action="poster-send" class="btn secondary" hidden>${icon('send')}系统分享</button>
+        <button data-action="poster-image" class="btn secondary" hidden>${icon('layers')}复制图片</button>
+        <button data-action="poster-copy" class="btn secondary">${icon('copy')}复制文案</button>
+      </div>
+      <p id="poster-hint">PNG · 1080 × 1440，手机也可长按图片保存。</p>
+      <div id="poster-manual" hidden><label for="poster-text">选中下方文字后复制</label>
+        <textarea id="poster-text" readonly rows="6">${escapeText(plan.text)}</textarea>
+      </div>
+      <p class="poster-privacy">海报在本机生成。分享链接只打开首页，不含个人设置。</p>
+    </div>
+  </div>`,'返回排行榜');
+  posterSession=session;
+  $('#poster-qr').addEventListener('change',e=>{
+    session.showQR=e.target.checked;
+    updatePoster(session);
+  });
+  updatePoster(session);
+}
+function canSendPoster(blob){
+  try{
+    if(typeof navigator.share!=='function'||typeof navigator.canShare!=='function'||!window.File)return null;
+    const file=new File([blob],'学习海报.png',{type:'image/png'});
+    if(navigator.canShare({files:[file]}))return file;
+  }catch{}
+  return null;
+}
+function canCopyPoster(){
+  try{
+    return !!(navigator.clipboard?.write&&window.ClipboardItem&&
+      (!ClipboardItem.supports||ClipboardItem.supports('image/png')));
+  }catch{return false;}
+}
+function encodePoster(canvas){
+  // A busy tab can defer the canvas.toBlob callback for seconds on resize.
+  // Encode one bounded image, then use its exact bytes for every share target.
+  const src=canvas.toDataURL('image/png');
+  const prefix='data:image/png;base64,';
+  if(!src.startsWith(prefix)||src.length===prefix.length)throw Error('PNG export failed');
+  const binary=atob(src.slice(prefix.length));
+  const bytes=new Uint8Array(binary.length);
+  for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+  return {src,blob:new Blob([bytes],{type:'image/png'})};
+}
+async function updatePoster(session) {
+  const serial=++session.serial;
+  const active=()=>session===posterSession&&page==='poster'&&serial===session.serial;
+  const save=$('[data-action=poster-save]'),send=$('[data-action=poster-send]');
+  const copy=$('[data-action=poster-image]');
+  const state=$('#poster-state'),img=$('#poster-img'),sheet=$('.poster-sheet');
+  const hint=$('#poster-hint');
+  if(!session.hint)session.hint=hint.textContent;
+  hint.textContent=session.hint;
+  session.blob=session.file=null;
+  save.disabled=send.disabled=copy.disabled=true;
+  sheet.setAttribute('aria-busy','true');
+  img.hidden=true;state.hidden=false;state.textContent='正在生成海报…';
+  try{
+    const images=await session.images;
+    if(!active())return;
+    const {blob,src}=encodePoster(paintPoster(session.plan,images,session.dark,session.showQR));
+    img.src=src;
+    if(img.decode)await img.decode();
+    if(!active())return;
+    session.blob=blob;
+    session.file=canSendPoster(blob);
+    send.hidden=!session.file;
+    copy.hidden=!canCopyPoster();
+    $('.poster-controls').classList.toggle('has-extra',!copy.hidden||!send.hidden);
+    $('.poster-controls').classList.toggle('has-all',!copy.hidden&&!send.hidden);
+    save.disabled=send.disabled=copy.disabled=false;
+    state.hidden=true;img.hidden=false;
+  }catch{
+    if(!active())return;
+    state.textContent='图片生成失败，可以复制榜单文案。';
+    hint.textContent='如需图片，请用系统浏览器打开指南再试。';
+  }finally{
+    if(active())sheet.setAttribute('aria-busy','false');
+  }
+}
+function changeTheme(btn){
+  const session=posterSession;
+  if(!session||btn.getAttribute('aria-pressed')==='true')return;
+  for(const b of $$('.poster-themes button'))b.setAttribute('aria-pressed',String(b===btn));
+  session.dark=btn.dataset.theme==='dark';
+  updatePoster(session);
+}
+function savePoster(){
+  const session=posterSession;
+  if(!session?.blob)return;
+  const a=document.createElement('a');
+  const url=URL.createObjectURL(session.blob);
+  a.download='AI时代什么还值得学-'+session.plan.label+'-'+(session.dark?'深蓝':'暖白')+'.png';
+  a.href=url;body.append(a);
+  try{a.click();toast('已发起下载，也可以长按图片保存');}
+  finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+}
+async function sendPoster(btn){
+  const session=posterSession;
+  if(!session?.file)return;
+  const serial=session.serial;
+  btn.disabled=true;
+  try{await navigator.share({files:[session.file]});}
+  catch(error){
+    if(error?.name!=='AbortError'&&session===posterSession)toast('系统分享不可用，请保存图片后分享');
+  }finally{if(btn.isConnected&&serial===session.serial)btn.disabled=false;}
+}
+async function copyPosterImage(){
+  const session=posterSession;
+  if(!session?.blob)return;
+  try{
+    await navigator.clipboard.write([new ClipboardItem({'image/png':session.blob})]);
+    if(session===posterSession)toast('图片已复制，可以直接粘贴');
+  }catch{
+    if(session===posterSession)toast('此处无法复制图片，请保存海报后分享');
+  }
+}
+async function copyPoster(){
+  const session=posterSession;
+  if(!session)return;
+  try{
+    await navigator.clipboard.writeText(session.plan.text);
+    if(session===posterSession)toast('已复制榜单和指南网址');
+  }catch{
+    if(session!==posterSession)return;
+    $('#poster-manual').hidden=false;
+    const field=$('#poster-text');
+    field.focus();field.select();
+    field.scrollIntoView({block:'nearest'});
+    toast('已选中文案，请手动复制');
+  }
 }
 
 const {articles,sources,categories,grades,ratings} = JSON.parse(document.getElementById('content-data').textContent);
@@ -1838,6 +2258,11 @@ function setMenu(open){
 }
 function closeDialog(){
   if(!dialog.open) return;
+  if(page==='poster'){
+    posterSession=null;
+    if(location.hash==='#poster')replaceHash('');
+    body.replaceChildren();
+  }
   const note=$('#toast');
   note.classList.remove('show');
   document.body.append(note);
@@ -1852,6 +2277,7 @@ function closeDialog(){
 }
 function panel(kind,html,back='返回指南',item=null){
   $('#toast').classList.remove('show');
+  if(page==='poster')posterSession=null;
   if(!dialog.open) opener=document.activeElement;
   current=item;page=kind;
   dialog.dataset.page=kind;
@@ -1963,15 +2389,17 @@ function showMethod(){
     <button class="btn primary" data-action="quiz">测测该学多深${icon('right')}</button>`);
 }
 function about(){
-  panel('about',`<div class="overline">STILL WORTH LEARNING · v0.3</div>
+  panel('about',`<div class="overline">STILL WORTH LEARNING · v${editionVersion}</div>
     <h2 id="dialog-title">AI 时代，什么还值得学？</h2>
     <p class="intro">给打算把下一个晚上花在学习上的人。能选一条值得试的建议，也应该能看出哪一条今天可以不学。</p>
     <p>${articles.length} 项技能，每项拆成三个独立选择。练习和示例为讲解而写。查引文时可以点开来源，分清实测结果、适用范围和编辑判断。</p>
     <button class="text-link" data-action="method">看判断方法${icon('right')}</button>
     <h3>哪条建议在你这里失效了？</h3>
+    <p>${link(['在 GitHub 上查看项目和提交反例',$('#project-link').href])}，也可以点仓库右上角的 Star 收藏整份指南。</p>
     <p>如果愿意提供反例，记下原做法和新做法各用多久，额外复核了什么，最终结果怎样。可以在项目仓库按模板发起讨论。提交前请去除个人和单位的敏感信息。</p>
     <button class="text-link" data-action="template">${icon('download')}下载反例模板</button>
     <h3>收藏与本地数据</h3>
+    <p>点榜单下的「生成分享海报」，可以在本机预览、保存图片或复制文案。二维码和文案里的网址通往公开首页，其他人看不到你的使用频率。图片只在你选择分享后才交给系统。</p>
     <p>无需登录，不上传练习和计算结果。选择的场景、已应用的频率、收藏、选择题答案和主动保存的目标留在当前浏览器。移动离线文件或清理数据可能丢失记录，请用“我的收藏”导出 Markdown 学习单。</p>
     <p class="footnote">${persistent?'当前浏览器可使用本地记录。':'当前浏览器限制了本地存储，请在离开前导出学习单。'}</p>
     <details><summary>项目灵感与早期插画</summary>
@@ -2029,6 +2457,8 @@ function back(){
 }
 const actions={
   home:jumpToTop,
+  poster:openPoster,'poster-save':savePoster,'poster-send':sendPoster,
+  'poster-copy':copyPoster,'poster-image':copyPosterImage,'poster-theme':changeTheme,
   profile:btn=>setBoard(btn.dataset.profile),
   'resume-rank':()=>{if(personalBoard)setBoard(personalBoard.profile,personalBoard.tweaks);},
   criteria:showRankingMethod,breakdown:toggleBreakdown,
@@ -2164,6 +2594,10 @@ $('#query').addEventListener('input',e=>{filters.query=e.target.value;drawList()
 for(const key of filterKeys)$('#filter-'+key).addEventListener('change',e=>{filters[key]=e.target.value;drawList();});
 dialog.addEventListener('scroll',updateReadingNav,{passive:true});
 function openHash(){
+  if(location.hash==='#poster'){
+    if(page!=='poster')openPoster();
+    return;
+  }
   const match=location.hash.match(/^#skill\/([a-z0-9-]+)(?:\/(case|kit|practice|sources|depth|[123]))?$/);
   if(match&&byId.has(match[1])){
     if(page==='article'&&current.id===match[1])goToPart(match[2],false);

@@ -3,6 +3,7 @@ let chosenProfile='office',personalBoard=null,tweaks={},board=[],rated=new Map()
 const selectedProfile=()=>ratings.profiles.find(p=>p.id===chosenProfile);
 const personalized=()=>Object.keys(tweaks).length>0;
 const boardName=()=>personalized()?'我的榜单':selectedProfile().label+'榜';
+const priorityPicks=rows=>rows.filter(row=>row.rank&&row.rank<=3);
 const rankingState=()=>({profile:chosenProfile,tweaks,mine:personalBoard});
 function normalizeChanges(profile,raw){
   const at=ratings.profiles.findIndex(p=>p.id===profile);
@@ -32,7 +33,7 @@ function refreshBoard(){
   $('#presets').classList.toggle('has-mine',!!personalBoard);
   $('#mine').setAttribute('aria-pressed',String(personalized()));
   for(const b of $$('#presets [data-profile]'))b.setAttribute('aria-pressed',String(b.dataset.profile===chosenProfile&&!personalized()));
-  const first=board.filter(r=>r.rank&&r.rank<=3);
+  const first=priorityPicks(board);
   const minutes=first.reduce((sum,r)=>sum+r.entry.time,0);
   $('#board-context').textContent=boardName();
   const label=personalized()?'根据'+selectedProfile().label+'调整了 '+Object.keys(tweaks).length+' 项频率。切换场景后，点“我的”可返回。':selectedProfile().summary;
@@ -42,7 +43,8 @@ function refreshBoard(){
     <span><span class="top-name">${escapeText(r.title)} <span data-band="${r.band}">${r.band}</span></span><span class="start-action">${escapeText(r.lead)}</span></span>
     <span class="pick-time">${r.entry.time} 分钟</span>${icon('right')}
   </a>`).join('');
-  $('#podium').innerHTML=`<div class="top-kicker"><h2>${escapeText(boardName())}<span>·</span>${first.length?(first.length<=3?'先练这'+['','一','两','三'][first.length]+'项':'优先练习'):'近期计划'}</h2>
+  $('.poster-open').hidden=!first.length;
+  $('#board-picks').innerHTML=`<div class="top-kicker"><h2>${escapeText(boardName())}<span>·</span>${first.length?(first.length<=3?'先练这'+['','一','两','三'][first.length]+'项':'优先练习'):'近期计划'}</h2>
       ${first.length?`<span class="sum-time">${icon('clock')}共约 ${minutes} 分钟</span>`:''}</div>
     <p class="audience">${escapeText(label)}</p>
     <div class="quick-set">${first.length?quick:`<div class="no-task"><strong>暂时没有要用的技能</strong><p>可以保留这段时间，等下一件具体任务出现。</p><button class="btn secondary" data-action="custom-rank">修改使用频率</button></div>`}</div>
@@ -133,7 +135,7 @@ function previewRanking(){
   const items=ranking.make(articles,ratings,draft.profile,draft.usage);
   const changes=normalizeChanges(draft.profile,draft.usage);
   $('#changed-n').textContent='已调整 '+Object.keys(changes).length+' 项';
-  $('#preview-ranking').textContent=items.filter(x=>x.rank&&x.rank<=3).map(r=>r.rank+'. '+r.title).join('　')||'没有使用场景，可以等下一个具体任务出现。';
+  $('#preview-ranking').textContent=priorityPicks(items).map(r=>r.rank+'. '+r.title).join('　')||'没有使用场景，可以等下一个具体任务出现。';
   for(const el of $$('#dialog-body [data-rate]'))el.closest('label').classList.toggle('altered',Object.hasOwn(changes,el.dataset.rate));
 }
 function resetDraft(){

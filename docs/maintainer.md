@@ -18,6 +18,8 @@
 | 场景假设、逐项评级与理由 | `src/ratings.json` |
 | 评分、分档、同分规则、改变频率后的名次 | `src/ranking.js` |
 | 网页榜单、个人设置与评分明细 | `src/board.js`、`src/board.css` |
+| 海报排版、预览、下载和系统分享 | `src/poster.js`、`src/poster.css`、`assets/site-qr.json` |
+| GitHub 与网页链接预览 | `assets/social.png`、`src/index.template.html` |
 | 三问自测、搜索、筛选与时间公式 | `src/guide.js` |
 | 页面、样式与图标 | `src/index.template.html`、`src/style.css`、`src/icons.js` |
 | 目录、阅读页、研究速读与计算器 | `src/directory.js`、`src/reader.js`、`src/features.js` |
@@ -58,7 +60,14 @@ Windows 的 PowerShell 若限制运行 npm.ps1，可运行 `npm.cmd test`。只�
 
 [在线版](https://wangelaine52.github.io/still-worth-learning/) 通过 GitHub Pages 从 `main` 分支的根目录发布。更新时先在本地生成并测试 `index.html`，再将源文件和成品一起推送。在 [Actions](https://github.com/wangelaine52/still-worth-learning/actions) 中确认对应提交部署成功，再打开在线网址检查。迁移仓库后，请在 Settings → Pages 核对发布源，并同步调整 `src/readme.template.md` 里的网址和下载链接。
 
-把锚点加在网址末尾即可直接分享对应内容。例如 [Python 第二条建议](https://wangelaine52.github.io/still-worth-learning/#skill/python/2)、[SQL 对照样例](https://wangelaine52.github.io/still-worth-learning/#skill/sql/kit) 和 [Excel 回本算例](https://wangelaine52.github.io/still-worth-learning/#skill/excel/case)。`#library`、`#tips`、`#sources` 和 `#tools` 分别进入完整榜单、建议、来源和实用工具。文件方式打开时，复制的本地路径只在本机相同位置有效。
+把锚点加在网址末尾即可直接分享对应内容。例如 [Python 第二条建议](https://wangelaine52.github.io/still-worth-learning/#skill/python/2)、[SQL 对照样例](https://wangelaine52.github.io/still-worth-learning/#skill/sql/kit) 和 [Excel 回本算例](https://wangelaine52.github.io/still-worth-learning/#skill/excel/case)。`#library`、`#tips`、`#sources` 和 `#tools` 分别进入完整榜单、建议、来源和实用工具。文件方式打开时，复制的本地文章路径只在本机相同位置有效。
+
+### 海报和分享预览
+
+- [海报入口](https://wangelaine52.github.io/still-worth-learning/#poster)读取访问者自己当前浏览器的榜单。预览图、下载文件和系统分享使用同一份 PNG。复制文案只包含当前优先项、首轮练习用时和公开首页。并列第三名会全部保留。选择零项时不生成空白海报。
+- `assets/site-qr.json` 是公开首页的二维码矩阵，由 ReportLab 4.4.9 的 `qrencoder.QRCode(None, QRErrorCorrectLevel.Q)` 对完整 HTTPS 地址（含末尾斜杠）调用 `addData`、`make` 后取 `modules` 得到。每行按从左到右把深色点写为 1，浅色点写为 0。绘图时另留四个模块的白边。矩阵随构建嵌入网页，运行时无需请求二维码服务。
+- 如果迁移地址，同步修改 `tools/build.mjs` 的 `site`、`repo`，重新生成矩阵，核对尺寸检查和 `tools/test.mjs` 中的预期地址。重新构建后，两种配色各导出一份，实际解码验证。检查个人频率未进入分享链接，刷新 README 里的示例海报与首页截图。
+- GitHub 仓库社交预览和 Pages 链接预览单独维护。替换 `assets/social.png` 时保留 1280 × 640 PNG、大小低于 1 MB，提交并部署后验证网页的 Open Graph 和 Twitter 卡片链接，再按 [GitHub 预览图设置](https://docs.github.com/zh/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview) 上传同一张图。第三方平台可能缓存旧图。
 
 参考 [GitHub 官方发布源说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 

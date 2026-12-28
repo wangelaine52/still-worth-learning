@@ -2,6 +2,10 @@
 
 [项目早期封面插画](../assets/cover.webp) 由内置 image_gen 工具按下列提示生成。WebP 文件保留透明背景。新版保留在网页“关于”页。首页排行榜和实用工具中的研究图表由 HTML 和 CSS 绘制。网页标识和各技能图标使用项目内独立的 SVG 图形。README 配图为[通用办公榜首页截图](../assets/preview.png)。
 
+## 分享配图
+
+[项目分享封面](../assets/social.png)沿用上方插画与项目标识，文字由网页排版。仓库的社交预览和 Pages 的大图卡片使用同一张 1280 × 640 PNG。[示例海报](../assets/poster-example.png)由网页版在通用办公预设下导出，图中名次、练习和用时来自实际榜单。个人海报使用内嵌的插画与技能图标在本机绘制，二维码只指向公开首页。
+
 ## 生成提示
 
 Use case: illustration-story. Asset type: isolated wide hero artwork for an independent Chinese open source field guide about learning alongside AI. Landscape 3:2, transparent background.

@@ -1,6 +1,6 @@
 # AI 时代，什么还值得学？
 
-**[打开网页版](https://wangelaine52.github.io/still-worth-learning/)**　·　[直达性价比排行榜](https://wangelaine52.github.io/still-worth-learning/#library)　·　[下载离线版（ZIP）](https://github.com/wangelaine52/still-worth-learning/archive/refs/heads/main.zip)
+**[打开网页版]({{SITE}})**　·　[直达性价比排行榜]({{SITE}}#library)　·　[生成分享海报]({{SITE}}#poster)　·　[下载离线版（ZIP）]({{REPO}}/archive/refs/heads/main.zip)
 
 **经常用 AI 办公，建议先练{{TOPTHREE}}。** 换成学习研究、数据分析或内容创作，优先顺序会变。选一个和你接近的场景，先看前三名。
 
@@ -8,7 +8,11 @@
 
 **[排名和逐项解释](docs/ranking.md)　·　[两项之间怎么选](docs/ranking.md#两项之间怎么选)　·　[按技能查](#按技能查)　·　[逐条看建议](docs/ideas.md)　·　[复制工作样例](docs/examples.md)　·　[来源与局限](docs/sources.md)**
 
-在网页版点击「按我的情况排」，修改每项技能的使用频率，就能生成个人榜单。点击「看分项」可以指定两项技能对比。选好后，还可以[做三问自测、算回本时间](https://wangelaine52.github.io/still-worth-learning/#tools)，收藏并导出学习单。
+在网页版选「按我的情况排」，改一项使用频率，再点「应用到排行榜」。比如在通用办公榜只把 SQL 查询从每月 1 次改到 12 次以上，它就会从第 12 升到第 3。点击「看分项」还能指定两项技能对比。
+
+**[把前三名做成海报]({{SITE}}#poster)**　点榜单下方的「生成分享海报」，选暖白或深蓝，预览后保存 1080 × 1440 的 PNG，或复制文案。支持的设备还可以复制图片或调用系统分享。海报在本机生成，二维码可以关闭。扫码打开指南首页，个人频率、收藏和答题记录都不会随链接发出去。
+
+想以后再来排一次，可以点仓库右上角的 **Star** 收藏整个项目。网页版「我的收藏」单独保存所选文章，方便[做三问自测、算回本时间]({{SITE}}#tools)和导出学习单。
 
 需要离线阅读时，下载 ZIP 并解压，双击项目中的 [index.html](index.html) 即可。打开外部原文需要联网。收藏与个人榜单保存在当前浏览器中，在线版和本地文件各自保存。
 
@@ -27,6 +31,8 @@
 前三名各挑一个动作，合计只计动手时间。沟通需求还要约到实际使用者，等待时间另算。
 
 {{PLAN}}
+
+<a href="{{SITE}}#poster"><img src="assets/poster-example.png" width="300" alt="通用办公榜海报示例，包含前三项练习和预计用时"></a>
 
 ![指南首页，按使用场景显示技能性价比、名次和理由](assets/preview.png)
 

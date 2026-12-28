@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {existsSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {runInNewContext} from 'node:vm';
 import guide from '../src/guide.js';
@@ -67,12 +67,69 @@ test('离线包包含文章原文、文献、图形和脚本，没有远程依�
   assert.deepEqual(data.sources,sources);
   assert.deepEqual(data.grades,grades);
   assert.deepEqual(data.ratings,ratings);
-  assert.doesNotMatch(html,/<script\s+src|<link[^>]+href="(?!data:)|<img[^>]+src="(?!data:)|@import|url\(https?:/i);
+  const canonical='<link rel="canonical" href="https://wangelaine52.github.io/still-worth-learning/">';
+  assert.ok(html.includes(canonical));
+  assert.doesNotMatch(html.replace(canonical,''),/<script\s+src|<link[^>]+href="(?!data:)|<img[^>]+src="(?!data:)|@import|url\(https?:/i);
   assert.match(html,/src="data:image\/webp;base64,/);
   assert.doesNotMatch(html,/\{\{[A-Z]+\}\}/);
   const native=runInNewContext(read('src/icons.js')+';Object.keys(drawings)');
   for(const {id} of items) assert.ok(native.includes(id),'缺图标 '+id);
   new Function(html.match(/<script>\s*([\s\S]+?)<\/script>/)[1]);
+});
+const publicSite='https://wangelaine52.github.io/still-worth-learning/';
+const makePoster=runInNewContext(read('src/board.js')+'\n'+read('src/poster.js')+'\nposterPlan');
+test('导航和结果里的 Star 打开指定仓库，社交卡片使用同一张公开封面',()=>{
+  const html=read('index.html');
+  const repo='https://github.com/wangelaine52/still-worth-learning';
+  const links=html.match(/<a [^>]*>/g).filter(tag=>tag.includes('href="'+repo+'"'));
+  assert.equal(links.length,2);
+  assert.ok(links.every(tag=>tag.includes('target="_blank" rel="noopener noreferrer"')));
+  for(const attr of ['property="og:image"','name="twitter:image"']){
+    assert.ok(html.includes('<meta '+attr+' content="'+publicSite+'assets/social.png">'));
+  }
+  assert.ok(html.includes('<meta property="og:url" content="'+publicSite+'">'));
+  const cover=readFileSync(resolve(root,'assets/social.png'));
+  assert.equal(cover.subarray(1,4).toString(),'PNG');
+  assert.ok(cover.length<1_000_000);
+  for(const [tag,offset,px] of [['width',16,1280],['height',20,640]]){
+    assert.equal(cover.readUInt32BE(offset),px);
+    assert.ok(html.includes('<meta property="og:image:'+tag+'" content="'+px+'">'));
+  }
+  const qr=JSON.parse(read('assets/site-qr.json'));
+  assert.equal(qr.url,publicSite);
+  assert.ok(html.includes('const siteQR='+JSON.stringify(qr.rows)+';'));
+});
+test('海报与四份预设及个人榜的前三名、起步时间一致，文案不泄露偏好',()=>{
+  for(const profile of ratings.profiles){
+    for(const change of [{},{sql:4},{writing:0,brief:0,stats:0},{notes:4,slides:3,python:4}]){
+      const board=ranking.make(items,ratings,profile.id,change);
+      const rows=board.filter(r=>r.rank>0&&r.rank<=3);
+      const plan=makePoster(board,'我的榜单',publicSite);
+      assert.deepEqual(Array.from(plan.picks,r=>r.id),rows.map(r=>r.id));
+      assert.equal(plan.minutes,rows.reduce((sum,r)=>sum+r.entry.time,0));
+      for(const [i,item] of rows.entries()){
+        const pick=plan.picks[i];
+        assert.deepEqual(Object.keys(pick).sort(),['id','lead','rank','shared','time','title']);
+        assert.equal(pick.rank,item.rank);
+        assert.equal(pick.time,item.entry.time);
+        assert.ok(plan.text.includes(item.title)&&plan.text.includes(item.lead));
+      }
+      assert.deepEqual(plan.text.match(/https?:\/\/\S+/g),[publicSite]);
+      assert.doesNotMatch(plan.text,/每月|使用频率|暂时用不到|file:\/\/|localStorage/);
+    }
+  }
+});
+test('海报处理无任务、仅一项、两项与并列第三名，不强行截断或补位',()=>{
+  const none=Object.fromEntries(items.map(a=>[a.id,0]));
+  const sample=changes=>makePoster(ranking.make(items,ratings,'office',{...none,...changes}),'我的榜单',publicSite);
+  assert.equal(sample({}),null);
+  assert.equal(sample({sql:4}).title,'我先练这一项');
+  assert.equal(sample({sql:4}).minutes,15);
+  assert.equal(sample({video:4,speaking:4}).title,'我先练这两项');
+  const tied=sample({writing:4,brief:4,video:1,speaking:1});
+  assert.deepEqual(Array.from(tied.picks,r=>r.rank),[1,2,3,3]);
+  assert.equal(tied.text.match(/并列第 3 名/g).length,2);
+  assert.equal(tied.minutes,55);
 });
 test('所有 Markdown 相对链接、图片和主页文章入口有效',()=>{
   const files=['README.md','CONTRIBUTING.md','docs/examples.md','docs/ideas.md','docs/sources.md','docs/artwork.md','docs/method.md','docs/ranking.md','docs/maintainer.md',

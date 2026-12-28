@@ -46,13 +46,20 @@ const citations=Object.entries(sources).map(([id,s])=>{
 }).join('\n\n');
 const jsonForPage=val=>JSON.stringify(val).replaceAll('<','\\u003c').replaceAll('>','\\u003e').replaceAll('&','\\u0026');
 const cover=readFileSync(resolve(root,'assets/cover.webp')).toString('base64');
+const qr=JSON.parse(read('assets/site-qr.json'));
+const site='https://wangelaine52.github.io/still-worth-learning/';
+const repo='https://github.com/wangelaine52/still-worth-learning';
+if(qr.url!==site||qr.rows.length!==37||!qr.rows.every(row=>/^[01]{37}$/.test(row)))
+  throw new Error('网页地址与海报二维码不匹配，请更新 assets/site-qr.json');
 const values={
+  SITE:site,REPO:repo,VERSION:JSON.parse(read('package.json')).version.replace(/\.0$/,''),
+  QR:jsonForPage(qr.rows),
   COVER:'data:image/webp;base64,'+cover,
   ICON:'data:image/svg+xml;base64,'+Buffer.from(read('assets/mark.svg')).toString('base64'),
   LOGO:read('assets/mark.svg').trim(),TOTAL:String(articles.length),NTIPS:String(tips.length),NREFS:String(numRefs),
-  STYLE:read('src/style.css')+'\n'+read('src/board.css'),GUIDE:read('src/guide.js')+'\n'+read('src/ranking.js'),ICONS:read('src/icons.js'),
+  STYLE:['style','board','poster'].map(name=>read('src/'+name+'.css')).join('\n'),GUIDE:read('src/guide.js')+'\n'+read('src/ranking.js'),ICONS:read('src/icons.js'),
   FEATURES:read('src/features.js'),
-  APP:['directory','reader','board','app'].map(name=>read('src/'+name+'.js')).join('\n'),
+  APP:['directory','reader','board','poster','app'].map(name=>read('src/'+name+'.js')).join('\n'),
   DATA:jsonForPage({articles,sources,grades,categories,ratings}),BOARD:edition.home,RANKRULE:edition.rule,DEFAULTWHY:edition.defaultWhy,PROFILES:edition.profiles,TOPTHREE:edition.summary,PLAN:edition.plan,PLANMIN:String(edition.minutes),CATALOGUE:catalogue,SOURCES:citations
 };
 const render=file=>read(file).replace(/\{\{([A-Z]+)\}\}/g,(_,key)=>{

@@ -5,6 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f9faf8">
 <meta name="description" content="AI 时代，什么还值得学？比较 {{TOTAL}} 项技能的性价比，按你的使用频率重排。查看 {{NTIPS}} 条建议的成本、收益、适用边界和出处。">
+<link rel="canonical" href="{{SITE}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Still Worth Learning">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:title" content="AI 时代，什么还值得学？">
+<meta property="og:description" content="下个月你最常做什么？按使用频率为 {{TOTAL}} 项技能排序，选出先练的三项，生成你的学习海报。">
+<meta property="og:image" content="{{SITE}}assets/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="AI 时代，什么还值得学？用放大镜检查 AI 交来的稿子，按使用频率为 {{TOTAL}} 项技能排序。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 时代，什么还值得学？">
+<meta name="twitter:description" content="四个场景，{{TOTAL}} 项技能。按你的使用频率重新排名，看看下个月最值得练什么。">
+<meta name="twitter:image" content="{{SITE}}assets/social.png">
+<meta name="twitter:image:alt" content="AI 时代，什么还值得学？按使用频率，给 {{TOTAL}} 项技能排个序。">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>AI 时代，什么还值得学？ · Still Worth Learning</title>
 <link rel="icon" href="{{ICON}}">
@@ -26,7 +43,8 @@
       <button data-action="about">关于</button>
     </nav>
     <div class="mast-tools">
-      <button id="bookmarks" class="saved-btn" data-action="saved" aria-pressed="false"><i data-icon="bookmark"></i>我的收藏<span id="saved-n" hidden>0</span></button>
+      <a class="github-star" id="project-link" href="{{REPO}}" target="_blank" rel="noopener noreferrer" aria-label="去 GitHub 给项目点 Star（新窗口）" title="在 GitHub 仓库点 Star 收藏整份指南"><i data-icon="star"></i><span><span class="github-word">GitHub </span>Star</span></a>
+      <button id="bookmarks" class="saved-btn" data-action="saved" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i>我的收藏<span id="saved-n" hidden>0</span></button>
       <button class="square mobile-menu" data-action="menu" aria-expanded="false" aria-label="展开导航" aria-controls="nav"><i data-icon="menu"></i></button>
     </div>
   </div>
@@ -43,7 +61,13 @@
         <button class="text-link" data-action="criteria">为什么这样排？<i data-icon="right"></i></button>
       </div>
     </div>
-    <section id="podium" aria-label="优先学的技能和第一轮练习" aria-live="polite"></section>
+    <section id="podium" aria-label="优先学的技能和第一轮练习">
+      <div id="board-picks" aria-live="polite"></div>
+      <div class="podium-actions">
+        <button class="poster-open" data-action="poster" hidden><i data-icon="share"></i>生成分享海报</button>
+        <a href="{{REPO}}" target="_blank" rel="noopener noreferrer" title="在仓库点 Star 收藏整份指南"><i data-icon="star"></i>去 GitHub 收藏<i data-icon="out"></i></a>
+      </div>
+    </section>
   </section>
   <section id="library" aria-label="完整榜单和学习指南">
     <div class="frame">
@@ -110,7 +134,7 @@
 </main>
 <footer>
   <div class="frame footer-inner">
-    <span>还值得学吗？　<span>v0.3</span></span>
+    <span>还值得学吗？　<span>v{{VERSION}}</span></span>
     <button data-action="about">项目与投稿</button>
     <a href="#top">回到顶部<i data-icon="up"></i></a>
   </div>
@@ -129,6 +153,8 @@
 <script type="application/json" id="content-data">{{DATA}}</script>
 <script>
 'use strict';
+const siteQR={{QR}};
+const editionVersion='{{VERSION}}';
 {{GUIDE}}
 {{ICONS}}
 {{FEATURES}}

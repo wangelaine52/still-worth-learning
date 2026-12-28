@@ -1,6 +1,6 @@
 {
   "name": "still-worth-learning",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "AI 时代，什么还值得学？按使用场景与学习成本比较技能的中文指南。",
   "private": true,
   "engines": {
